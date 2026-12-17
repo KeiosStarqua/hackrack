@@ -1,4 +1,4 @@
-"""Refresh the web publication from the three sibling SolidCraft exports."""
+"""Refresh the active HackRack model from the SolidCraft project."""
 import hashlib
 import json
 import struct
@@ -8,24 +8,8 @@ import zipfile
 from pathlib import Path
 
 web = Path(__file__).resolve().parents[1]
-source = web.parent / 'hackrack.sc'
-with zipfile.ZipFile(source) as archive:
-    doc = json.loads(archive.read('document.json'))
-
-metadata = {
-    'units': doc['units'],
-    'parameters': {p['name']: p['expr'] for p in doc['params'] if not p['model']},
-    'bodies': [name for f in doc['features'] for name in f.get('body_names', [])],
-    'files': {},
-}
-for extension in ['stl', 'step', '3mf', 'sc']:
-    path = source.with_suffix('.' + extension)
-    if path.exists():
-        shutil.copyfile(path, web / 'public' / path.name)
-        metadata['files'][extension] = {'url': '/' + path.name, 'bytes': path.stat().st_size}
-
-(web / 'src/data/hackrack.json').write_text(json.dumps(metadata, indent=2) + '\n')
-
+# Classic is archived under public/hackrack.* with its own metadata.
+# The repository root now mirrors the active multi-body model.
 # The 3MF export preserves body identity, unlike STL. Validate the entire triangle
 # stream before publishing ranges so mismatched revisions can never be combined.
 
