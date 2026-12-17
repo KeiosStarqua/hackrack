@@ -9,7 +9,9 @@
     "dev": "vite dev --port 3000",
     "generate-routes": "vite build",
     "build": "vite build",
-    "preview": "vite preview"
+    "preview": "vite preview",
+    "deploy": "cf deploy",
+    "cf-typegen": "cf workers types"
   },
   "dependencies": {
     "@react-three/drei": "^10.7.9",
@@ -26,6 +28,7 @@
     "zustand": "^5.1.0"
   },
   "devDependencies": {
+    "@cloudflare/vite-plugin": "^2.0.0-beta.v.0",
     "@tailwindcss/typography": "^0.5.16",
     "@tanstack/devtools-vite": "0.8.7",
     "@types/node": "^22.10.2",
@@ -33,6 +36,7 @@
     "@types/react-dom": "^19.2.0",
     "@types/three": "^0.187.0",
     "@vitejs/plugin-react": "^6.0.1",
+    "cf": "^1.1.0",
     "typescript": "^6.0.2",
     "vite": "^8.0.0"
   },
