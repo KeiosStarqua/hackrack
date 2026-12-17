@@ -16,11 +16,18 @@ jobs:
     needs: cad
     runs-on: ubuntu-latest
     steps:
+      - uses: actions/checkout@v4
+
       - name: Download CAD artifacts
         uses: actions/download-artifact@v4
         with:
           name: hackrack-model
           path: hackathon-medal-rack
+
+      - name: Generate release metadata
+        env:
+          HACKRACK_VERSION: ${{ github.ref_name }}
+        run: python3 web/scripts/sync-model.py
 
       - name: Stage release assets
         run: |
@@ -30,13 +37,14 @@ jobs:
           cp hackathon-medal-rack/output/step/hackathon-medal-rack.step release/hackrack.step
           cp hackathon-medal-rack/output/stl/hackathon-medal-rack.stl release/hackrack.stl
           cp hackathon-medal-rack/output/3mf/hackathon-medal-rack.3mf release/hackrack.3mf
+          cp web/src/data/rack.json release/rack.json
           cp hackathon-medal-rack/output/reports/validation_report.json release/validation-report.json
           (cd hackathon-medal-rack/output && zip -qr ../../release/hackrack-parts.zip \
             stl/parts/*.stl 3mf/Quadrant_*.3mf 3mf/hackathon-medal-rack-modular.3mf \
             step/hackathon-medal-rack-modular.step stl/hook-test-coupon.stl)
           (cd release && sha256sum \
-            hackrack.sc hackrack.step hackrack.stl hackrack.3mf \
-            hackrack-parts.zip validation-report.json > SHA256SUMS)
+            hackrack.sc hackrack.step hackrack.stl hackrack.3mf hackrack-parts.zip \
+            rack.json validation-report.json > SHA256SUMS)
 
       - name: Publish GitHub Release
         env:

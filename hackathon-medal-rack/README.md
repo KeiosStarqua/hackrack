@@ -47,20 +47,20 @@ are tracked.
 GitHub Actions rebuilds the model on every push; no generated binary needs to
 be committed.
 
-- Pull requests: `.github/workflows/ci.yml` builds and validates CAD, then
-  syncs the generated assets and runs the web tests, type check and build.
-- Push to `main` / manual dispatch: `.github/workflows/deploy.yml` builds,
-  validates, tests and deploys the website to Cloudflare Workers
-  (`hackrack.taquangkhoi.com`). Requires repository secrets
-  `CLOUDFLARE_API_TOKEN` and `CLOUDFLARE_ACCOUNT_ID`.
-- Tags matching `v*`: `.github/workflows/release.yml` publishes
-  `hackrack.sc`, `hackrack.step`, `hackrack.stl`, `hackrack.3mf`,
-  `hackrack-parts.zip`, `validation-report.json` and `SHA256SUMS` as a GitHub
-  Release.
+- Pull requests, push to `main` and manual dispatch: `.github/workflows/ci.yml`
+  builds and validates CAD, then syncs the generated assets and runs the web
+  tests, type check and build. The generated model is uploaded as the
+  `hackrack-model` workflow artifact for inspection.
+- Tags matching `v*`: `.github/workflows/release.yml` rebuilds the model and
+  publishes a GitHub Release containing `hackrack.sc`, `hackrack.step`,
+  `hackrack.stl`, `hackrack.3mf`, `hackrack-parts.zip`, `rack.json`,
+  `validation-report.json` and `SHA256SUMS`.
 
 The shared build lives in `.github/workflows/reusable-cad-build.yml`; it pins
-SolidCraft CLI 0.66.0 from the upstream AppImage with its SHA-256 check and
-uploads the generated model as the `hackrack-model` artifact.
+SolidCraft CLI 0.66.0 from the upstream AppImage with its SHA-256 check. The
+website reads the active model and its metadata from the latest GitHub Release
+through its own `/api/release/...` proxy, so model releases do not require a
+website redeploy. Deploying the website is manual (see `web/README.md`).
 
 The hook count and spacing can also be edited live in the full design.
 Regenerate from configuration after changing the envelope, row count,
