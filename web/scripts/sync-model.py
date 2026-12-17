@@ -1,10 +1,13 @@
 """Refresh the active HackRack model from the SolidCraft project."""
+import datetime
 import hashlib
 import json
+import os
 import struct
+import subprocess
 import xml.etree.ElementTree as ET
-import shutil
 import zipfile
+import shutil
 from pathlib import Path
 
 web = Path(__file__).resolve().parents[1]
@@ -43,12 +46,28 @@ for obj, body in zip(package.findall('.//{*}object'), report['bodies'], strict=T
         'color': package.findall('.//{*}base')[int(obj.attrib['pindex'])].attrib['displaycolor'],
     })
 assert offset == len(stl)
+validation = json.loads((exports / 'reports/validation_report.json').read_text())['summary']
+if validation['failed']:
+    raise ValueError(f"validation failed: {validation}")
+revision = hashlib.sha256(stl).hexdigest()[:8]
+version = os.environ.get('HACKRACK_VERSION', '').strip()
+if not version:
+    try:
+        version = subprocess.check_output(
+            ['git', 'describe', '--tags', '--always'],
+            cwd=web.parent, text=True, stderr=subprocess.DEVNULL,
+        ).strip()
+    except (OSError, subprocess.CalledProcessError):
+        version = revision
 metadata = {
     'units': doc['units'],
     'parameters': {p['name']: p['expr'] for p in doc['params'] if not p['model']},
     'bodies': [g['name'] for g in groups],
     'groups': groups,
-    'revision': hashlib.sha256(stl).hexdigest()[:8],
+    'revision': revision,
+    'version': version,
+    'buildDate': datetime.datetime.now(datetime.timezone.utc).strftime('%Y-%m-%dT%H:%M:%SZ'),
+    'validation': validation,
     'files': {},
 }
 for ext, path in files.items():

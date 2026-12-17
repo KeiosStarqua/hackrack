@@ -15,6 +15,10 @@ export type ShowcaseModel = {
     parameters: Record<string, string>
     bodies: string[]
     groups?: BodyGroup[]
+    revision?: string
+    version?: string
+    buildDate?: string
+    validation?: { total: number; passed: number; failed: number }
     files: Record<string, { url: string; bytes: number }>
   }
 }

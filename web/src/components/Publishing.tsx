@@ -30,6 +30,9 @@ export function ModelInformation({ model, mesh }: { model: ShowcaseModel; mesh: 
       <div><dt>Collection</dt><dd>{model.collection}</dd></div>
       <div><dt>CAD bodies</dt><dd>{cad.bodies.length}</dd></div>
       <div><dt>License</dt><dd>{model.license ?? 'Not specified'}</dd></div>
+      {cad.version && <div><dt>Version</dt><dd>{cad.version}</dd></div>}
+      {cad.validation && <div><dt>Validation</dt><dd>{cad.validation.passed}/{cad.validation.total} checks passed</dd></div>}
+      {cad.buildDate && <div><dt>Built</dt><dd>{cad.buildDate.slice(0, 10)}</dd></div>}
     </dl>
     {mesh && <>
       <h3>Print inspection</h3>
