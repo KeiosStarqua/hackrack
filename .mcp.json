@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "solidcraft": {
+      "command": "/usr/bin/solidcraft-cli",
+      "args": ["mcp"]
+    }
+  }
+}
