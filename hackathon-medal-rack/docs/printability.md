@@ -1,20 +1,22 @@
-# Printability report (summary)
+# Print setup
 
-Machine-readable report: `output/reports/printability_report.json`.
+The 320 × 290 mm model exceeds a 256 mm square bed. All 17 modular bodies
+fit individually with the 2 mm allowance in the
+[printability report](../output/reports/printability_report.json).
+The largest frame section measures 185 × 189.5 × 30 mm. The 242 mm panel
+and 240 mm wordmark leave little room for wide brims.
 
-- Assumed bed: 256 × 256 mm; 2 mm margin used by validation.
-- Full assembly: 320 × 290 × 30 mm — does **not** fit the assumed bed.
-- Modular set: all 15 bodies fit with margin; largest width is `HeaderText`
-  at 251.25 mm, largest height is `Decor_Right` at 196.8 mm.
-- All individual STL meshes are watertight (0 non-manifold edges).
-- Frame quadrants require supports under hook shelves/lips when printed rear
-  face down. Overhang heuristic is reported in the JSON report.
-- Thin decorative islands (0.8–1.2 mm high) print best flat on the rear face
-  with a brim or enclosed chamber.
-- Hooks are integrated in the frame quadrants in this revision; for maximum
-  load capacity, print the `hook-test-coupon` first and consider adding
-  replaceable hooks in a future revision.
+For a first coupon try PETG, a 0.4 mm nozzle, 0.2 mm layers, 4–6 walls and
+30–40% gyroid infill. Check continuous perimeters around each 6 mm hook
+and its 8 mm root. With the back down, inspect support paths under the
+curved brackets and upturned tips. The reported downward-facing area
+includes bed contact and does not predict support volume.
 
-Suggested slicer start: PETG, 0.4 mm nozzle, 0.2 mm layer height, 4–6 wall
-loops, 30–40% gyroid infill, tree supports under frame hooks. These are
-starting values only and are not load-certified.
+Keep each two-colour quadrant together. The blue traces start at different
+heights and the side stripes attach to vertical faces. Check layer previews
+for supported starts and purge clearance. Use the separate panel for
+customisation. The assembled STL contains contacting shells and carries
+no material assignments. Prefer 3MF for multi-material printing.
+
+Inspect the real coupon, print direction, clearance, creep and seams before
+selecting a load. The design has no certified capacity.

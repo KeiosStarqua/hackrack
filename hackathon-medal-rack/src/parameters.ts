@@ -18,9 +18,9 @@ const metaKeys = new Set([
 ]);
 
 const derived: [string, string, string][] = [
-  ["rail_y_bottom", "-rack_height/2 + frame_side_width + bottom_clearance + hook_drop + rail_height/2", "mm"],
+  ["rail_y_bottom", "-rack_height/2 + hook_drop + rail_height/2", "mm"],
   ["rail_y_top", "rail_y_bottom + (rail_count - 1) * rail_spacing", "mm"],
-  ["panel_bottom", "rail_y_top + rail_height/2 + 4", "mm"],
+  ["panel_bottom", "rail_y_top + rail_height/2 + panel_gap + panel_band_margin", "mm"],
   ["panel_center_y", "panel_bottom + panel_height/2", "mm"],
   ["panel_band_bottom", "panel_center_y - panel_height/2 - panel_band_margin", "mm"],
   ["panel_band_top", "panel_center_y + panel_height/2 + panel_band_margin", "mm"],
@@ -63,14 +63,13 @@ export function layout(p: RackParams) {
   const T = num(p, "frame_thickness");
   const railH = num(p, "rail_height");
   const railDrop = num(p, "hook_drop");
-  const bottomClear = num(p, "bottom_clearance");
   const side = num(p, "frame_side_width");
   const railSpacing = num(p, "rail_spacing");
   const railCount = num(p, "rail_count");
-  const railYBottom = -H / 2 + side + bottomClear + railDrop + railH / 2;
+  const railYBottom = -H / 2 + railDrop + railH / 2;
   const railYs = Array.from({ length: railCount }, (_, i) => railYBottom + i * railSpacing);
   const railYTop = railYs[railYs.length - 1];
-  const panelBottom = railYTop + railH / 2 + 4;
+  const panelBottom = railYTop + railH / 2 + num(p, "panel_gap") + num(p, "panel_band_margin");
   const panelCenterY = panelBottom + num(p, "panel_height") / 2;
   const panelTop = panelCenterY + num(p, "panel_height") / 2;
   const bandMargin = num(p, "panel_band_margin");

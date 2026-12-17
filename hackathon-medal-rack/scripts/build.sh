@@ -23,14 +23,18 @@ solidcraft-cli eval models/hackathon-medal-rack.sc --json-out output/reports/mea
 solidcraft-cli eval models/hackathon-medal-rack-modular.sc --json-out output/reports/modular_measure.json
 
 solidcraft-cli run --in models/hackathon-medal-rack-modular.sc commands/export_modular_parts.json --quiet
+solidcraft-cli run --in models/hackathon-medal-rack-modular.sc commands/export_quadrants.json --quiet
 solidcraft-cli run --in models/hackathon-medal-rack.sc commands/export_full_parts.json --quiet
 
-# Optional: build a standalone hook + joint test coupon for physical fit checks.
-if [ -f commands/hook_coupon.json ]; then
-  solidcraft-cli run commands/hook_coupon.json \
-    --save models/hook-test-coupon.sc \
-    --out output/stl/hook-test-coupon.stl \
-    --out output/step/hook-test-coupon.step \
-    --json-out output/reports/coupon_build_results.json --results --param-check strict
-fi
+solidcraft-cli run commands/hook_coupon.json \
+  --save models/hook-test-coupon.sc \
+  --out output/stl/hook-test-coupon.stl \
+  --out output/step/hook-test-coupon.step \
+  --json-out output/reports/coupon_build_results.json --results --param-check strict
+solidcraft-cli eval models/hook-test-coupon.sc --json-out output/reports/coupon_measure.json
+solidcraft-cli eval output/step/hackathon-medal-rack.step --json-out output/reports/step_measure.json
+cp models/hackathon-medal-rack.sc ../hackrack.sc
+for ext in stl step 3mf; do
+  cp "output/$ext/hackathon-medal-rack.$ext" "../hackrack.$ext"
+done
 echo "SolidCraft build complete: $root/models"

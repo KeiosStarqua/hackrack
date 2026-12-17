@@ -18,22 +18,22 @@
     "value": 8.0
   },
   {
-    "display_value": 20.0,
+    "display_value": 17.0,
     "name": "frame_side_width",
     "unit": "mm",
-    "value": 20.0
+    "value": 17.0
   },
   {
-    "display_value": 15.0,
+    "display_value": 18.0,
     "name": "corner_chamfer",
     "unit": "mm",
-    "value": 15.0
+    "value": 18.0
   },
   {
-    "display_value": 4.0,
+    "display_value": 7.0,
     "name": "bottom_clearance",
     "unit": "mm",
-    "value": 4.0
+    "value": 7.0
   },
   {
     "display_value": 60.0,
@@ -48,28 +48,22 @@
     "value": 27.0
   },
   {
-    "display_value": 2.5,
+    "display_value": 3.2,
     "name": "text_extrusion",
     "unit": "mm",
-    "value": 2.5
+    "value": 3.2
   },
   {
-    "display_value": 2.0,
+    "display_value": 2.6,
     "name": "text_letter_spacing",
     "unit": "mm",
-    "value": 2.0
+    "value": 2.6
   },
   {
-    "display_value": 3.0,
-    "name": "panel_top_gap",
-    "unit": "mm",
-    "value": 3.0
-  },
-  {
-    "display_value": 250.0,
+    "display_value": 242.0,
     "name": "panel_width",
     "unit": "mm",
-    "value": 250.0
+    "value": 242.0
   },
   {
     "display_value": 65.0,
@@ -102,10 +96,10 @@
     "value": 0.25
   },
   {
-    "display_value": 8.0,
+    "display_value": 4.0,
     "name": "panel_band_margin",
     "unit": "mm",
-    "value": 8.0
+    "value": 4.0
   },
   {
     "display_value": 3.0,
@@ -114,22 +108,22 @@
     "value": 3.0
   },
   {
-    "display_value": 16.0,
+    "display_value": 18.0,
     "name": "rail_height",
     "unit": "mm",
-    "value": 16.0
+    "value": 18.0
   },
   {
-    "display_value": 8.0,
+    "display_value": 12.0,
     "name": "rail_thickness",
     "unit": "mm",
-    "value": 8.0
+    "value": 12.0
   },
   {
-    "display_value": 48.0,
+    "display_value": 52.0,
     "name": "rail_spacing",
     "unit": "mm",
-    "value": 48.0
+    "value": 52.0
   },
   {
     "display_value": 7.0,
@@ -138,10 +132,10 @@
     "value": 7.0
   },
   {
-    "display_value": 10.0,
+    "display_value": 11.0,
     "name": "hook_width",
     "unit": "mm",
-    "value": 10.0
+    "value": 11.0
   },
   {
     "display_value": 6.0,
@@ -156,10 +150,10 @@
     "value": 22.0
   },
   {
-    "display_value": 22.0,
+    "display_value": 27.0,
     "name": "hook_drop",
     "unit": "mm",
-    "value": 22.0
+    "value": 27.0
   },
   {
     "display_value": 10.0,
@@ -168,10 +162,10 @@
     "value": 10.0
   },
   {
-    "display_value": 45.0,
+    "display_value": 36.0,
     "name": "hook_spacing",
     "unit": "mm",
-    "value": 45.0
+    "value": 36.0
   },
   {
     "display_value": 4.0,
@@ -180,58 +174,58 @@
     "value": 4.0
   },
   {
-    "display_value": 2.0,
-    "name": "hook_tip_radius",
-    "unit": "mm",
-    "value": 2.0
-  },
-  {
-    "display_value": 5.0,
-    "name": "mounting_hole_diameter",
-    "unit": "mm",
-    "value": 5.0
-  },
-  {
-    "display_value": 10.0,
-    "name": "screw_head_recess_diameter",
-    "unit": "mm",
-    "value": 10.0
-  },
-  {
     "display_value": 3.0,
-    "name": "screw_head_recess_depth",
+    "name": "hook_tip_radius",
     "unit": "mm",
     "value": 3.0
   },
   {
-    "display_value": 15.0,
+    "display_value": 5.6,
+    "name": "mounting_hole_diameter",
+    "unit": "mm",
+    "value": 5.6
+  },
+  {
+    "display_value": 11.0,
+    "name": "screw_head_recess_diameter",
+    "unit": "mm",
+    "value": 11.0
+  },
+  {
+    "display_value": 3.6,
+    "name": "screw_head_recess_depth",
+    "unit": "mm",
+    "value": 3.6
+  },
+  {
+    "display_value": 18.0,
     "name": "mounting_edge_distance",
     "unit": "mm",
-    "value": 15.0
+    "value": 18.0
   },
   {
-    "display_value": 1.5,
+    "display_value": 1.4,
     "name": "circuit_trace_width",
     "unit": "mm",
-    "value": 1.5
-  },
-  {
-    "display_value": 0.8,
-    "name": "circuit_trace_height",
-    "unit": "mm",
-    "value": 0.8
-  },
-  {
-    "display_value": 3.5,
-    "name": "circuit_terminal_diameter",
-    "unit": "mm",
-    "value": 3.5
+    "value": 1.4
   },
   {
     "display_value": 1.2,
-    "name": "accent_height",
+    "name": "circuit_trace_height",
     "unit": "mm",
     "value": 1.2
+  },
+  {
+    "display_value": 4.2,
+    "name": "circuit_terminal_diameter",
+    "unit": "mm",
+    "value": 4.2
+  },
+  {
+    "display_value": 1.8,
+    "name": "accent_height",
+    "unit": "mm",
+    "value": 1.8
   },
   {
     "display_value": 0.25,
@@ -252,70 +246,124 @@
     "value": 256.0
   },
   {
-    "display_value": -91.0,
+    "display_value": 6.0,
+    "name": "opening_radius",
+    "unit": "mm",
+    "value": 6.0
+  },
+  {
+    "display_value": 1.6,
+    "name": "edge_bevel",
+    "unit": "mm",
+    "value": 1.6
+  },
+  {
+    "display_value": 2.5,
+    "name": "rail_bevel",
+    "unit": "mm",
+    "value": 2.5
+  },
+  {
+    "display_value": 2.4,
+    "name": "armor_height",
+    "unit": "mm",
+    "value": 2.4
+  },
+  {
+    "display_value": 0.7,
+    "name": "channel_depth",
+    "unit": "mm",
+    "value": 0.7
+  },
+  {
+    "display_value": 0.45,
+    "name": "channel_margin",
+    "unit": "mm",
+    "value": 0.45
+  },
+  {
+    "display_value": 2.1,
+    "name": "stripe_inset",
+    "unit": "mm",
+    "value": 2.1
+  },
+  {
+    "display_value": 0.8,
+    "name": "stripe_depth",
+    "unit": "mm",
+    "value": 0.8
+  },
+  {
+    "display_value": 8.0,
+    "name": "panel_gap",
+    "unit": "mm",
+    "value": 8.0
+  },
+  {
+    "display_value": -109.0,
     "name": "rail_y_bottom",
     "unit": "mm",
-    "value": -91.0
+    "value": -109.0
   },
   {
-    "display_value": 5.0,
+    "display_value": -5.0,
     "name": "rail_y_top",
     "unit": "mm",
-    "value": 5.0
+    "value": -5.0
   },
   {
-    "display_value": 17.0,
+    "display_value": 16.0,
     "name": "panel_bottom",
     "unit": "mm",
-    "value": 17.0
+    "value": 16.0
   },
   {
-    "display_value": 49.5,
+    "display_value": 48.5,
     "name": "panel_center_y",
     "unit": "mm",
-    "value": 49.5
+    "value": 48.5
   },
   {
-    "display_value": 9.0,
+    "display_value": 12.0,
     "name": "panel_band_bottom",
     "unit": "mm",
-    "value": 9.0
+    "value": 12.0
   },
   {
-    "display_value": 90.0,
+    "display_value": 85.0,
     "name": "panel_band_top",
     "unit": "mm",
-    "value": 90.0
+    "value": 85.0
   },
   {
-    "display_value": -135.0,
+    "display_value": -108.0,
     "name": "hook_x0",
     "unit": "mm",
-    "value": -135.0
+    "value": -108.0
   },
   {
-    "display_value": -25.0,
+    "display_value": -41.0,
     "name": "hook_top_y_bottom",
     "unit": "mm",
-    "value": -25.0
+    "value": -41.0
   },
   {
-    "display_value": -121.0,
+    "display_value": -145.0,
     "name": "hook_bottom_y_bottom",
     "unit": "mm",
-    "value": -121.0
+    "value": -145.0
   },
   {
-    "display_value": 145.0,
+    "display_value": 142.0,
     "name": "mount_hole_x",
     "unit": "mm",
-    "value": 145.0
+    "value": 142.0
   },
   {
-    "display_value": 130.0,
+    "display_value": 127.0,
     "name": "mount_hole_y",
     "unit": "mm",
-    "value": 130.0
+    "value": 127.0
   },
   {
     "bodies": [
@@ -326,24 +374,396 @@
       "CouponBase"
     ],
     "feature": 1,
-    "ms": 3.881241,
+    "ms": 3.965395,
     "name": "CouponBase",
     "removed_bodies": [],
     "warning": null
   },
   {
-    "bodies": [
-      "CouponBase"
+    "attachment": "fixed",
+    "created": {
+      "constraints": [],
+      "curves": [],
+      "dimensions": [],
+      "points": []
+    },
+    "name": "CouponHookProfileSketch",
+    "projected": null,
+    "sketch": 2,
+    "sketching_view": 1
+  },
+  {
+    "constraints": [
+      "k1"
     ],
-    "changed_bodies": [
-      "CouponBase"
+    "created": {
+      "constraints": [
+        "k1"
+      ],
+      "curves": [
+        "l1",
+        "l2",
+        "l3",
+        "l4",
+        "l5",
+        "l6",
+        "l7",
+        "l8",
+        "l9",
+        "l10"
+      ],
+      "dimensions": [],
+      "points": [
+        "p1",
+        "p2",
+        "p3",
+        "p4",
+        "p5",
+        "p6",
+        "p7",
+        "p8",
+        "p9",
+        "l1.start"
+      ]
+    },
+    "curves": [
+      "l1",
+      "l2",
+      "l3",
+      "l4",
+      "l5",
+      "l6",
+      "l7",
+      "l8",
+      "l9",
+      "l10"
     ],
-    "created_bodies": [],
-    "feature": 2,
-    "ms": 7.187493,
-    "name": "CouponHookStem",
-    "removed_bodies": [],
-    "warning": null
+    "sketch": {
+      "dof": 0,
+      "solved": true
+    }
+  },
+  {
+    "constraints": [
+      "k4",
+      "k5",
+      "k6"
+    ],
+    "created": {
+      "constraints": [
+        "k2",
+        "k3",
+        "k4",
+        "k5"
+      ],
+      "curves": [
+        "a1"
+      ],
+      "dimensions": [
+        "k6"
+      ],
+      "points": [
+        "corner1",
+        "p10",
+        "p11",
+        "a1.center"
+      ]
+    },
+    "curves": [
+      "a1"
+    ],
+    "moved_to_virtual_corner": [],
+    "param": "d5",
+    "sketch": {
+      "dof": 0,
+      "solved": true
+    },
+    "virtual_corners": [
+      "corner1"
+    ]
+  },
+  {
+    "constraints": [
+      "k9",
+      "k10",
+      "k11"
+    ],
+    "created": {
+      "constraints": [
+        "k7",
+        "k8",
+        "k9",
+        "k10"
+      ],
+      "curves": [
+        "a2"
+      ],
+      "dimensions": [
+        "k11"
+      ],
+      "points": [
+        "corner2",
+        "p12",
+        "p13",
+        "a2.center"
+      ]
+    },
+    "curves": [
+      "a2"
+    ],
+    "moved_to_virtual_corner": [],
+    "param": "d6",
+    "sketch": {
+      "dof": 0,
+      "solved": true
+    },
+    "virtual_corners": [
+      "corner2"
+    ]
+  },
+  {
+    "constraints": [
+      "k14",
+      "k15",
+      "k16"
+    ],
+    "created": {
+      "constraints": [
+        "k12",
+        "k13",
+        "k14",
+        "k15"
+      ],
+      "curves": [
+        "a3"
+      ],
+      "dimensions": [
+        "k16"
+      ],
+      "points": [
+        "corner3",
+        "p14",
+        "p15",
+        "a3.center"
+      ]
+    },
+    "curves": [
+      "a3"
+    ],
+    "moved_to_virtual_corner": [],
+    "param": "d7",
+    "sketch": {
+      "dof": 0,
+      "solved": true
+    },
+    "virtual_corners": [
+      "corner3"
+    ]
+  },
+  {
+    "constraints": [
+      "k19",
+      "k20",
+      "k21"
+    ],
+    "created": {
+      "constraints": [
+        "k17",
+        "k18",
+        "k19",
+        "k20"
+      ],
+      "curves": [
+        "a4"
+      ],
+      "dimensions": [
+        "k21"
+      ],
+      "points": [
+        "corner4",
+        "p16",
+        "p17",
+        "a4.center"
+      ]
+    },
+    "curves": [
+      "a4"
+    ],
+    "moved_to_virtual_corner": [],
+    "param": "d8",
+    "sketch": {
+      "dof": 0,
+      "solved": true
+    },
+    "virtual_corners": [
+      "corner4"
+    ]
+  },
+  {
+    "constraints": [
+      "k24",
+      "k25",
+      "k26"
+    ],
+    "created": {
+      "constraints": [
+        "k22",
+        "k23",
+        "k24",
+        "k25"
+      ],
+      "curves": [
+        "a5"
+      ],
+      "dimensions": [
+        "k26"
+      ],
+      "points": [
+        "corner5",
+        "p18",
+        "p19",
+        "a5.center"
+      ]
+    },
+    "curves": [
+      "a5"
+    ],
+    "moved_to_virtual_corner": [],
+    "param": "d9",
+    "sketch": {
+      "dof": 0,
+      "solved": true
+    },
+    "virtual_corners": [
+      "corner5"
+    ]
+  },
+  {
+    "constraints": [
+      "k29",
+      "k30",
+      "k31"
+    ],
+    "created": {
+      "constraints": [
+        "k28",
+        "k29",
+        "k30"
+      ],
+      "curves": [
+        "a6"
+      ],
+      "dimensions": [
+        "k31"
+      ],
+      "points": [
+        "corner6",
+        "p21",
+        "a6.center"
+      ]
+    },
+    "curves": [
+      "a6"
+    ],
+    "moved_to_virtual_corner": [],
+    "param": "d10",
+    "sketch": {
+      "dof": 2,
+      "solved": true
+    },
+    "virtual_corners": [
+      "corner6"
+    ]
+  },
+  {
+    "constraints": [
+      "k34",
+      "k35",
+      "k36"
+    ],
+    "created": {
+      "constraints": [
+        "k32",
+        "k33",
+        "k34",
+        "k35"
+      ],
+      "curves": [
+        "a7"
+      ],
+      "dimensions": [
+        "k36"
+      ],
+      "points": [
+        "corner7",
+        "p22",
+        "p23",
+        "a7.center"
+      ]
+    },
+    "curves": [
+      "a7"
+    ],
+    "moved_to_virtual_corner": [],
+    "param": "d11",
+    "sketch": {
+      "dof": 2,
+      "solved": true
+    },
+    "virtual_corners": [
+      "corner7"
+    ]
+  },
+  {
+    "constraints": [
+      "k39",
+      "k40",
+      "k41"
+    ],
+    "created": {
+      "constraints": [
+        "k37",
+        "k38",
+        "k39",
+        "k40"
+      ],
+      "curves": [
+        "a8"
+      ],
+      "dimensions": [
+        "k41"
+      ],
+      "points": [
+        "corner8",
+        "p24",
+        "p25",
+        "a8.center"
+      ]
+    },
+    "curves": [
+      "a8"
+    ],
+    "moved_to_virtual_corner": [],
+    "param": "d12",
+    "sketch": {
+      "dof": 2,
+      "solved": true
+    },
+    "virtual_corners": [
+      "corner8"
+    ]
+  },
+  {
+    "dof": 2,
+    "failing": [],
+    "planar_dof": 2,
+    "profiles": 1,
+    "status": "solved",
+    "wires_solve": null
+  },
+  {
+    "profiles": 1,
+    "sketch": 2
   },
   {
     "bodies": [
@@ -354,8 +774,8 @@
     ],
     "created_bodies": [],
     "feature": 3,
-    "ms": 8.91232,
-    "name": "CouponHookShelf",
+    "ms": 38.340433,
+    "name": "CouponHookProfile",
     "removed_bodies": [],
     "warning": null
   },
@@ -368,21 +788,7 @@
     ],
     "created_bodies": [],
     "feature": 4,
-    "ms": 9.808677999999999,
-    "name": "CouponHookLip",
-    "removed_bodies": [],
-    "warning": null
-  },
-  {
-    "bodies": [
-      "CouponBase"
-    ],
-    "changed_bodies": [
-      "CouponBase"
-    ],
-    "created_bodies": [],
-    "feature": 5,
-    "ms": 13.217855,
+    "ms": 15.703931,
     "name": "CouponJointHole",
     "removed_bodies": [],
     "warning": null
@@ -396,15 +802,15 @@
     "created_bodies": [
       "CouponPin"
     ],
-    "feature": 6,
-    "ms": 3.531428,
+    "feature": 5,
+    "ms": 3.237898,
     "name": "CouponPin",
     "removed_bodies": [],
     "warning": null
   },
   {
     "appearance": {
-      "color": "#30343a",
+      "color": "#343b45",
       "name": "Custom",
       "opacity": 1.0
     },
@@ -416,7 +822,7 @@
   },
   {
     "appearance": {
-      "color": "#168be5",
+      "color": "#167ed6",
       "name": "Custom",
       "opacity": 1.0
     },

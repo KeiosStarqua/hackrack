@@ -1,0 +1,44 @@
+{
+  "commands": [
+    {
+      "command": "file.export",
+      "params": {
+        "path": "output/3mf/Quadrant_TL.3mf",
+        "bodies": [
+          "Frame_TL",
+          "Decor_TL"
+        ]
+      }
+    },
+    {
+      "command": "file.export",
+      "params": {
+        "path": "output/3mf/Quadrant_TR.3mf",
+        "bodies": [
+          "Frame_TR",
+          "Decor_TR"
+        ]
+      }
+    },
+    {
+      "command": "file.export",
+      "params": {
+        "path": "output/3mf/Quadrant_BL.3mf",
+        "bodies": [
+          "Frame_BL",
+          "Decor_BL"
+        ]
+      }
+    },
+    {
+      "command": "file.export",
+      "params": {
+        "path": "output/3mf/Quadrant_BR.3mf",
+        "bodies": [
+          "Frame_BR",
+          "Decor_BR"
+        ]
+      }
+    }
+  ]
+}

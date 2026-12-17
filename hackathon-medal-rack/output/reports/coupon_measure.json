@@ -1,45 +1,45 @@
 {
   "bodies": [
     {
-      "area_mm2": 5444.722339297276,
+      "area_mm2": 5263.883115709242,
       "bbox": {
         "max": [
           30.0,
-          10.0,
+          9.0,
           30.0
         ],
         "min": [
           -30.0,
-          -30.0,
+          -36.0,
           0.0
         ]
       },
       "center_of_mass": [
-        -0.14428274704624997,
-        -5.1987689558857335,
-        7.16799983249287
+        -0.15154759065821724,
+        -7.603633921212658,
+        6.7331338998993235
       ],
       "closed": true,
       "density_g_cm3": 1.29,
-      "edges": 45,
+      "edges": 63,
       "face_types": {
-        "cylinder": 1,
-        "plane": 16
+        "cylinder": 8,
+        "plane": 15
       },
-      "faces": 17,
+      "faces": 23,
       "kernel": {
-        "edges": 45,
-        "faces": 17,
+        "edges": 63,
+        "faces": 23,
         "shells": 1,
-        "vertices": 30
+        "vertices": 42
       },
-      "mass_g": 16.515909964183294,
+      "mass_g": 15.724175153501395,
       "material": "Default",
       "measured_by": "smlib",
       "name": "CouponBase",
       "notes": [],
-      "vertices": 30,
-      "volume_mm3": 12803.03097998705
+      "vertices": 42,
+      "volume_mm3": 12189.283064729763
     },
     {
       "area_mm2": 108.3849465488479,
@@ -115,29 +115,29 @@
     {
       "comment": "",
       "error": null,
-      "expression": "20 mm",
+      "expression": "17 mm",
       "model": false,
       "name": "frame_side_width",
       "unit": "mm",
-      "value": 20.0
+      "value": 17.0
     },
     {
       "comment": "",
       "error": null,
-      "expression": "15 mm",
+      "expression": "18 mm",
       "model": false,
       "name": "corner_chamfer",
       "unit": "mm",
-      "value": 15.0
+      "value": 18.0
     },
     {
       "comment": "",
       "error": null,
-      "expression": "4 mm",
+      "expression": "7 mm",
       "model": false,
       "name": "bottom_clearance",
       "unit": "mm",
-      "value": 4.0
+      "value": 7.0
     },
     {
       "comment": "",
@@ -160,38 +160,29 @@
     {
       "comment": "",
       "error": null,
-      "expression": "2.5 mm",
+      "expression": "3.2 mm",
       "model": false,
       "name": "text_extrusion",
       "unit": "mm",
-      "value": 2.5
+      "value": 3.2
     },
     {
       "comment": "",
       "error": null,
-      "expression": "2 mm",
+      "expression": "2.6 mm",
       "model": false,
       "name": "text_letter_spacing",
       "unit": "mm",
-      "value": 2.0
+      "value": 2.6
     },
     {
       "comment": "",
       "error": null,
-      "expression": "3 mm",
-      "model": false,
-      "name": "panel_top_gap",
-      "unit": "mm",
-      "value": 3.0
-    },
-    {
-      "comment": "",
-      "error": null,
-      "expression": "250 mm",
+      "expression": "242 mm",
       "model": false,
       "name": "panel_width",
       "unit": "mm",
-      "value": 250.0
+      "value": 242.0
     },
     {
       "comment": "",
@@ -241,11 +232,11 @@
     {
       "comment": "",
       "error": null,
-      "expression": "8 mm",
+      "expression": "4 mm",
       "model": false,
       "name": "panel_band_margin",
       "unit": "mm",
-      "value": 8.0
+      "value": 4.0
     },
     {
       "comment": "",
@@ -259,29 +250,29 @@
     {
       "comment": "",
       "error": null,
-      "expression": "16 mm",
+      "expression": "18 mm",
       "model": false,
       "name": "rail_height",
       "unit": "mm",
-      "value": 16.0
+      "value": 18.0
     },
     {
       "comment": "",
       "error": null,
-      "expression": "8 mm",
+      "expression": "12 mm",
       "model": false,
       "name": "rail_thickness",
       "unit": "mm",
-      "value": 8.0
+      "value": 12.0
     },
     {
       "comment": "",
       "error": null,
-      "expression": "48 mm",
+      "expression": "52 mm",
       "model": false,
       "name": "rail_spacing",
       "unit": "mm",
-      "value": 48.0
+      "value": 52.0
     },
     {
       "comment": "",
@@ -295,11 +286,11 @@
     {
       "comment": "",
       "error": null,
-      "expression": "10 mm",
+      "expression": "11 mm",
       "model": false,
       "name": "hook_width",
       "unit": "mm",
-      "value": 10.0
+      "value": 11.0
     },
     {
       "comment": "",
@@ -322,11 +313,11 @@
     {
       "comment": "",
       "error": null,
-      "expression": "22 mm",
+      "expression": "27 mm",
       "model": false,
       "name": "hook_drop",
       "unit": "mm",
-      "value": 22.0
+      "value": 27.0
     },
     {
       "comment": "",
@@ -340,11 +331,11 @@
     {
       "comment": "",
       "error": null,
-      "expression": "45 mm",
+      "expression": "36 mm",
       "model": false,
       "name": "hook_spacing",
       "unit": "mm",
-      "value": 45.0
+      "value": 36.0
     },
     {
       "comment": "",
@@ -358,83 +349,83 @@
     {
       "comment": "",
       "error": null,
-      "expression": "2 mm",
-      "model": false,
-      "name": "hook_tip_radius",
-      "unit": "mm",
-      "value": 2.0
-    },
-    {
-      "comment": "",
-      "error": null,
-      "expression": "5 mm",
-      "model": false,
-      "name": "mounting_hole_diameter",
-      "unit": "mm",
-      "value": 5.0
-    },
-    {
-      "comment": "",
-      "error": null,
-      "expression": "10 mm",
-      "model": false,
-      "name": "screw_head_recess_diameter",
-      "unit": "mm",
-      "value": 10.0
-    },
-    {
-      "comment": "",
-      "error": null,
       "expression": "3 mm",
       "model": false,
-      "name": "screw_head_recess_depth",
+      "name": "hook_tip_radius",
       "unit": "mm",
       "value": 3.0
     },
     {
       "comment": "",
       "error": null,
-      "expression": "15 mm",
+      "expression": "5.6 mm",
+      "model": false,
+      "name": "mounting_hole_diameter",
+      "unit": "mm",
+      "value": 5.6
+    },
+    {
+      "comment": "",
+      "error": null,
+      "expression": "11 mm",
+      "model": false,
+      "name": "screw_head_recess_diameter",
+      "unit": "mm",
+      "value": 11.0
+    },
+    {
+      "comment": "",
+      "error": null,
+      "expression": "3.6 mm",
+      "model": false,
+      "name": "screw_head_recess_depth",
+      "unit": "mm",
+      "value": 3.6
+    },
+    {
+      "comment": "",
+      "error": null,
+      "expression": "18 mm",
       "model": false,
       "name": "mounting_edge_distance",
       "unit": "mm",
-      "value": 15.0
+      "value": 18.0
     },
     {
       "comment": "",
       "error": null,
-      "expression": "1.5 mm",
+      "expression": "1.4 mm",
       "model": false,
       "name": "circuit_trace_width",
       "unit": "mm",
-      "value": 1.5
-    },
-    {
-      "comment": "",
-      "error": null,
-      "expression": "0.8 mm",
-      "model": false,
-      "name": "circuit_trace_height",
-      "unit": "mm",
-      "value": 0.8
-    },
-    {
-      "comment": "",
-      "error": null,
-      "expression": "3.5 mm",
-      "model": false,
-      "name": "circuit_terminal_diameter",
-      "unit": "mm",
-      "value": 3.5
+      "value": 1.4
     },
     {
       "comment": "",
       "error": null,
       "expression": "1.2 mm",
       "model": false,
-      "name": "accent_height",
+      "name": "circuit_trace_height",
       "unit": "mm",
       "value": 1.2
+    },
+    {
+      "comment": "",
+      "error": null,
+      "expression": "4.2 mm",
+      "model": false,
+      "name": "circuit_terminal_diameter",
+      "unit": "mm",
+      "value": 4.2
+    },
+    {
+      "comment": "",
+      "error": null,
+      "expression": "1.8 mm",
+      "model": false,
+      "name": "accent_height",
+      "unit": "mm",
+      "value": 1.8
     },
     {
       "comment": "",
@@ -466,11 +457,92 @@
     {
       "comment": "",
       "error": null,
-      "expression": "-rack_height/2 + frame_side_width + bottom_clearance + hook_drop + rail_height/2",
+      "expression": "6 mm",
+      "model": false,
+      "name": "opening_radius",
+      "unit": "mm",
+      "value": 6.0
+    },
+    {
+      "comment": "",
+      "error": null,
+      "expression": "1.6 mm",
+      "model": false,
+      "name": "edge_bevel",
+      "unit": "mm",
+      "value": 1.6
+    },
+    {
+      "comment": "",
+      "error": null,
+      "expression": "2.5 mm",
+      "model": false,
+      "name": "rail_bevel",
+      "unit": "mm",
+      "value": 2.5
+    },
+    {
+      "comment": "",
+      "error": null,
+      "expression": "2.4 mm",
+      "model": false,
+      "name": "armor_height",
+      "unit": "mm",
+      "value": 2.4
+    },
+    {
+      "comment": "",
+      "error": null,
+      "expression": "0.7 mm",
+      "model": false,
+      "name": "channel_depth",
+      "unit": "mm",
+      "value": 0.7
+    },
+    {
+      "comment": "",
+      "error": null,
+      "expression": "0.45 mm",
+      "model": false,
+      "name": "channel_margin",
+      "unit": "mm",
+      "value": 0.45
+    },
+    {
+      "comment": "",
+      "error": null,
+      "expression": "2.1 mm",
+      "model": false,
+      "name": "stripe_inset",
+      "unit": "mm",
+      "value": 2.1
+    },
+    {
+      "comment": "",
+      "error": null,
+      "expression": "0.8 mm",
+      "model": false,
+      "name": "stripe_depth",
+      "unit": "mm",
+      "value": 0.8
+    },
+    {
+      "comment": "",
+      "error": null,
+      "expression": "8 mm",
+      "model": false,
+      "name": "panel_gap",
+      "unit": "mm",
+      "value": 8.0
+    },
+    {
+      "comment": "",
+      "error": null,
+      "expression": "-rack_height/2 + hook_drop + rail_height/2",
       "model": false,
       "name": "rail_y_bottom",
       "unit": "mm",
-      "value": -91.0
+      "value": -109.0
     },
     {
       "comment": "",
@@ -479,16 +551,16 @@
       "model": false,
       "name": "rail_y_top",
       "unit": "mm",
-      "value": 5.0
+      "value": -5.0
     },
     {
       "comment": "",
       "error": null,
-      "expression": "rail_y_top + rail_height/2 + 4",
+      "expression": "rail_y_top + rail_height/2 + panel_gap + panel_band_margin",
       "model": false,
       "name": "panel_bottom",
       "unit": "mm",
-      "value": 17.0
+      "value": 16.0
     },
     {
       "comment": "",
@@ -497,7 +569,7 @@
       "model": false,
       "name": "panel_center_y",
       "unit": "mm",
-      "value": 49.5
+      "value": 48.5
     },
     {
       "comment": "",
@@ -506,7 +578,7 @@
       "model": false,
       "name": "panel_band_bottom",
       "unit": "mm",
-      "value": 9.0
+      "value": 12.0
     },
     {
       "comment": "",
@@ -515,7 +587,7 @@
       "model": false,
       "name": "panel_band_top",
       "unit": "mm",
-      "value": 90.0
+      "value": 85.0
     },
     {
       "comment": "",
@@ -524,7 +596,7 @@
       "model": false,
       "name": "hook_x0",
       "unit": "mm",
-      "value": -135.0
+      "value": -108.0
     },
     {
       "comment": "",
@@ -533,7 +605,7 @@
       "model": false,
       "name": "hook_top_y_bottom",
       "unit": "mm",
-      "value": -25.0
+      "value": -41.0
     },
     {
       "comment": "",
@@ -542,7 +614,7 @@
       "model": false,
       "name": "hook_bottom_y_bottom",
       "unit": "mm",
-      "value": -121.0
+      "value": -145.0
     },
     {
       "comment": "",
@@ -551,7 +623,7 @@
       "model": false,
       "name": "mount_hole_x",
       "unit": "mm",
-      "value": 145.0
+      "value": 142.0
     },
     {
       "comment": "",
@@ -560,15 +632,98 @@
       "model": false,
       "name": "mount_hole_y",
       "unit": "mm",
-      "value": 130.0
+      "value": 127.0
+    },
+    {
+      "comment": "",
+      "error": null,
+      "expression": "hook_root_radius",
+      "model": true,
+      "name": "d5",
+      "unit": "mm",
+      "value": 4.0
+    },
+    {
+      "comment": "",
+      "error": null,
+      "expression": "hook_root_radius + hook_thickness",
+      "model": true,
+      "name": "d6",
+      "unit": "mm",
+      "value": 10.0
+    },
+    {
+      "comment": "",
+      "error": null,
+      "expression": "hook_tip_radius",
+      "model": true,
+      "name": "d7",
+      "unit": "mm",
+      "value": 3.0
+    },
+    {
+      "comment": "",
+      "error": null,
+      "expression": "hook_tip_radius + hook_thickness",
+      "model": true,
+      "name": "d8",
+      "unit": "mm",
+      "value": 9.0
+    },
+    {
+      "comment": "",
+      "error": null,
+      "expression": "hook_tip_radius",
+      "model": true,
+      "name": "d9",
+      "unit": "mm",
+      "value": 3.0
+    },
+    {
+      "comment": "",
+      "error": null,
+      "expression": "hook_tip_radius",
+      "model": true,
+      "name": "d10",
+      "unit": "mm",
+      "value": 3.0
+    },
+    {
+      "comment": "",
+      "error": null,
+      "expression": "hook_root_radius",
+      "model": true,
+      "name": "d11",
+      "unit": "mm",
+      "value": 4.0
+    },
+    {
+      "comment": "",
+      "error": null,
+      "expression": "hook_root_radius",
+      "model": true,
+      "name": "d12",
+      "unit": "mm",
+      "value": 4.0
     }
   ],
-  "sketches": [],
+  "sketches": [
+    {
+      "curves": 17,
+      "dof": 2,
+      "id": 2,
+      "name": "CouponHookProfileSketch",
+      "profiles": 1,
+      "status": "solved",
+      "visible": false,
+      "wires_ok": true
+    }
+  ],
   "timeline": [
     {
       "error": null,
       "id": 1,
-      "ms": 3.881241,
+      "ms": 3.965395,
       "name": "CouponBase",
       "rolled_back": false,
       "suppressed": false,
@@ -578,37 +733,27 @@
     {
       "error": null,
       "id": 2,
-      "ms": 7.187493,
-      "name": "CouponHookStem",
+      "ms": 0.6957369999999999,
+      "name": "CouponHookProfileSketch",
       "rolled_back": false,
       "suppressed": false,
-      "type": "BoxFeature",
+      "type": "Sketch",
       "warning": null
     },
     {
       "error": null,
       "id": 3,
-      "ms": 8.91232,
-      "name": "CouponHookShelf",
+      "ms": 38.340433,
+      "name": "CouponHookProfile",
       "rolled_back": false,
       "suppressed": false,
-      "type": "BoxFeature",
+      "type": "ExtrudeFeature",
       "warning": null
     },
     {
       "error": null,
       "id": 4,
-      "ms": 9.808677999999999,
-      "name": "CouponHookLip",
-      "rolled_back": false,
-      "suppressed": false,
-      "type": "BoxFeature",
-      "warning": null
-    },
-    {
-      "error": null,
-      "id": 5,
-      "ms": 13.217855,
+      "ms": 15.703931,
       "name": "CouponJointHole",
       "rolled_back": false,
       "suppressed": false,
@@ -617,8 +762,8 @@
     },
     {
       "error": null,
-      "id": 6,
-      "ms": 3.531428,
+      "id": 5,
+      "ms": 3.237898,
       "name": "CouponPin",
       "rolled_back": false,
       "suppressed": false,
@@ -627,12 +772,12 @@
     }
   ],
   "total": {
-    "area_mm2": 5553.107285846125,
-    "edges": 48,
-    "faces": 20,
-    "mass_g": 16.607094690953737,
+    "area_mm2": 5372.26806225809,
+    "edges": 66,
+    "faces": 26,
+    "mass_g": 15.815359880271838,
     "open_bodies_skipped": 0,
-    "vertices": 32,
-    "volume_mm3": 12873.71681469282
+    "vertices": 44,
+    "volume_mm3": 12259.968899435533
   }
 }

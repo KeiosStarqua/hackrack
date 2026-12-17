@@ -57,18 +57,36 @@
     {
       "command": "file.export_stl",
       "params": {
-        "path": "output/stl/parts/Decor_Left.stl",
+        "path": "output/stl/parts/Decor_TL.stl",
         "bodies": [
-          "Decor_Left"
+          "Decor_TL"
         ]
       }
     },
     {
       "command": "file.export_stl",
       "params": {
-        "path": "output/stl/parts/Decor_Right.stl",
+        "path": "output/stl/parts/Decor_TR.stl",
         "bodies": [
-          "Decor_Right"
+          "Decor_TR"
+        ]
+      }
+    },
+    {
+      "command": "file.export_stl",
+      "params": {
+        "path": "output/stl/parts/Decor_BL.stl",
+        "bodies": [
+          "Decor_BL"
+        ]
+      }
+    },
+    {
+      "command": "file.export_stl",
+      "params": {
+        "path": "output/stl/parts/Decor_BR.stl",
+        "bodies": [
+          "Decor_BR"
         ]
       }
     },

@@ -14,11 +14,11 @@
     {
       "name": "Frame_TR",
       "size_mm": [
-        182.5,
-        175.0,
+        185.0,
+        189.5,
         30.0
       ],
-      "volume_mm3": 183892.12,
+      "volume_mm3": 209516.11,
       "closed": true,
       "shells": 1,
       "fits_bed_256_with_2mm_margin": true
@@ -26,11 +26,11 @@
     {
       "name": "DisplayPanel",
       "size_mm": [
-        250.0,
+        242.0,
         65.0,
         4.0
       ],
-      "volume_mm3": 64914.16,
+      "volume_mm3": 62725.41,
       "closed": true,
       "shells": 1,
       "fits_bed_256_with_2mm_margin": true
@@ -38,35 +38,35 @@
     {
       "name": "HeaderText",
       "size_mm": [
-        251.25,
-        27.79,
-        2.5
+        240.0,
+        27.0,
+        3.2
       ],
-      "volume_mm3": 7543.42,
+      "volume_mm3": 11484.64,
       "closed": true,
       "shells": 9,
       "fits_bed_256_with_2mm_margin": true
     },
     {
-      "name": "Decor_Right",
+      "name": "Decor_TR",
       "size_mm": [
-        194.0,
-        196.75,
-        1.2
+        182.0,
+        186.5,
+        23.8
       ],
-      "volume_mm3": 3346.57,
+      "volume_mm3": 4268.28,
       "closed": true,
-      "shells": 9,
+      "shells": 24,
       "fits_bed_256_with_2mm_margin": true
     },
     {
       "name": "Frame_TL",
       "size_mm": [
-        137.5,
-        175.0,
+        135.0,
+        189.5,
         30.0
       ],
-      "volume_mm3": 142029.62,
+      "volume_mm3": 159345.65,
       "closed": true,
       "shells": 1,
       "fits_bed_256_with_2mm_margin": true
@@ -74,11 +74,11 @@
     {
       "name": "Frame_BR",
       "size_mm": [
-        182.5,
-        115.0,
+        185.0,
+        100.5,
         30.0
       ],
-      "volume_mm3": 111438.71,
+      "volume_mm3": 107653.04,
       "closed": true,
       "shells": 1,
       "fits_bed_256_with_2mm_margin": true
@@ -86,25 +86,49 @@
     {
       "name": "Frame_BL",
       "size_mm": [
-        137.5,
-        115.0,
+        135.0,
+        100.5,
         30.0
       ],
-      "volume_mm3": 86078.71,
+      "volume_mm3": 80535.04,
       "closed": true,
       "shells": 1,
       "fits_bed_256_with_2mm_margin": true
     },
     {
-      "name": "Decor_Left",
+      "name": "Decor_TL",
       "size_mm": [
-        118.0,
-        195.0,
-        1.2
+        132.0,
+        186.5,
+        23.8
       ],
-      "volume_mm3": 1464.97,
+      "volume_mm3": 2955.82,
       "closed": true,
-      "shells": 6,
+      "shells": 20,
+      "fits_bed_256_with_2mm_margin": true
+    },
+    {
+      "name": "Decor_BR",
+      "size_mm": [
+        181.0,
+        98.4,
+        23.8
+      ],
+      "volume_mm3": 3243.39,
+      "closed": true,
+      "shells": 22,
+      "fits_bed_256_with_2mm_margin": true
+    },
+    {
+      "name": "Decor_BL",
+      "size_mm": [
+        131.1,
+        98.4,
+        23.8
+      ],
+      "volume_mm3": 1609.65,
+      "closed": true,
+      "shells": 16,
       "fits_bed_256_with_2mm_margin": true
     },
     {
@@ -195,13 +219,13 @@
   "orientation_notes": {
     "Frame_*": "Print rear mounting face down (Z minimum on bed); use tree supports beneath hook shelves/lips and openings.",
     "DisplayPanel": "Print flat on its rear face; no supports required.",
-    "HeaderText": "Print flat on rear face; 2.5 mm tall letters, no supports required.",
-    "Decor_Left/Right": "Print flat on rear face (1.2 mm tall raised traces and accents); enclosure/brim may help thin islands.",
+    "HeaderText": "Print flat on rear face; 3.2 mm tall letters, no supports required.",
+    "Decor_*": "Co-print with matching frame quadrant at saved coordinates. Different Z levels, never auto-drop individual shells.",
     "JointPin*": "Print one pin and replicate; standing upright on the circular end gives best hoop strength, or lay flat with light supports."
   },
   "overhang_heuristic_full_flat": {
     "threshold": "downward-facing triangles n_z < -0.5 when frame rear is on the bed",
-    "area_fraction": 0.3837
+    "area_fraction": 0.3655
   },
   "slicer": {
     "material": "PETG",
@@ -210,6 +234,6 @@
     "wall_loops": "4-6",
     "infill": "30-40% gyroid",
     "supports": "tree supports under hooks on frame quadrants",
-    "colors": "matte black #30343A primary, electric blue #168BE5 accent"
+    "colors": "matte black #343B45 primary, electric blue #167ED6 accent"
   }
 }

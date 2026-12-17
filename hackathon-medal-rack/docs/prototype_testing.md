@@ -17,10 +17,10 @@ No load capacity is certified by the CAD/mesh checks. Perform physical tests:
    root/shelf for whitening, cracking, or creep. Record the first visible
    damage or permanent deformation; do not extrapolate a certified rating.
 6. **Environmental/retention test**: with representative ribbons/medals, check
-   that the 10 mm upturned lip prevents forward slip and that adjacent 45 mm
-   hooks do not collide for the intended medal widths.
-7. **Multi-color print test**: print one black frame quadrant and one blue
-   decor piece to confirm purge/color alignment and adhesion at the 8 mm
+   that the upturned lip prevents forward slip and that ribbons on
+   hooks 36 mm apart do not collide for the intended medal widths.
+7. **Multi-color print test**: print one black frame quadrant together with its blue
+   decor piece to confirm purge/color alignment and adhesion across the stepped
    front-face interface.
 
 Report actual printer, filament brand, ambient conditions, slicer version,

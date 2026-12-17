@@ -16,9 +16,9 @@ export interface ModularPlan {
 export function modularPlan(p: RackParams): ModularPlan {
   const L = layout(p);
   const clearance = num(p, "joint_clearance");
-  const xCut = -22.5; // midway between hook columns -45 and 0
-  const yCut = -30.0; // open band between top hooks and middle rail
-  const decorCutX = -38.0; // gap between rail-trace terminal and hex accent
+  const xCut = -num(p, "hook_spacing") * 25 / 36;
+  const yCut = L.railYTop - (num(p, "rail_spacing") + num(p, "hook_drop")) / 2;
+  const decorCutX = xCut;
   const side = L.side;
 
   const topTargets = ["Frame_TL", "Frame_TR"];
@@ -27,7 +27,7 @@ export function modularPlan(p: RackParams): ModularPlan {
   const rightTargets = ["Frame_TR", "Frame_BR"];
   const jointPositions: ModularPlan["jointPositions"] = [
     { seam: "vertical", x: xCut, y: L.H / 2 - 15, z: L.T / 2, targets: topTargets },
-    { seam: "vertical", x: xCut, y: -L.H / 2 + 10, z: L.T / 2, targets: bottomTargets },
+    { seam: "vertical", x: xCut, y: L.H / 2 - 47, z: L.T / 2, targets: topTargets },
     ...L.railYs.map((ry, i) => ({
       seam: "vertical" as const,
       x: xCut,
@@ -83,17 +83,21 @@ export function modularSplitCommands(p: RackParams): Cmd[] {
     },
     { command: "body.rename", params: { body: "Frame_Left", name: "Frame_TL" } },
     { command: "body.rename", params: { body: "Frame_Left (1)", name: "Frame_BL" } },
-    // Split the blue decoration islands into left/right printable halves.
-    {
-      command: "solid.split_body",
-      params: {
-        body: "Decor",
-        plane: { origin: [plan.decorCutX, 0, 0], normal: [1, 0, 0] },
-        name: "SplitDecorPrinterBed",
-      },
-    },
-    { command: "body.rename", params: { body: "Decor", name: "Decor_Right" } },
-    { command: "body.rename", params: { body: "Decor (1)", name: "Decor_Left" } },
+    // Match each accent group to its own frame quadrant for co-printing.
+    ...[0, 1, 2].flatMap((i) => {
+      const [body, plus, minus] = [
+        ["Decor", "Decor_Right", "Decor_Left"],
+        ["Decor_Right", "Decor_TR", "Decor_BR"],
+        ["Decor_Left", "Decor_TL", "Decor_BL"],
+      ][i];
+      const plane = i === 0 ? { origin: [xCut,0,0], normal: [1,0,0] }
+        : { origin: [0,yCut,0], normal: [0,1,0] };
+      return [
+        { command: "solid.split_body", params: { body, plane, name: "Separate" + body } },
+        { command: "body.rename", params: { body, name: plus } },
+        { command: "body.rename", params: { body: body + " (1)", name: minus } },
+      ];
+    }),
   ];
 
   // Drill matching alignment-pin holes into both sides of every frame seam.
@@ -154,7 +158,7 @@ export function modularAssemblyCommands(p: RackParams): Cmd[] {
   });
   cmds.push({
     command: "appearance.assign",
-    params: { bodies: ["HeaderText", "Decor_Left", "Decor_Right"], color: String(p.accent_color) },
+    params: { bodies: ["HeaderText", "Decor_TL", "Decor_TR", "Decor_BL", "Decor_BR"], color: String(p.accent_color) },
   });
   return cmds;
 }

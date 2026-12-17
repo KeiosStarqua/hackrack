@@ -1,7 +1,7 @@
 {
   "summary": {
-    "total": 52,
-    "passed": 52,
+    "total": 79,
+    "passed": 79,
     "failed": 0
   },
   "assumptions": {
@@ -13,14 +13,18 @@
     "density_g_cm3_default": 1.29,
     "note": "Mass values use SolidCraft default density and are not a material/load certification.",
     "replaceable_hooks": "not implemented in this revision (integrated J-hooks; standalone hook test coupon provided)",
-    "freecad_inspection": "not run: FreeCAD not installed in environment; STEP validation done via SolidCraft rebuild + STL mesh checks",
     "unsupported_or_deferred": [
-      "text edge chamfer (0.5 mm) not applied to sketch-text solid",
-      "hook root fillet (4 mm) and tip radius (2 mm) not modeled; hooks are rectangular J-sections",
-      "replaceable/detachable hooks not implemented; hooks integrated with frame quadrants",
-      "exploded assembly preview not generated (explode.create requires component occurrences; bodies are at root)",
-      "modular combined STL omitted because touching split bodies form non-manifold seams; individual parts are watertight"
+      "Physical load, creep, anchor retention and as-printed clearances require tests.",
+      "STL preserves touching material interfaces, use registered 3MF bodies for two colours.",
+      "Wall and contact probes sample selected sections, not a global minimum-thickness analysis."
     ]
+  },
+  "hook_section_estimate": {
+    "example_force_N": 5,
+    "moment_Nmm": 110,
+    "nominal_stress_MPa": 2.037,
+    "method": "Rectangular cantilever, 1 mm edge allowance each side, load at projection. Excludes root concentration, creep, print anisotropy, joints and wall.",
+    "rating": null
   },
   "checks": [
     {
@@ -31,17 +35,17 @@
     {
       "check": "hooks fit within rail span",
       "ok": true,
-      "detail": "280 mm span <= 280 mm"
+      "detail": "227 mm span <= 286 mm"
     },
     {
       "check": "hook spacing prevents overlap",
       "ok": true,
-      "detail": "spacing 45 mm"
+      "detail": "spacing 36 mm"
     },
     {
       "check": "frame wall >= 3 x nozzle",
       "ok": true,
-      "detail": "side wall 20 mm"
+      "detail": "side wall 17 mm"
     },
     {
       "check": "base thickness >= 3 x nozzle",
@@ -51,95 +55,175 @@
     {
       "check": "hook fillet parameter fits hook width",
       "ok": true,
-      "detail": "4 mm (fillet not yet modeled in SolidCraft timeline)"
+      "detail": "4 mm"
     },
     {
-      "check": "Frame volume matches analytic 21-hook model",
+      "check": "Rack envelope",
       "ok": true,
-      "detail": "measured 524213.66 mm3 vs expected 524213.66 mm3"
+      "detail": "[320.0, 290.0, 30.000000000000004]"
     },
     {
-      "check": "Frame bbox = 320 x 290 x 30 mm (21 hooks)",
+      "check": "Frame is one closed shell",
       "ok": true,
-      "detail": "{\"max\": [160.0, 145.0, 30.0], \"min\": [-160.0, -145.0, -1.7763568394002505e-15]}"
+      "detail": "{'edges': 2200, 'faces': 806, 'shells': 1, 'vertices': 1420}"
     },
     {
-      "check": "Frame is closed single shell",
+      "check": "Four closed bodies",
       "ok": true,
-      "detail": "closed=True shells=1 faces=243"
+      "detail": "{'area_mm2': 267102.94307051715, 'edges': 5427, 'faces': 2142, 'mass_g': 830.903890559051, 'open_bodies_skipped': 0, 'vertices': 3487, 'volume_mm3': 644111.5430690319}"
     },
     {
-      "check": "Frame has 4 cylindrical faces (2 clearance + 2 counterbores)",
+      "check": "Beveled panel volume",
       "ok": true,
-      "detail": "cylinders=4"
+      "detail": "62725.41 vs 62725.41"
     },
     {
-      "check": "DisplayPanel volume matches 250x65x4 rounded rect",
+      "check": "Recessed panel",
       "ok": true,
-      "detail": "measured 64914.16 vs expected 64914.16 mm3"
+      "detail": "{'max': [121.0, 81.0, 7.25], 'min': [-121.0, 15.99999999999999, 3.25]}"
     },
     {
-      "check": "DisplayPanel recessed inside frame front",
+      "check": "Raised lettering",
       "ok": true,
-      "detail": "panel front z=7.25 < frame front 8 mm"
+      "detail": "{'max': [120.0, 134.0, 11.200000000000015], 'min': [-120.0, 106.99999999999999, 8.0]}"
     },
     {
-      "check": "DisplayPanel closed single shell",
+      "check": "Text clears mounting rims",
       "ok": true,
-      "detail": "closed=True faces=10"
+      "detail": "{'max': [120.0, 134.0, 11.200000000000015], 'min': [-120.0, 106.99999999999999, 8.0]}"
     },
     {
-      "check": "HACKATHON text clears mounting recesses",
+      "check": "Full feature errors",
       "ok": true,
-      "detail": "text x-extent -125.62..125.62 vs limit \u00b1140.0"
+      "detail": "429 commands"
     },
     {
-      "check": "HACKATHON text raised by 2.5 mm",
+      "check": "Full warnings limited to compound bodies",
       "ok": true,
-      "detail": "z 8.00..10.50"
+      "detail": "['Combine Join keeps the 9 separate pieces of `HeaderText` in one body', 'Combine Join keeps the 36 separate pieces of `Decor` in one body', \"the joined piece doesn't touch `Decor`, so `Decor` is now in 37 separate pieces (New Body makes it a body of its own)\", \"the joined piece doesn't touch `Decor`, so `Decor` is now in 57 separate pieces (New Body makes it a body of its own)\", \"the joined piece doesn't touch `Decor`, so `Decor` is now in 58 separate pieces (New Body makes it a body of its own)\", \"the joined piece doesn't touch `Decor`, so `Decor` is now in 78 separate pieces (New Body makes it a body of its own)\"]"
     },
     {
-      "check": "HeaderText closed multi-shell body",
+      "check": "Modular feature errors",
       "ok": true,
-      "detail": "shells=9 volume=7543.4"
+      "detail": "463 commands"
     },
     {
-      "check": "Decor blue geometry present and closed",
+      "check": "Modular warnings limited to compound bodies",
       "ok": true,
-      "detail": "volume=4811.5 shells=14"
+      "detail": "['Combine Join keeps the 9 separate pieces of `HeaderText` in one body', 'Combine Join keeps the 36 separate pieces of `Decor` in one body', \"the joined piece doesn't touch `Decor`, so `Decor` is now in 37 separate pieces (New Body makes it a body of its own)\", \"the joined piece doesn't touch `Decor`, so `Decor` is now in 57 separate pieces (New Body makes it a body of its own)\", \"the joined piece doesn't touch `Decor`, so `Decor` is now in 58 separate pieces (New Body makes it a body of its own)\", \"the joined piece doesn't touch `Decor`, so `Decor` is now in 78 separate pieces (New Body makes it a body of its own)\"]"
     },
     {
-      "check": "Decor sits above front face without exceeding thickness envelope",
+      "check": "STEP round trip with closed solids",
       "ok": true,
-      "detail": "z 8.00..9.20"
+      "detail": "89 solids, volume 644111.543"
     },
     {
-      "check": "Full build has no failed timeline features",
+      "check": "HeaderText rear-face samples contact graphite",
       "ok": true,
-      "detail": "136 steps"
+      "detail": "0/640 missed []"
     },
     {
-      "check": "Modular build has no failed timeline features",
+      "check": "Decor rear-face samples contact graphite",
       "ok": true,
-      "detail": "164 steps"
+      "detail": "0/3000 missed []"
     },
     {
-      "check": "Only intentional multi-shell combine warnings present",
+      "check": "Hook stripe side contacts",
       "ok": true,
-      "detail": "JoinHeaderLetters: Combine Join keeps the 9 separate pieces of `HeaderText` in one body; CombineDecorations: Combine Join keeps the 14 separate pieces of `Decor` in one body"
+      "detail": "42 stripes, 0/3108 misses []"
+    },
+    {
+      "check": "Mount x=-142.0 radius=2.70 mm",
+      "ok": true,
+      "detail": "16 radial probes, expected levels []"
+    },
+    {
+      "check": "Mount x=-142.0 radius=2.90 mm",
+      "ok": true,
+      "detail": "16 radial probes, expected levels [0, 6.800000000000001]"
+    },
+    {
+      "check": "Mount x=-142.0 radius=5.38 mm",
+      "ok": true,
+      "detail": "16 radial probes, expected levels [0, 6.800000000000001]"
+    },
+    {
+      "check": "Mount x=-142.0 radius=5.60 mm",
+      "ok": true,
+      "detail": "16 radial probes, expected levels [0, 10.4]"
+    },
+    {
+      "check": "Mount x=142.0 radius=2.70 mm",
+      "ok": true,
+      "detail": "16 radial probes, expected levels []"
+    },
+    {
+      "check": "Mount x=142.0 radius=2.90 mm",
+      "ok": true,
+      "detail": "16 radial probes, expected levels [0, 6.800000000000001]"
+    },
+    {
+      "check": "Mount x=142.0 radius=5.38 mm",
+      "ok": true,
+      "detail": "16 radial probes, expected levels [0, 6.800000000000001]"
+    },
+    {
+      "check": "Mount x=142.0 radius=5.60 mm",
+      "ok": true,
+      "detail": "16 radial probes, expected levels [0, 10.4]"
+    },
+    {
+      "check": "Nominal screw envelope fits",
+      "ok": true,
+      "detail": "Assumed shank 5, head 10 x 3 mm. Verify actual hardware after printing."
+    },
+    {
+      "check": "Panel backing wall",
+      "ok": true,
+      "detail": "[0.0, 3.0]"
+    },
+    {
+      "check": "Rail 1 roots and bends",
+      "ok": true,
+      "detail": "7 hook sections"
+    },
+    {
+      "check": "Rail 1 through gap",
+      "ok": true,
+      "detail": "below y=-118.0"
+    },
+    {
+      "check": "Rail 2 roots and bends",
+      "ok": true,
+      "detail": "7 hook sections"
+    },
+    {
+      "check": "Rail 2 through gap",
+      "ok": true,
+      "detail": "below y=-66.0"
+    },
+    {
+      "check": "Rail 3 roots and bends",
+      "ok": true,
+      "detail": "7 hook sections"
+    },
+    {
+      "check": "Rail 3 through gap",
+      "ok": true,
+      "detail": "below y=-14.0"
     },
     {
       "check": "All modular parts fit 256x256 bed with 2 mm margin",
       "ok": true,
-      "detail": "largest width 251.25, height 196.75"
+      "detail": "largest width 242.00, height 189.50"
     },
     {
       "check": "All modular bodies closed",
       "ok": true,
-      "detail": "15 bodies"
+      "detail": "17 bodies"
     },
     {
-      "check": "Modular body set includes 4 frame quadrants, panel, text, 2 decor, 7 pins",
+      "check": "Modular body set includes 4 frame quadrants, panel, text, 4 decor, 7 pins",
       "ok": true,
       "detail": "missing=[] extra=[]"
     },
@@ -151,7 +235,7 @@
     {
       "check": "STL watertight: output/stl/hackathon-medal-rack.stl",
       "ok": true,
-      "detail": "tris=24780 bad_edges=0 volume=601482.0"
+      "detail": "tris=123338 bad_edges=0 volume=643939.11"
     },
     {
       "check": "Full assembly STL is ~320 x 290 x 30 mm",
@@ -161,82 +245,92 @@
     {
       "check": "STL watertight: output/stl/hook-test-coupon.stl",
       "ok": true,
-      "detail": "tris=18054 bad_edges=0 volume=12874.05"
+      "detail": "tris=23646 bad_edges=0 volume=12258.82"
     },
     {
       "check": "STL watertight: output/stl/parts/full/Frame.stl",
       "ok": true,
-      "detail": "tris=5716 bad_edges=0 volume=524221.18"
+      "detail": "tris=87662 bad_edges=0 volume=557671.73"
     },
     {
       "check": "STL watertight: output/stl/parts/full/DisplayPanel.stl",
       "ok": true,
-      "detail": "tris=1340 bad_edges=0 volume=64912.22"
+      "detail": "tris=4330 bad_edges=0 volume=62723.53"
     },
     {
       "check": "STL watertight: output/stl/parts/full/HeaderText.stl",
       "ok": true,
-      "detail": "tris=2930 bad_edges=0 volume=7541.85"
+      "detail": "tris=4700 bad_edges=0 volume=11484.64"
     },
     {
       "check": "STL watertight: output/stl/parts/full/Decor.stl",
       "ok": true,
-      "detail": "tris=14794 bad_edges=0 volume=4806.76"
+      "detail": "tris=26646 bad_edges=0 volume=12059.22"
     },
     {
-      "check": "STL watertight: output/stl/parts/Decor_Left.stl",
+      "check": "STL watertight: output/stl/parts/Decor_BL.stl",
       "ok": true,
-      "detail": "tris=5976 bad_edges=0 volume=1463.39"
+      "detail": "tris=6532 bad_edges=0 volume=1610.13"
     },
     {
-      "check": "STL watertight: output/stl/parts/Decor_Right.stl",
+      "check": "STL watertight: output/stl/parts/Decor_BR.stl",
       "ok": true,
-      "detail": "tris=7826 bad_edges=0 volume=3344.8"
+      "detail": "tris=7592 bad_edges=0 volume=3240.03"
+    },
+    {
+      "check": "STL watertight: output/stl/parts/Decor_TL.stl",
+      "ok": true,
+      "detail": "tris=6340 bad_edges=0 volume=2951.12"
+    },
+    {
+      "check": "STL watertight: output/stl/parts/Decor_TR.stl",
+      "ok": true,
+      "detail": "tris=8230 bad_edges=0 volume=4262.87"
     },
     {
       "check": "STL watertight: output/stl/parts/DisplayPanel.stl",
       "ok": true,
-      "detail": "tris=1340 bad_edges=0 volume=64912.22"
+      "detail": "tris=4330 bad_edges=0 volume=62723.53"
     },
     {
       "check": "STL watertight: output/stl/parts/Frame_BL.stl",
       "ok": true,
-      "detail": "tris=4626 bad_edges=0 volume=86081.42"
+      "detail": "tris=34034 bad_edges=0 volume=80518.94"
     },
     {
       "check": "STL watertight: output/stl/parts/Frame_BR.stl",
       "ok": true,
-      "detail": "tris=4508 bad_edges=0 volume=111442.12"
+      "detail": "tris=35032 bad_edges=0 volume=107628.38"
     },
     {
       "check": "STL watertight: output/stl/parts/Frame_TL.stl",
       "ok": true,
-      "detail": "tris=4686 bad_edges=0 volume=142034.32"
+      "detail": "tris=26980 bad_edges=0 volume=159346.56"
     },
     {
       "check": "STL watertight: output/stl/parts/Frame_TR.stl",
       "ok": true,
-      "detail": "tris=4836 bad_edges=0 volume=183897.45"
+      "detail": "tris=30584 bad_edges=0 volume=209513.25"
     },
     {
       "check": "STL watertight: output/stl/parts/HeaderText.stl",
       "ok": true,
-      "detail": "tris=2930 bad_edges=0 volume=7541.85"
+      "detail": "tris=4700 bad_edges=0 volume=11484.64"
     },
     {
       "check": "STL watertight: output/stl/parts/JointPin1.stl",
       "ok": true,
-      "detail": "tris=15264 bad_edges=0 volume=70.64"
+      "detail": "tris=15266 bad_edges=0 volume=70.64"
     },
     {
       "check": "STL watertight: output/stl/parts/JointPin2.stl",
       "ok": true,
-      "detail": "tris=15280 bad_edges=0 volume=70.64"
+      "detail": "tris=15264 bad_edges=0 volume=70.64"
     },
     {
       "check": "STL watertight: output/stl/parts/JointPin3.stl",
       "ok": true,
-      "detail": "tris=15264 bad_edges=0 volume=70.64"
+      "detail": "tris=15232 bad_edges=0 volume=70.64"
     },
     {
       "check": "STL watertight: output/stl/parts/JointPin4.stl",
@@ -246,27 +340,67 @@
     {
       "check": "STL watertight: output/stl/parts/JointPin5.stl",
       "ok": true,
-      "detail": "tris=15270 bad_edges=0 volume=70.64"
+      "detail": "tris=15298 bad_edges=0 volume=70.64"
     },
     {
       "check": "STL watertight: output/stl/parts/JointPin6.stl",
       "ok": true,
-      "detail": "tris=15272 bad_edges=0 volume=70.64"
+      "detail": "tris=15276 bad_edges=0 volume=70.64"
     },
     {
       "check": "STL watertight: output/stl/parts/JointPin7.stl",
       "ok": true,
-      "detail": "tris=15240 bad_edges=0 volume=70.64"
+      "detail": "tris=15256 bad_edges=0 volume=70.64"
     },
     {
       "check": "3MF multicolor materials: output/3mf/hackathon-medal-rack.3mf",
       "ok": true,
-      "detail": "objects=4 triangles=24780 colors_ok=True"
+      "detail": "objects=4 triangles=123338 colors_ok=True"
     },
     {
       "check": "3MF multicolor materials: output/3mf/hackathon-medal-rack-modular.3mf",
       "ok": true,
-      "detail": "objects=15 triangles=143602 colors_ok=True"
+      "detail": "objects=17 triangles=271230 colors_ok=True"
+    },
+    {
+      "check": "Quadrant_TL material pair",
+      "ok": true,
+      "detail": "2"
+    },
+    {
+      "check": "3MF multicolor materials: output/3mf/Quadrant_TL.3mf",
+      "ok": true,
+      "detail": "objects=2 triangles=33320 colors_ok=True"
+    },
+    {
+      "check": "Quadrant_TR material pair",
+      "ok": true,
+      "detail": "2"
+    },
+    {
+      "check": "3MF multicolor materials: output/3mf/Quadrant_TR.3mf",
+      "ok": true,
+      "detail": "objects=2 triangles=38814 colors_ok=True"
+    },
+    {
+      "check": "Quadrant_BL material pair",
+      "ok": true,
+      "detail": "2"
+    },
+    {
+      "check": "3MF multicolor materials: output/3mf/Quadrant_BL.3mf",
+      "ok": true,
+      "detail": "objects=2 triangles=40566 colors_ok=True"
+    },
+    {
+      "check": "Quadrant_BR material pair",
+      "ok": true,
+      "detail": "2"
+    },
+    {
+      "check": "3MF multicolor materials: output/3mf/Quadrant_BR.3mf",
+      "ok": true,
+      "detail": "objects=2 triangles=42624 colors_ok=True"
     },
     {
       "check": "Live parameter change hooks_per_rail=5 rebuild succeeds",
@@ -274,9 +408,14 @@
       "detail": "ok"
     },
     {
-      "check": "hooks_per_rail=5 removes exactly 6 hooks by volume",
+      "check": "Frame equal volume increments for 3, 5 and 7 hooks per row",
       "ok": true,
-      "detail": "measured 504293.66 vs expected 504293.66"
+      "detail": "557824.34, 536044.83, 514265.32"
+    },
+    {
+      "check": "Decor equal volume increments for 3, 5 and 7 hooks per row",
+      "ok": true,
+      "detail": "12077.15, 11275.01, 10472.86"
     },
     {
       "check": "Live parameter change hook_spacing=40 rebuild succeeds",
@@ -286,7 +425,7 @@
   ],
   "printability": {
     "all_modular_parts_fit": true,
-    "overhang_fraction_flat": 0.3837
+    "overhang_fraction_flat": 0.3655
   },
   "failed_checks": []
 }

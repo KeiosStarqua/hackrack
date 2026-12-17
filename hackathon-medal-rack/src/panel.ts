@@ -1,59 +1,21 @@
 import type { Cmd, RackParams } from "./parameters.ts";
-import { layout } from "./parameters.ts";
+import { layout, num } from "./parameters.ts";
+import { extrude } from "./profile.ts";
 
-// Stage 05 — recessed display panel pocket plus a removable dark panel insert.
 export function panelCommands(p: RackParams): Cmd[] {
-  const L = layout(p);
-  const T = L.T;
-  const clearance = Number(p.panel_fit_clearance);
-  const recess = Number(p.panel_recess_depth);
-  const thickness = Number(p.panel_thickness);
-  const r = Number(p.panel_corner_radius);
-  const halfW = Number(p.panel_width) / 2;
-  const halfH = Number(p.panel_height) / 2;
-  const panelZ0 = T - recess + clearance;
-  const panelZMid = panelZ0 + thickness / 2;
-  const cmds: Cmd[] = [
-    {
-      command: "solid.box",
-      params: {
-        length: "panel_width + 2*panel_fit_clearance",
-        width: "panel_height + 2*panel_fit_clearance",
-        height: "panel_recess_depth + 1",
-        center: [0, "panel_center_y", "frame_thickness - panel_recess_depth/2 + 0.5"],
-        operation: "cut",
-        targets: ["Frame"],
-        name: "DisplayPanelPocket",
-      },
-    },
-    {
-      command: "solid.box",
-      params: {
-        length: "panel_width",
-        width: "panel_height",
-        height: "panel_thickness",
-        center: [0, "panel_center_y", "frame_thickness - panel_recess_depth + panel_fit_clearance + panel_thickness/2"],
-        operation: "new",
-        name: "DisplayPanelInsert",
-        body_name: "DisplayPanel",
-      },
-    },
+  const { T, panelBottom, panelTop } = layout(p);
+  const c = num(p,"panel_fit_clearance"), w = num(p,"panel_width")/2;
+  const rectangle = (gap: number): Cmd => ({ command: "sketch.rectangle.rounded", params: {
+    p0: [-w-gap,panelBottom-gap], p1: [w+gap,panelTop+gap],
+    radius: gap ? "panel_corner_radius + panel_fit_clearance" : "panel_corner_radius",
+  } });
+  return [
+    ...extrude("DisplayPocket", "frame_thickness-panel_recess_depth",
+      [rectangle(c)], "panel_recess_depth+1", "cut"),
+    { command:"solid.chamfer", params:{body:"Frame", edges:[[0,panelTop+c,T]],distance:1.3,name:"DisplayReveal"} },
+    ...extrude("PanelInsert","frame_thickness-panel_recess_depth+panel_fit_clearance",
+      [rectangle(0)],"panel_thickness","new","DisplayPanel"),
+    { command:"solid.chamfer", params:{body:"DisplayPanel", edges:[[0,panelTop,
+      T-num(p,"panel_recess_depth")+c+num(p,"panel_thickness")]],distance:0.6,name:"InsertBevel"} },
   ];
-  if (r > 0) {
-    cmds.push({
-      command: "solid.fillet",
-      params: {
-        edges: [
-          [-halfW, L.panelCenterY - halfH, panelZMid],
-          [halfW, L.panelCenterY - halfH, panelZMid],
-          [-halfW, L.panelCenterY + halfH, panelZMid],
-          [halfW, L.panelCenterY + halfH, panelZMid],
-        ],
-        radius: "panel_corner_radius",
-        body: "DisplayPanel",
-        name: "DisplayPanelCornerFillets",
-      },
-    });
-  }
-  return cmds;
 }

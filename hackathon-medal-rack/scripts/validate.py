@@ -59,110 +59,145 @@ def cfg_checks() -> None:
           f"side wall {side} mm")
     check("base thickness >= 3 x nozzle", T >= 1.2, f"{T} mm")
     check("hook fillet parameter fits hook width", P["hook_root_radius"] <= P["hook_width"] / 2 + 1e-9,
-          f"{P['hook_root_radius']} mm (fillet not yet modeled in SolidCraft timeline)")
+          f"{P['hook_root_radius']} mm")
 
 
-# ---- 2. Analytic geometry checks -------------------------------------------
-def expected_geometry() -> dict:
+def geometry_checks() -> None:
     W, H, T = P["rack_width"], P["rack_height"], P["frame_thickness"]
-    side = P["frame_side_width"]
-    c = P["corner_chamfer"]
-    rail_h, rail_sp = P["rail_height"], P["rail_spacing"]
-    n_rails = int(P["rail_count"])
-    n_hooks = int(P["hooks_per_rail"]) * n_rails
-    hw, ht = P["hook_width"], P["hook_thickness"]
-    proj, drop, tip = P["hook_projection"], P["hook_drop"], P["hook_tip_height"]
-
-    rail_y_bottom = -H / 2 + side + P["bottom_clearance"] + drop + rail_h / 2
-    bottom_open_h = (rail_y_bottom - rail_h / 2) - (-H / 2 + side)
-    opening_vol = (W - 2 * side) * T * (bottom_open_h + (n_rails - 1) * (rail_sp - rail_h))
-    base_vol = W * H * T - 4 * (0.5 * c * c) * T
-    hole_vol_each = (
-        math.pi * (P["mounting_hole_diameter"] / 2) ** 2 * T
-        + math.pi * ((P["screw_head_recess_diameter"] / 2) ** 2 - (P["mounting_hole_diameter"] / 2) ** 2)
-        * P["screw_head_recess_depth"]
-    )
-    pocket_vol = (
-        (P["panel_width"] + 2 * P["panel_fit_clearance"])
-        * (P["panel_height"] + 2 * P["panel_fit_clearance"])
-        * P["panel_recess_depth"]
-    )
-    stem = hw * (rail_h / 2 + drop) * ht
-    shelf = hw * ht * (proj + 2)
-    lip = hw * (ht + tip) * ht
-    overlap_rail = hw * (rail_h / 2) * 2.0
-    overlap_stem_shelf = hw * ht * ht
-    overlap_shelf_lip = hw * ht * ht
-    hook_vol = stem + shelf + lip - overlap_rail - overlap_stem_shelf - overlap_shelf_lip
-    frame_vol = base_vol - opening_vol - 2 * hole_vol_each - pocket_vol + n_hooks * hook_vol
-    r = P["panel_corner_radius"]
-    panel_area = P["panel_width"] * P["panel_height"] - (4 - math.pi) * r * r
-    panel_vol = panel_area * P["panel_thickness"]
-    return {
-        "frame_volume_mm3": frame_vol,
-        "hook_volume_mm3": hook_vol,
-        "hook_count": n_hooks,
-        "panel_volume_mm3": panel_vol,
-        "bbox": {
-            "min": [-W / 2, -H / 2, 0.0],
-            "max": [W / 2, H / 2, T + proj],
-        },
-        "panel_bbox_max_z": T - P["panel_recess_depth"] + P["panel_fit_clearance"] + P["panel_thickness"],
-        "text_bbox_max_z": T + P["text_extrusion"],
-    }
-
-
-def geometry_checks(exp: dict) -> None:
-    f = body(measure_full, "Frame")
-    check("Frame volume matches analytic 21-hook model", close(f["volume_mm3"], exp["frame_volume_mm3"]),
-          f"measured {f['volume_mm3']:.2f} mm3 vs expected {exp['frame_volume_mm3']:.2f} mm3")
+    f = body(measure_full,"Frame")
     bb = f["bbox"]
-    ok_bb = all(abs(bb["min"][i] - exp["bbox"]["min"][i]) < 0.02 for i in range(3)) and all(
-        abs(bb["max"][i] - exp["bbox"]["max"][i]) < 0.02 for i in range(3)
-    )
-    check("Frame bbox = 320 x 290 x 30 mm (21 hooks)", ok_bb, json.dumps(bb))
-    check("Frame is closed single shell", f["closed"] and f["kernel"]["shells"] == 1,
-          f"closed={f['closed']} shells={f['kernel']['shells']} faces={f['faces']}")
-    cyl_faces = f.get("face_types", {}).get("cylinder", 0)
-    check("Frame has 4 cylindrical faces (2 clearance + 2 counterbores)", cyl_faces == 4, f"cylinders={cyl_faces}")
+    dims = [b-a for a,b in zip(bb["min"], bb["max"])]
+    check("Rack envelope", all(abs(a-b)<0.02 for a,b in zip(dims,[W,H,T+P["hook_projection"]])), str(dims))
+    check("Frame is one closed shell", f["closed"] and f["kernel"]["shells"] == 1, str(f["kernel"]))
+    check("Four closed bodies", {b["name"] for b in measure_full["bodies"]} ==
+          {"Frame","DisplayPanel","HeaderText","Decor"} and all(
+          b["closed"] and b["volume_mm3"]>0 for b in measure_full["bodies"]), str(measure_full["total"]))
+    panel = body(measure_full,"DisplayPanel")
+    w,h,r = P["panel_width"],P["panel_height"],P["panel_corner_radius"]
+    # Integral of the inset rounded rectangle through the 45-degree top bevel.
+    bevel = 0.6
+    volume = (w*h-(4-math.pi)*r*r)*P["panel_thickness"] - (
+        w+h-4*r+math.pi*r)*bevel**2 + math.pi*bevel**3/3
+    check("Beveled panel volume", close(panel["volume_mm3"],volume), f'{panel["volume_mm3"]:.2f} vs {volume:.2f}')
+    check("Recessed panel", panel["bbox"]["max"][2] <= T-0.5, str(panel["bbox"]))
+    text = body(measure_full,"HeaderText")
+    check("Raised lettering", close(text["bbox"]["max"][2],T+P["text_extrusion"]) and
+          close(text["bbox"]["min"][2],T) and text["kernel"]["shells"]==len(P["header_text"]),str(text["bbox"]))
+    check("Text clears mounting rims", max(abs(text["bbox"][k][0]) for k in ("min","max"))
+          < W/2-P["mounting_edge_distance"]-8.4,str(text["bbox"]))
+    for label, results in [("Full",build_full),("Modular",build_mod)]:
+        check(label+" feature errors", all(not r.get("error") for r in results), f"{len(results)} commands")
+        warnings=[r["warning"] for r in results if r.get("warning")]
+        check(label+" warnings limited to compound bodies",
+              all("separate pieces" in msg for msg in warnings), str(warnings))
 
-    panel = body(measure_full, "DisplayPanel")
-    check("DisplayPanel volume matches 250x65x4 rounded rect", close(panel["volume_mm3"], exp["panel_volume_mm3"]),
-          f"measured {panel['volume_mm3']:.2f} vs expected {exp['panel_volume_mm3']:.2f} mm3")
-    check("DisplayPanel recessed inside frame front", panel["bbox"]["max"][2] <= P["frame_thickness"] - 0.5,
-          f"panel front z={panel['bbox']['max'][2]:.2f} < frame front {P['frame_thickness']} mm")
-    check("DisplayPanel closed single shell", panel["closed"] and panel["kernel"]["shells"] == 1,
-          f"closed={panel['closed']} faces={panel['faces']}")
 
-    text = body(measure_full, "HeaderText")
-    inner_hole_edge = P["rack_width"] / 2 - P["mounting_edge_distance"] - P["screw_head_recess_diameter"] / 2
-    check("HACKATHON text clears mounting recesses", abs(text["bbox"]["min"][0]) <= inner_hole_edge and text["bbox"]["max"][0] <= inner_hole_edge,
-          f"text x-extent {text['bbox']['min'][0]:.2f}..{text['bbox']['max'][0]:.2f} vs limit ±{inner_hole_edge:.1f}")
-    check("HACKATHON text raised by 2.5 mm", close(text["bbox"]["max"][2], exp["text_bbox_max_z"], abs_tol=0.02) and close(text["bbox"]["min"][2], P["frame_thickness"], abs_tol=0.02),
-          f"z {text['bbox']['min'][2]:.2f}..{text['bbox']['max'][2]:.2f}")
-    check("HeaderText closed multi-shell body", text["closed"] and text["volume_mm3"] > 1000,
-          f"shells={text['kernel']['shells']} volume={text['volume_mm3']:.1f}")
+def triangles(path):
+    raw = path.read_bytes()
+    for vals in struct.iter_unpack("<12fH",raw[84:]):
+        yield vals[3:6],vals[6:9],vals[9:12]
 
-    decor = body(measure_full, "Decor")
-    check("Decor blue geometry present and closed", decor["closed"] and decor["volume_mm3"] > 1000,
-          f"volume={decor['volume_mm3']:.1f} shells={decor['kernel']['shells']}")
-    check("Decor sits above front face without exceeding thickness envelope",
-          decor["bbox"]["min"][2] >= P["frame_thickness"] - 0.01 and decor["bbox"]["max"][2] <= P["frame_thickness"] + P["accent_height"] + 0.01,
-          f"z {decor['bbox']['min'][2]:.2f}..{decor['bbox']['max'][2]:.2f}")
 
-    # Warnings: the two combine warnings are intentional multi-shell groups.
-    def failed(results):
-        return [r for r in results if r.get("error")]
-    check("Full build has no failed timeline features", len(failed(build_full)) == 0, f"{len(build_full)} steps")
-    check("Modular build has no failed timeline features", len(failed(build_mod)) == 0, f"{len(build_mod)} steps")
-    warnings = [r for r in build_full if r.get("warning")]
-    expected_warn = all(("Combine" in (r.get("name") or "") or "JoinHeaderLetters" in (r.get("name") or "")) for r in warnings)
-    check("Only intentional multi-shell combine warnings present", expected_warn and len(warnings) == 2,
-          "; ".join(f"{r['name']}: {r['warning']}" for r in warnings))
+def probe_checks():
+    # Intersect vertical rays with actual triangles. Bin by XY so many contact
+    # samples are cheap. Ignore faces parallel to the ray.
+    cells = {}
+    for a,b,c in triangles(ROOT/"output/stl/parts/full/Frame.stl"):
+        dx,dy = b[0]-a[0], b[1]-a[1]
+        ex,ey = c[0]-a[0], c[1]-a[1]
+        det = dx*ey-dy*ex
+        if abs(det)<1e-8:
+            continue
+        xs,ys,_ = zip(a,b,c)
+        for i in range(math.floor(min(xs)/5),math.floor(max(xs)/5)+1):
+            for j in range(math.floor(min(ys)/5),math.floor(max(ys)/5)+1):
+                cells.setdefault((i,j),[]).append((a,b,c,dx,dy,ex,ey,det))
+
+    def hits(x,y):
+        zs=set()
+        for a,b,c,dx,dy,ex,ey,det in cells.get((math.floor(x/5),math.floor(y/5)),[]):
+            u=((x-a[0])*ey-(y-a[1])*ex)/det
+            v=((y-a[1])*dx-(x-a[0])*dy)/det
+            if min(u,v,1-u-v)>=-1e-7:
+                zs.add(round(a[2]+u*(b[2]-a[2])+v*(c[2]-a[2]),4))
+        return sorted(zs)
+
+    first_root=-P["rack_height"]/2 + P["hook_drop"] + (P["rail_count"]-1)*P["rail_spacing"]
+    stripe_samples, stripe_misses, stripes=set(),[],0
+    for name in ("HeaderText","Decor"):
+        missed, samples = [], 0
+        for a,b,c in triangles(ROOT/f"output/stl/parts/full/{name}.stl"):
+            x,y,z = [sum(col)/3 for col in zip(a,b,c)]
+            if name=="Decor" and y < first_root - 2 and abs(x)<P["hook_spacing"]*((P["hooks_per_rail"]-1)/2)+P["hook_width"]:
+                # Check the mating plane of each side stripe from both sides.
+                column=round(x/P["hook_spacing"])
+                offset=x-column*P["hook_spacing"]
+                if abs(abs(offset)-P["hook_width"]/2)<1e-4 and max(abs(pt[0]-x) for pt in (a,b,c))<1e-4:
+                    sign=1 if offset>0 else -1
+                    row=math.floor((first_root-y)/P["rail_spacing"])
+                    stripe_samples.add((row,column,sign))
+                    stripes+=1
+                    def inside(xp):
+                        return sum(v<z for v in hits(xp,y))%2==1
+                    if not inside(x-sign*0.05) or inside(x+sign*0.05):
+                        stripe_misses.append((x,y,z))
+                continue
+            if max(a[2],b[2],c[2])-min(a[2],b[2],c[2])>0.0001:
+                continue
+            if (b[0]-a[0])*(c[1]-a[1]) >= (c[0]-a[0])*(b[1]-a[1]):
+                continue
+            levels = hits(x,y)
+            samples += 1
+            if not levels or abs(levels[-1]-z)>0.03:
+                missed.append(tuple(round(v,3) for v in (x,y,z,*levels)))
+        check(name+" rear-face samples contact graphite", samples>0 and not missed,
+              f"{len(missed)}/{samples} missed {missed[:5]}")
+    check("Hook stripe side contacts",len(stripe_samples)==2*P["rail_count"]*P["hooks_per_rail"] and not stripe_misses,
+          f"{len(stripe_samples)} stripes, {len(stripe_misses)}/{stripes} misses {stripe_misses[:2]}")
+
+    W,H,T=P["rack_width"],P["rack_height"],P["frame_thickness"]
+    top=H/2-P["mounting_edge_distance"]
+    for s in (-1,1):
+        x=s*(W/2-P["mounting_edge_distance"])
+        seat=T+P["armor_height"]-P["screw_head_recess_depth"]
+        bore,head=P["mounting_hole_diameter"]/2,P["screw_head_recess_diameter"]/2
+        for radius,expected in [(bore-0.10,[]),(bore+0.10,[0,seat]),(head-0.12,[0,seat]),
+                                (head+0.10,[0,T+P["armor_height"]])]:
+            ok=True
+            for i in range(16):
+                a=i*math.pi/8
+                zs=hits(x+radius*math.cos(a),top+radius*math.sin(a))
+                ok &= len(zs)==len(expected) and all(abs(a-b)<0.03 for a,b in zip(expected,zs))
+            check(f"Mount x={x} radius={radius:.2f} mm",ok,f"16 radial probes, expected levels {expected}")
+    check("Nominal screw envelope fits", bore>2.5 and head>5 and P["screw_head_recess_depth"]>3,
+          "Assumed shank 5, head 10 x 3 mm. Verify actual hardware after printing.")
+    y0=-H/2+P["hook_drop"]+P["rail_height"]/2
+    panel_y=y0+(P["rail_count"]-1)*P["rail_spacing"]+P["rail_height"]/2+P["panel_gap"]+P["panel_band_margin"]
+    floor=hits(0,panel_y+P["panel_height"]/2)
+    check("Panel backing wall",len(floor)==2 and close(floor[-1],T-P["panel_recess_depth"]) and floor[-1]>=2.4,str(floor))
+    for i in range(P["rail_count"]):
+        y=y0+i*P["rail_spacing"]-P["rail_height"]/2
+        count=0
+        for j in range(P["hooks_per_rail"]):
+            x=(j-(P["hooks_per_rail"]-1)/2)*P["hook_spacing"]
+            stem=hits(x,y-4)
+            bend=hits(x,y-P["hook_drop"]+2)
+            if len(stem)>=2 and stem[1]-stem[0]>=P["hook_thickness"]-0.15 and bend and bend[-1]>T+P["hook_projection"]/2:
+                count+=1
+        check(f"Rail {i+1} roots and bends",count==P["hooks_per_rail"],f"{count} hook sections")
+        check(f"Rail {i+1} through gap", not hits(P["hook_spacing"]/2,y-P["hook_drop"]+1),f"below y={y}")
+    # Illustrative elastic section demand only. No material allowable or
+    # layer-adhesion assumptions. This cannot determine the failure load.
+    moment=5*P["hook_projection"]
+    stress=6*moment/((P["hook_width"]-2)*P["hook_thickness"]**2)
+    return {"example_force_N":5,"moment_Nmm":moment,"nominal_stress_MPa":round(stress,3),
+            "method":"Rectangular cantilever, 1 mm edge allowance each side, load at projection. Excludes root concentration, creep, print anisotropy, joints and wall.",
+            "rating":None}
+
 
 
 # ---- 3. Modular / printability checks --------------------------------------
-def modular_checks(exp: dict) -> dict:
+def modular_checks() -> dict:
     bed_w, bed_d = P["printer_bed_width"], P["printer_bed_depth"]
     margin = 2.0
     parts = []
@@ -186,14 +221,14 @@ def modular_checks(exp: dict) -> dict:
     check("All modular bodies closed", all_closed, f"{len(parts)} bodies")
     names = {b["name"] for b in measure_mod["bodies"]}
     expected_names = {"Frame_TL", "Frame_TR", "Frame_BL", "Frame_BR", "DisplayPanel",
-                      "HeaderText", "Decor_Left", "Decor_Right"} | {f"JointPin{i}" for i in range(1, 8)}
-    check("Modular body set includes 4 frame quadrants, panel, text, 2 decor, 7 pins",
+                      "HeaderText", "Decor_TL","Decor_TR","Decor_BL","Decor_BR"} | {f"JointPin{i}" for i in range(1, 8)}
+    check("Modular body set includes 4 frame quadrants, panel, text, 4 decor, 7 pins",
           expected_names == names, f"missing={sorted(expected_names - names)} extra={sorted(names - expected_names)}")
     full_vol = measure_full["total"]["volume_mm3"]
     mod_vol = measure_mod["total"]["volume_mm3"]
     pin_vol = 7 * math.pi * (3 / 2) ** 2 * 10
     diff = full_vol - (mod_vol - pin_vol)
-    check("Modular volume reconciles with full minus 7 seam holes", 300 < diff < 1500,
+    check("Modular volume reconciles with full minus 7 seam holes", close(diff,7*math.pi*1.75**2*11.5),
           f"removed seam-hole volume {diff:.1f} mm3 (pin volume {pin_vol:.1f} mm3)")
 
     # Printability heuristic overhang report on the full STL.
@@ -207,8 +242,8 @@ def modular_checks(exp: dict) -> dict:
         "orientation_notes": {
             "Frame_*": "Print rear mounting face down (Z minimum on bed); use tree supports beneath hook shelves/lips and openings.",
             "DisplayPanel": "Print flat on its rear face; no supports required.",
-            "HeaderText": "Print flat on rear face; 2.5 mm tall letters, no supports required.",
-            "Decor_Left/Right": "Print flat on rear face (1.2 mm tall raised traces and accents); enclosure/brim may help thin islands.",
+            "HeaderText": "Print flat on rear face; 3.2 mm tall letters, no supports required.",
+            "Decor_*": "Co-print with matching frame quadrant at saved coordinates. Different Z levels, never auto-drop individual shells.",
             "JointPin*": "Print one pin and replicate; standing upright on the circular end gives best hoop strength, or lay flat with light supports.",
         },
         "overhang_heuristic_full_flat": {
@@ -219,7 +254,7 @@ def modular_checks(exp: dict) -> dict:
             "material": "PETG", "nozzle_mm": 0.4, "layer_height_mm": 0.2,
             "wall_loops": "4-6", "infill": "30-40% gyroid",
             "supports": "tree supports under hooks on frame quadrants",
-            "colors": "matte black #30343A primary, electric blue #168BE5 accent",
+            "colors": "matte black #343B45 primary, electric blue #167ED6 accent",
         },
     }
     (ROOT / "output/reports/printability_report.json").write_text(json.dumps(printability, indent=2) + "\n")
@@ -227,12 +262,12 @@ def modular_checks(exp: dict) -> dict:
     bom = {
         "assembly": "Parametric Hackathon Medal Display Rack",
         "full_model_bodies": [
-            {"name": b["name"], "volume_mm3": round(b["volume_mm3"], 2), "color": "#30343A" if b["name"] in ("Frame", "DisplayPanel") else "#168BE5"}
+            {"name": b["name"], "volume_mm3": round(b["volume_mm3"], 2), "color": "#343B45" if b["name"] in ("Frame", "DisplayPanel") else "#167ED6"}
             for b in measure_full["bodies"]
         ],
         "modular_parts": parts,
         "hardware": {
-            "wall_mount": "2 x M5 (5 mm clearance, 10 mm screw-head recess x 3 mm deep); anchors not specified - choose by wall type",
+            "wall_mount": "2 x M5 (5.6 mm clearance, 11 mm screw-head recess x 3.6 mm deep); anchors not specified - choose by wall type",
             "alignment_pins": "7 x printed Ø3 x 10 mm pins in Ø3.5 mm clearance holes (0.25 mm radial clearance)",
         },
         "hooks": {"count": 21, "arrangement": "3 rails x 7 hooks", "style": "integrated in default frame (replaceable not implemented in this revision)"},
@@ -339,23 +374,28 @@ def stl_checks() -> list[dict]:
 
 # ---- 5. 3MF checks ---------------------------------------------------------
 def threemf_checks() -> None:
-    for rel in ["output/3mf/hackathon-medal-rack.3mf", "output/3mf/hackathon-medal-rack-modular.3mf"]:
+    files = ["hackathon-medal-rack", "hackathon-medal-rack-modular"] + [f"Quadrant_{q}" for q in ("TL","TR","BL","BR")]
+    for file in files:
+        rel = f"output/3mf/{file}.3mf"
         p = ROOT / rel
         if not p.exists():
             check(f"3MF exists: {rel}", False, "missing")
             continue
         with zipfile.ZipFile(p) as z:
             model = z.read("3D/3dmodel.model").decode("utf8", "ignore")
-        has_primary = "#30343A" in model.upper()
-        has_accent = "#168BE5" in model.upper()
+        has_primary = "#343B45" in model.upper()
+        has_accent = "#167ED6" in model.upper()
         objects = len(re.findall(r"<object\b", model))
         tris = len(re.findall(r"<triangle\b", model))
+        if file.startswith("Quadrant"):
+            q = file[-2:]
+            check(file+" material pair", objects==2 and f'name="Frame_{q}"' in model and f'name="Decor_{q}"' in model,str(objects))
         check(f"3MF multicolor materials: {rel}", has_primary and has_accent and tris > 0,
               f"objects={objects} triangles={tris} colors_ok={has_primary and has_accent}")
 
 
 # ---- 6. Live parameter-change rebuild -------------------------------------
-def param_checks(exp: dict) -> None:
+def param_checks() -> None:
     with tempfile.TemporaryDirectory(prefix="rack-param-") as td:
         sc = Path(td) / "five.sc"
         out = Path(td) / "five.stl"
@@ -372,9 +412,16 @@ def param_checks(exp: dict) -> None:
                            capture_output=True, text=True)
             m = json.loads(mj.read_text())
             frame = body(m, "Frame")
-            expected = exp["frame_volume_mm3"] - 6 * exp["hook_volume_mm3"]
-            check("hooks_per_rail=5 removes exactly 6 hooks by volume", close(frame["volume_mm3"], expected),
-                  f"measured {frame['volume_mm3']:.2f} vs expected {expected:.2f}")
+            # A second count verifies equal increments independently of
+            # hook shape. Both colour patterns must move with the roots.
+            three = Path(td) / "three.json"
+            subprocess.run(["solidcraft-cli","eval",str(sc),"--param","hooks_per_rail=3",
+                            "--json-out",str(three)],check=True)
+            m3=json.loads(three.read_text())
+            for name in ("Frame","Decor"):
+                v7,v5,v3=[body(mm,name)["volume_mm3"] for mm in (measure_full,m,m3)]
+                check(f"{name} equal volume increments for 3, 5 and 7 hooks per row",
+                      v7>v5>v3 and close(v7-v5,v5-v3),f"{v7:.2f}, {v5:.2f}, {v3:.2f}")
         # spacing-only parameter change keeps volume constant
         sc2 = Path(td) / "spacing.sc"
         out2 = Path(td) / "spacing.stl"
@@ -389,12 +436,16 @@ def param_checks(exp: dict) -> None:
 
 def main() -> int:
     cfg_checks()
-    exp = expected_geometry()
-    geometry_checks(exp)
-    printability = modular_checks(exp)
+    geometry_checks()
+    step = json.loads((ROOT/"output/reports/step_measure.json").read_text())
+    check("STEP round trip with closed solids", all(b["closed"] for b in step["bodies"])
+          and close(step["total"]["volume_mm3"],measure_full["total"]["volume_mm3"]),
+          f'{len(step["bodies"])} solids, volume {step["total"]["volume_mm3"]:.3f}')
+    strength = probe_checks()
+    printability = modular_checks()
     stl_checks()
     threemf_checks()
-    param_checks(exp)
+    param_checks()
     failed = [c for c in checks if not c["ok"]]
     report = {
         "summary": {"total": len(checks), "passed": len(checks) - len(failed), "failed": len(failed)},
@@ -403,15 +454,13 @@ def main() -> int:
             "density_g_cm3_default": 1.29,
             "note": "Mass values use SolidCraft default density and are not a material/load certification.",
             "replaceable_hooks": "not implemented in this revision (integrated J-hooks; standalone hook test coupon provided)",
-            "freecad_inspection": "not run: FreeCAD not installed in environment; STEP validation done via SolidCraft rebuild + STL mesh checks",
             "unsupported_or_deferred": [
-                "text edge chamfer (0.5 mm) not applied to sketch-text solid",
-                "hook root fillet (4 mm) and tip radius (2 mm) not modeled; hooks are rectangular J-sections",
-                "replaceable/detachable hooks not implemented; hooks integrated with frame quadrants",
-                "exploded assembly preview not generated (explode.create requires component occurrences; bodies are at root)",
-                "modular combined STL omitted because touching split bodies form non-manifold seams; individual parts are watertight",
+                "Physical load, creep, anchor retention and as-printed clearances require tests.",
+                "STL preserves touching material interfaces, use registered 3MF bodies for two colours.",
+                "Wall and contact probes sample selected sections, not a global minimum-thickness analysis.",
             ],
         },
+        "hook_section_estimate":strength,
         "checks": checks,
         "printability": {
             "all_modular_parts_fit": all(p["fits_bed_256_with_2mm_margin"] for p in printability["parts"]),

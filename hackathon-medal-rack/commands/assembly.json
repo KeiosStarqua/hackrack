@@ -28,7 +28,7 @@
       "command": "parameters.add",
       "params": {
         "name": "frame_side_width",
-        "expression": "20 mm",
+        "expression": "17 mm",
         "unit": "mm"
       }
     },
@@ -36,7 +36,7 @@
       "command": "parameters.add",
       "params": {
         "name": "corner_chamfer",
-        "expression": "15 mm",
+        "expression": "18 mm",
         "unit": "mm"
       }
     },
@@ -44,7 +44,7 @@
       "command": "parameters.add",
       "params": {
         "name": "bottom_clearance",
-        "expression": "4 mm",
+        "expression": "7 mm",
         "unit": "mm"
       }
     },
@@ -68,7 +68,7 @@
       "command": "parameters.add",
       "params": {
         "name": "text_extrusion",
-        "expression": "2.5 mm",
+        "expression": "3.2 mm",
         "unit": "mm"
       }
     },
@@ -76,15 +76,7 @@
       "command": "parameters.add",
       "params": {
         "name": "text_letter_spacing",
-        "expression": "2 mm",
-        "unit": "mm"
-      }
-    },
-    {
-      "command": "parameters.add",
-      "params": {
-        "name": "panel_top_gap",
-        "expression": "3 mm",
+        "expression": "2.6 mm",
         "unit": "mm"
       }
     },
@@ -92,7 +84,7 @@
       "command": "parameters.add",
       "params": {
         "name": "panel_width",
-        "expression": "250 mm",
+        "expression": "242 mm",
         "unit": "mm"
       }
     },
@@ -140,7 +132,7 @@
       "command": "parameters.add",
       "params": {
         "name": "panel_band_margin",
-        "expression": "8 mm",
+        "expression": "4 mm",
         "unit": "mm"
       }
     },
@@ -156,7 +148,7 @@
       "command": "parameters.add",
       "params": {
         "name": "rail_height",
-        "expression": "16 mm",
+        "expression": "18 mm",
         "unit": "mm"
       }
     },
@@ -164,7 +156,7 @@
       "command": "parameters.add",
       "params": {
         "name": "rail_thickness",
-        "expression": "8 mm",
+        "expression": "12 mm",
         "unit": "mm"
       }
     },
@@ -172,7 +164,7 @@
       "command": "parameters.add",
       "params": {
         "name": "rail_spacing",
-        "expression": "48 mm",
+        "expression": "52 mm",
         "unit": "mm"
       }
     },
@@ -188,7 +180,7 @@
       "command": "parameters.add",
       "params": {
         "name": "hook_width",
-        "expression": "10 mm",
+        "expression": "11 mm",
         "unit": "mm"
       }
     },
@@ -212,7 +204,7 @@
       "command": "parameters.add",
       "params": {
         "name": "hook_drop",
-        "expression": "22 mm",
+        "expression": "27 mm",
         "unit": "mm"
       }
     },
@@ -228,7 +220,7 @@
       "command": "parameters.add",
       "params": {
         "name": "hook_spacing",
-        "expression": "45 mm",
+        "expression": "36 mm",
         "unit": "mm"
       }
     },
@@ -244,30 +236,6 @@
       "command": "parameters.add",
       "params": {
         "name": "hook_tip_radius",
-        "expression": "2 mm",
-        "unit": "mm"
-      }
-    },
-    {
-      "command": "parameters.add",
-      "params": {
-        "name": "mounting_hole_diameter",
-        "expression": "5 mm",
-        "unit": "mm"
-      }
-    },
-    {
-      "command": "parameters.add",
-      "params": {
-        "name": "screw_head_recess_diameter",
-        "expression": "10 mm",
-        "unit": "mm"
-      }
-    },
-    {
-      "command": "parameters.add",
-      "params": {
-        "name": "screw_head_recess_depth",
         "expression": "3 mm",
         "unit": "mm"
       }
@@ -275,8 +243,32 @@
     {
       "command": "parameters.add",
       "params": {
+        "name": "mounting_hole_diameter",
+        "expression": "5.6 mm",
+        "unit": "mm"
+      }
+    },
+    {
+      "command": "parameters.add",
+      "params": {
+        "name": "screw_head_recess_diameter",
+        "expression": "11 mm",
+        "unit": "mm"
+      }
+    },
+    {
+      "command": "parameters.add",
+      "params": {
+        "name": "screw_head_recess_depth",
+        "expression": "3.6 mm",
+        "unit": "mm"
+      }
+    },
+    {
+      "command": "parameters.add",
+      "params": {
         "name": "mounting_edge_distance",
-        "expression": "15 mm",
+        "expression": "18 mm",
         "unit": "mm"
       }
     },
@@ -284,7 +276,7 @@
       "command": "parameters.add",
       "params": {
         "name": "circuit_trace_width",
-        "expression": "1.5 mm",
+        "expression": "1.4 mm",
         "unit": "mm"
       }
     },
@@ -292,7 +284,7 @@
       "command": "parameters.add",
       "params": {
         "name": "circuit_trace_height",
-        "expression": "0.8 mm",
+        "expression": "1.2 mm",
         "unit": "mm"
       }
     },
@@ -300,7 +292,7 @@
       "command": "parameters.add",
       "params": {
         "name": "circuit_terminal_diameter",
-        "expression": "3.5 mm",
+        "expression": "4.2 mm",
         "unit": "mm"
       }
     },
@@ -308,7 +300,7 @@
       "command": "parameters.add",
       "params": {
         "name": "accent_height",
-        "expression": "1.2 mm",
+        "expression": "1.8 mm",
         "unit": "mm"
       }
     },
@@ -339,8 +331,80 @@
     {
       "command": "parameters.add",
       "params": {
+        "name": "opening_radius",
+        "expression": "6 mm",
+        "unit": "mm"
+      }
+    },
+    {
+      "command": "parameters.add",
+      "params": {
+        "name": "edge_bevel",
+        "expression": "1.6 mm",
+        "unit": "mm"
+      }
+    },
+    {
+      "command": "parameters.add",
+      "params": {
+        "name": "rail_bevel",
+        "expression": "2.5 mm",
+        "unit": "mm"
+      }
+    },
+    {
+      "command": "parameters.add",
+      "params": {
+        "name": "armor_height",
+        "expression": "2.4 mm",
+        "unit": "mm"
+      }
+    },
+    {
+      "command": "parameters.add",
+      "params": {
+        "name": "channel_depth",
+        "expression": "0.7 mm",
+        "unit": "mm"
+      }
+    },
+    {
+      "command": "parameters.add",
+      "params": {
+        "name": "channel_margin",
+        "expression": "0.45 mm",
+        "unit": "mm"
+      }
+    },
+    {
+      "command": "parameters.add",
+      "params": {
+        "name": "stripe_inset",
+        "expression": "2.1 mm",
+        "unit": "mm"
+      }
+    },
+    {
+      "command": "parameters.add",
+      "params": {
+        "name": "stripe_depth",
+        "expression": "0.8 mm",
+        "unit": "mm"
+      }
+    },
+    {
+      "command": "parameters.add",
+      "params": {
+        "name": "panel_gap",
+        "expression": "8 mm",
+        "unit": "mm"
+      }
+    },
+    {
+      "command": "parameters.add",
+      "params": {
         "name": "rail_y_bottom",
-        "expression": "-rack_height/2 + frame_side_width + bottom_clearance + hook_drop + rail_height/2",
+        "expression": "-rack_height/2 + hook_drop + rail_height/2",
         "unit": "mm"
       }
     },
@@ -356,7 +420,7 @@
       "command": "parameters.add",
       "params": {
         "name": "panel_bottom",
-        "expression": "rail_y_top + rail_height/2 + 4",
+        "expression": "rail_y_top + rail_height/2 + panel_gap + panel_band_margin",
         "unit": "mm"
       }
     },
@@ -425,19 +489,243 @@
       }
     },
     {
-      "command": "solid.box",
+      "command": "sketch.create",
       "params": {
-        "length": "rack_width",
-        "width": "rack_height",
-        "height": "frame_thickness",
-        "center": [
-          0,
-          0,
-          "frame_thickness/2"
+        "name": "FramePlateProfile",
+        "plane": "XY",
+        "offset": 0
+      }
+    },
+    {
+      "command": "sketch.line",
+      "params": {
+        "points": [
+          [
+            -142,
+            145
+          ],
+          [
+            142,
+            145
+          ],
+          [
+            160,
+            127
+          ],
+          [
+            160,
+            -115
+          ],
+          [
+            150,
+            -125
+          ],
+          [
+            -150,
+            -125
+          ],
+          [
+            -160,
+            -115
+          ],
+          [
+            -160,
+            127
+          ]
         ],
-        "operation": "new",
+        "closed": true
+      }
+    },
+    {
+      "command": "sketch.finish",
+      "params": {}
+    },
+    {
+      "command": "solid.extrude",
+      "params": {
         "name": "FramePlate",
+        "operation": "new",
+        "distance": "frame_thickness",
         "body_name": "Frame"
+      }
+    },
+    {
+      "command": "solid.chamfer",
+      "params": {
+        "name": "PerimeterFacet",
+        "body": "Frame",
+        "edges": [
+          [
+            0,
+            145,
+            8
+          ],
+          [
+            151,
+            136,
+            8
+          ],
+          [
+            160,
+            6,
+            8
+          ],
+          [
+            155,
+            -120,
+            8
+          ],
+          [
+            0,
+            -125,
+            8
+          ],
+          [
+            -155,
+            -120,
+            8
+          ],
+          [
+            -160,
+            6,
+            8
+          ],
+          [
+            -151,
+            136,
+            8
+          ]
+        ],
+        "distance": "edge_bevel"
+      }
+    },
+    {
+      "command": "solid.chamfer",
+      "params": {
+        "name": "RearEdgeBreak",
+        "body": "Frame",
+        "edges": [
+          [
+            0,
+            145,
+            0
+          ],
+          [
+            151,
+            136,
+            0
+          ],
+          [
+            160,
+            6,
+            0
+          ],
+          [
+            155,
+            -120,
+            0
+          ],
+          [
+            0,
+            -125,
+            0
+          ],
+          [
+            -155,
+            -120,
+            0
+          ],
+          [
+            -160,
+            6,
+            0
+          ],
+          [
+            -151,
+            136,
+            0
+          ]
+        ],
+        "distance": 0.6
+      }
+    },
+    {
+      "command": "sketch.create",
+      "params": {
+        "name": "ThroughWindowsProfile",
+        "plane": "XY",
+        "offset": -1
+      }
+    },
+    {
+      "command": "sketch.rectangle.rounded",
+      "params": {
+        "p0": [
+          -143,
+          -150
+        ],
+        "p1": [
+          143,
+          -118
+        ],
+        "radius": "opening_radius"
+      }
+    },
+    {
+      "command": "sketch.rectangle.rounded",
+      "params": {
+        "p0": [
+          -143,
+          -100
+        ],
+        "p1": [
+          143,
+          -66
+        ],
+        "radius": "opening_radius"
+      }
+    },
+    {
+      "command": "sketch.rectangle.rounded",
+      "params": {
+        "p0": [
+          -143,
+          -48
+        ],
+        "p1": [
+          143,
+          -14
+        ],
+        "radius": "opening_radius"
+      }
+    },
+    {
+      "command": "sketch.rectangle.rounded",
+      "params": {
+        "p0": [
+          -143,
+          4
+        ],
+        "p1": [
+          143,
+          12
+        ],
+        "radius": 3.5
+      }
+    },
+    {
+      "command": "sketch.finish",
+      "params": {}
+    },
+    {
+      "command": "solid.extrude",
+      "params": {
+        "name": "ThroughWindows",
+        "operation": "cut",
+        "distance": "frame_thickness+2",
+        "targets": [
+          "Frame"
+        ]
       }
     },
     {
@@ -445,82 +733,823 @@
       "params": {
         "edges": [
           [
-            -160,
-            145,
-            4
+            0,
+            -66,
+            8
           ],
           [
-            160,
-            145,
-            4
+            0,
+            -14,
+            8
           ],
           [
-            -160,
-            -145,
-            4
-          ],
-          [
-            160,
-            -145,
-            4
+            0,
+            12,
+            8
           ]
         ],
-        "distance": "corner_chamfer",
-        "name": "FrameCornerChamfers"
+        "body": "Frame",
+        "distance": 1,
+        "name": "WindowBevels"
       }
     },
     {
-      "command": "solid.box",
+      "command": "sketch.create",
       "params": {
-        "length": "rack_width - 2*frame_side_width",
-        "width": "rail_y_bottom - rail_height/2 + rack_height/2 - frame_side_width",
-        "height": "frame_thickness + 2",
-        "center": [
-          0,
-          "(-rack_height/2 + frame_side_width + rail_y_bottom - rail_height/2)/2",
-          "frame_thickness/2"
-        ],
-        "operation": "cut",
-        "targets": [
-          "Frame"
-        ],
-        "name": "OpeningBelowBottomRail"
+        "name": "Beam0Profile",
+        "plane": "XY",
+        "offset": "frame_thickness"
       }
     },
     {
-      "command": "solid.box",
+      "command": "sketch.line",
       "params": {
-        "length": "rack_width - 2*frame_side_width",
-        "width": "rail_spacing - rail_height",
-        "height": "frame_thickness + 2",
-        "center": [
-          0,
-          "rail_y_bottom + 0.5*rail_spacing",
-          "frame_thickness/2"
+        "points": [
+          [
+            -157.5,
+            -105
+          ],
+          [
+            -151.5,
+            -99
+          ],
+          [
+            -144.5,
+            -99
+          ],
+          [
+            -140.5,
+            -101.3
+          ],
+          [
+            140.5,
+            -101.3
+          ],
+          [
+            144.5,
+            -99
+          ],
+          [
+            151.5,
+            -99
+          ],
+          [
+            157.5,
+            -105
+          ],
+          [
+            157.5,
+            -113
+          ],
+          [
+            151.5,
+            -119
+          ],
+          [
+            144.5,
+            -119
+          ],
+          [
+            140.5,
+            -116.7
+          ],
+          [
+            -140.5,
+            -116.7
+          ],
+          [
+            -144.5,
+            -119
+          ],
+          [
+            -151.5,
+            -119
+          ],
+          [
+            -157.5,
+            -113
+          ]
         ],
-        "operation": "cut",
-        "targets": [
-          "Frame"
-        ],
-        "name": "OpeningBetweenRails1"
+        "closed": true
       }
     },
     {
-      "command": "solid.box",
+      "command": "sketch.finish",
+      "params": {}
+    },
+    {
+      "command": "solid.extrude",
       "params": {
-        "length": "rack_width - 2*frame_side_width",
-        "width": "rail_spacing - rail_height",
-        "height": "frame_thickness + 2",
-        "center": [
-          0,
-          "rail_y_bottom + 1.5*rail_spacing",
-          "frame_thickness/2"
-        ],
-        "operation": "cut",
+        "name": "Beam0",
+        "operation": "join",
+        "distance": "rail_thickness-frame_thickness",
         "targets": [
           "Frame"
+        ]
+      }
+    },
+    {
+      "command": "solid.chamfer",
+      "params": {
+        "name": "BeamFacet0",
+        "body": "Frame",
+        "edges": [
+          [
+            -154.5,
+            -102,
+            12
+          ],
+          [
+            -148,
+            -99,
+            12
+          ],
+          [
+            -142.5,
+            -100.15,
+            12
+          ],
+          [
+            0,
+            -101.3,
+            12
+          ],
+          [
+            142.5,
+            -100.15,
+            12
+          ],
+          [
+            148,
+            -99,
+            12
+          ],
+          [
+            154.5,
+            -102,
+            12
+          ],
+          [
+            157.5,
+            -109,
+            12
+          ],
+          [
+            154.5,
+            -116,
+            12
+          ],
+          [
+            148,
+            -119,
+            12
+          ],
+          [
+            142.5,
+            -117.85,
+            12
+          ],
+          [
+            0,
+            -116.7,
+            12
+          ],
+          [
+            -142.5,
+            -117.85,
+            12
+          ],
+          [
+            -148,
+            -119,
+            12
+          ],
+          [
+            -154.5,
+            -116,
+            12
+          ],
+          [
+            -157.5,
+            -109,
+            12
+          ]
         ],
-        "name": "OpeningBetweenRails2"
+        "distance": "rail_bevel"
+      }
+    },
+    {
+      "command": "sketch.create",
+      "params": {
+        "name": "Beam1Profile",
+        "plane": "XY",
+        "offset": "frame_thickness"
+      }
+    },
+    {
+      "command": "sketch.line",
+      "params": {
+        "points": [
+          [
+            -157.5,
+            -53
+          ],
+          [
+            -151.5,
+            -47
+          ],
+          [
+            -144.5,
+            -47
+          ],
+          [
+            -140.5,
+            -49.3
+          ],
+          [
+            140.5,
+            -49.3
+          ],
+          [
+            144.5,
+            -47
+          ],
+          [
+            151.5,
+            -47
+          ],
+          [
+            157.5,
+            -53
+          ],
+          [
+            157.5,
+            -61
+          ],
+          [
+            151.5,
+            -67
+          ],
+          [
+            144.5,
+            -67
+          ],
+          [
+            140.5,
+            -64.7
+          ],
+          [
+            -140.5,
+            -64.7
+          ],
+          [
+            -144.5,
+            -67
+          ],
+          [
+            -151.5,
+            -67
+          ],
+          [
+            -157.5,
+            -61
+          ]
+        ],
+        "closed": true
+      }
+    },
+    {
+      "command": "sketch.finish",
+      "params": {}
+    },
+    {
+      "command": "solid.extrude",
+      "params": {
+        "name": "Beam1",
+        "operation": "join",
+        "distance": "rail_thickness-frame_thickness",
+        "targets": [
+          "Frame"
+        ]
+      }
+    },
+    {
+      "command": "solid.chamfer",
+      "params": {
+        "name": "BeamFacet1",
+        "body": "Frame",
+        "edges": [
+          [
+            -154.5,
+            -50,
+            12
+          ],
+          [
+            -148,
+            -47,
+            12
+          ],
+          [
+            -142.5,
+            -48.15,
+            12
+          ],
+          [
+            0,
+            -49.3,
+            12
+          ],
+          [
+            142.5,
+            -48.15,
+            12
+          ],
+          [
+            148,
+            -47,
+            12
+          ],
+          [
+            154.5,
+            -50,
+            12
+          ],
+          [
+            157.5,
+            -57,
+            12
+          ],
+          [
+            154.5,
+            -64,
+            12
+          ],
+          [
+            148,
+            -67,
+            12
+          ],
+          [
+            142.5,
+            -65.85,
+            12
+          ],
+          [
+            0,
+            -64.7,
+            12
+          ],
+          [
+            -142.5,
+            -65.85,
+            12
+          ],
+          [
+            -148,
+            -67,
+            12
+          ],
+          [
+            -154.5,
+            -64,
+            12
+          ],
+          [
+            -157.5,
+            -57,
+            12
+          ]
+        ],
+        "distance": "rail_bevel"
+      }
+    },
+    {
+      "command": "sketch.create",
+      "params": {
+        "name": "Beam2Profile",
+        "plane": "XY",
+        "offset": "frame_thickness"
+      }
+    },
+    {
+      "command": "sketch.line",
+      "params": {
+        "points": [
+          [
+            -157.5,
+            -1
+          ],
+          [
+            -151.5,
+            5
+          ],
+          [
+            -144.5,
+            5
+          ],
+          [
+            -140.5,
+            2.7
+          ],
+          [
+            140.5,
+            2.7
+          ],
+          [
+            144.5,
+            5
+          ],
+          [
+            151.5,
+            5
+          ],
+          [
+            157.5,
+            -1
+          ],
+          [
+            157.5,
+            -9
+          ],
+          [
+            151.5,
+            -15
+          ],
+          [
+            144.5,
+            -15
+          ],
+          [
+            140.5,
+            -12.7
+          ],
+          [
+            -140.5,
+            -12.7
+          ],
+          [
+            -144.5,
+            -15
+          ],
+          [
+            -151.5,
+            -15
+          ],
+          [
+            -157.5,
+            -9
+          ]
+        ],
+        "closed": true
+      }
+    },
+    {
+      "command": "sketch.finish",
+      "params": {}
+    },
+    {
+      "command": "solid.extrude",
+      "params": {
+        "name": "Beam2",
+        "operation": "join",
+        "distance": "rail_thickness-frame_thickness",
+        "targets": [
+          "Frame"
+        ]
+      }
+    },
+    {
+      "command": "solid.chamfer",
+      "params": {
+        "name": "BeamFacet2",
+        "body": "Frame",
+        "edges": [
+          [
+            -154.5,
+            2,
+            12
+          ],
+          [
+            -148,
+            5,
+            12
+          ],
+          [
+            -142.5,
+            3.85,
+            12
+          ],
+          [
+            0,
+            2.7,
+            12
+          ],
+          [
+            142.5,
+            3.85,
+            12
+          ],
+          [
+            148,
+            5,
+            12
+          ],
+          [
+            154.5,
+            2,
+            12
+          ],
+          [
+            157.5,
+            -5,
+            12
+          ],
+          [
+            154.5,
+            -12,
+            12
+          ],
+          [
+            148,
+            -15,
+            12
+          ],
+          [
+            142.5,
+            -13.85,
+            12
+          ],
+          [
+            0,
+            -12.7,
+            12
+          ],
+          [
+            -142.5,
+            -13.85,
+            12
+          ],
+          [
+            -148,
+            -15,
+            12
+          ],
+          [
+            -154.5,
+            -12,
+            12
+          ],
+          [
+            -157.5,
+            -5,
+            12
+          ]
+        ],
+        "distance": "rail_bevel"
+      }
+    },
+    {
+      "command": "sketch.create",
+      "params": {
+        "name": "ShoulderLeftProfile",
+        "plane": "XY",
+        "offset": "frame_thickness"
+      }
+    },
+    {
+      "command": "sketch.line",
+      "params": {
+        "points": [
+          [
+            -157,
+            125
+          ],
+          [
+            -140,
+            142
+          ],
+          [
+            -126,
+            142
+          ],
+          [
+            -131,
+            135
+          ],
+          [
+            -131,
+            121
+          ],
+          [
+            -142,
+            110
+          ],
+          [
+            -142,
+            98
+          ],
+          [
+            -148,
+            92
+          ],
+          [
+            -157,
+            101
+          ]
+        ],
+        "closed": true
+      }
+    },
+    {
+      "command": "sketch.finish",
+      "params": {}
+    },
+    {
+      "command": "solid.extrude",
+      "params": {
+        "name": "ShoulderLeft",
+        "operation": "join",
+        "distance": "armor_height",
+        "targets": [
+          "Frame"
+        ]
+      }
+    },
+    {
+      "command": "solid.chamfer",
+      "params": {
+        "name": "ShoulderLeftFacet",
+        "body": "Frame",
+        "edges": [
+          [
+            -148.5,
+            133.5,
+            10.4
+          ],
+          [
+            -133,
+            142,
+            10.4
+          ],
+          [
+            -128.5,
+            138.5,
+            10.4
+          ],
+          [
+            -131,
+            128,
+            10.4
+          ],
+          [
+            -136.5,
+            115.5,
+            10.4
+          ],
+          [
+            -142,
+            104,
+            10.4
+          ],
+          [
+            -145,
+            95,
+            10.4
+          ],
+          [
+            -152.5,
+            96.5,
+            10.4
+          ],
+          [
+            -157,
+            113,
+            10.4
+          ]
+        ],
+        "distance": 1.5
+      }
+    },
+    {
+      "command": "sketch.create",
+      "params": {
+        "name": "GuardLeftProfile",
+        "plane": "XY",
+        "offset": "frame_thickness"
+      }
+    },
+    {
+      "command": "sketch.line",
+      "params": {
+        "points": [
+          [
+            -157,
+            97
+          ],
+          [
+            -149,
+            89
+          ],
+          [
+            -132,
+            89
+          ],
+          [
+            -124,
+            81
+          ],
+          [
+            -124,
+            22
+          ],
+          [
+            -133,
+            13
+          ],
+          [
+            -141,
+            13
+          ],
+          [
+            -147,
+            7
+          ],
+          [
+            -157,
+            7
+          ]
+        ],
+        "closed": true
+      }
+    },
+    {
+      "command": "sketch.finish",
+      "params": {}
+    },
+    {
+      "command": "solid.extrude",
+      "params": {
+        "name": "GuardLeft",
+        "operation": "join",
+        "distance": "armor_height",
+        "targets": [
+          "Frame"
+        ]
+      }
+    },
+    {
+      "command": "solid.chamfer",
+      "params": {
+        "name": "GuardLeftFacet",
+        "body": "Frame",
+        "edges": [
+          [
+            -153,
+            93,
+            10.4
+          ],
+          [
+            -140.5,
+            89,
+            10.4
+          ],
+          [
+            -128,
+            85,
+            10.4
+          ],
+          [
+            -124,
+            51.5,
+            10.4
+          ],
+          [
+            -128.5,
+            17.5,
+            10.4
+          ],
+          [
+            -137,
+            13,
+            10.4
+          ],
+          [
+            -144,
+            10,
+            10.4
+          ],
+          [
+            -152,
+            7,
+            10.4
+          ],
+          [
+            -157,
+            52,
+            10.4
+          ]
+        ],
+        "distance": 1.5
       }
     },
     {
@@ -529,13 +1558,257 @@
         "position": [
           "-mount_hole_x",
           "mount_hole_y",
-          "frame_thickness"
+          "frame_thickness+armor_height"
         ],
         "diameter": "mounting_hole_diameter",
         "type": "counterbore",
         "cb_diameter": "screw_head_recess_diameter",
         "cb_depth": "screw_head_recess_depth",
-        "name": "MountHoleLeft"
+        "name": "RecessLeft"
+      }
+    },
+    {
+      "command": "sketch.create",
+      "params": {
+        "name": "ShoulderRightProfile",
+        "plane": "XY",
+        "offset": "frame_thickness"
+      }
+    },
+    {
+      "command": "sketch.line",
+      "params": {
+        "points": [
+          [
+            157,
+            125
+          ],
+          [
+            140,
+            142
+          ],
+          [
+            126,
+            142
+          ],
+          [
+            131,
+            135
+          ],
+          [
+            131,
+            121
+          ],
+          [
+            142,
+            110
+          ],
+          [
+            142,
+            98
+          ],
+          [
+            148,
+            92
+          ],
+          [
+            157,
+            101
+          ]
+        ],
+        "closed": true
+      }
+    },
+    {
+      "command": "sketch.finish",
+      "params": {}
+    },
+    {
+      "command": "solid.extrude",
+      "params": {
+        "name": "ShoulderRight",
+        "operation": "join",
+        "distance": "armor_height",
+        "targets": [
+          "Frame"
+        ]
+      }
+    },
+    {
+      "command": "solid.chamfer",
+      "params": {
+        "name": "ShoulderRightFacet",
+        "body": "Frame",
+        "edges": [
+          [
+            148.5,
+            133.5,
+            10.4
+          ],
+          [
+            133,
+            142,
+            10.4
+          ],
+          [
+            128.5,
+            138.5,
+            10.4
+          ],
+          [
+            131,
+            128,
+            10.4
+          ],
+          [
+            136.5,
+            115.5,
+            10.4
+          ],
+          [
+            142,
+            104,
+            10.4
+          ],
+          [
+            145,
+            95,
+            10.4
+          ],
+          [
+            152.5,
+            96.5,
+            10.4
+          ],
+          [
+            157,
+            113,
+            10.4
+          ]
+        ],
+        "distance": 1.5
+      }
+    },
+    {
+      "command": "sketch.create",
+      "params": {
+        "name": "GuardRightProfile",
+        "plane": "XY",
+        "offset": "frame_thickness"
+      }
+    },
+    {
+      "command": "sketch.line",
+      "params": {
+        "points": [
+          [
+            157,
+            97
+          ],
+          [
+            149,
+            89
+          ],
+          [
+            132,
+            89
+          ],
+          [
+            124,
+            81
+          ],
+          [
+            124,
+            22
+          ],
+          [
+            133,
+            13
+          ],
+          [
+            141,
+            13
+          ],
+          [
+            147,
+            7
+          ],
+          [
+            157,
+            7
+          ]
+        ],
+        "closed": true
+      }
+    },
+    {
+      "command": "sketch.finish",
+      "params": {}
+    },
+    {
+      "command": "solid.extrude",
+      "params": {
+        "name": "GuardRight",
+        "operation": "join",
+        "distance": "armor_height",
+        "targets": [
+          "Frame"
+        ]
+      }
+    },
+    {
+      "command": "solid.chamfer",
+      "params": {
+        "name": "GuardRightFacet",
+        "body": "Frame",
+        "edges": [
+          [
+            153,
+            93,
+            10.4
+          ],
+          [
+            140.5,
+            89,
+            10.4
+          ],
+          [
+            128,
+            85,
+            10.4
+          ],
+          [
+            124,
+            51.5,
+            10.4
+          ],
+          [
+            128.5,
+            17.5,
+            10.4
+          ],
+          [
+            137,
+            13,
+            10.4
+          ],
+          [
+            144,
+            10,
+            10.4
+          ],
+          [
+            152,
+            7,
+            10.4
+          ],
+          [
+            157,
+            52,
+            10.4
+          ]
+        ],
+        "distance": 1.5
       }
     },
     {
@@ -544,77 +1817,147 @@
         "position": [
           "mount_hole_x",
           "mount_hole_y",
-          "frame_thickness"
+          "frame_thickness+armor_height"
         ],
         "diameter": "mounting_hole_diameter",
         "type": "counterbore",
         "cb_diameter": "screw_head_recess_diameter",
         "cb_depth": "screw_head_recess_depth",
-        "name": "MountHoleRight"
+        "name": "RecessRight"
       }
     },
     {
-      "command": "solid.box",
+      "command": "sketch.create",
       "params": {
-        "length": "panel_width + 2*panel_fit_clearance",
-        "width": "panel_height + 2*panel_fit_clearance",
-        "height": "panel_recess_depth + 1",
-        "center": [
-          0,
-          "panel_center_y",
-          "frame_thickness - panel_recess_depth/2 + 0.5"
+        "name": "DisplayPocketProfile",
+        "plane": "XY",
+        "offset": "frame_thickness-panel_recess_depth"
+      }
+    },
+    {
+      "command": "sketch.rectangle.rounded",
+      "params": {
+        "p0": [
+          -121.25,
+          15.75
         ],
+        "p1": [
+          121.25,
+          81.25
+        ],
+        "radius": "panel_corner_radius + panel_fit_clearance"
+      }
+    },
+    {
+      "command": "sketch.finish",
+      "params": {}
+    },
+    {
+      "command": "solid.extrude",
+      "params": {
+        "name": "DisplayPocket",
         "operation": "cut",
+        "distance": "panel_recess_depth+1",
         "targets": [
           "Frame"
-        ],
-        "name": "DisplayPanelPocket"
+        ]
       }
     },
     {
-      "command": "solid.box",
+      "command": "solid.chamfer",
       "params": {
-        "length": "panel_width",
-        "width": "panel_height",
-        "height": "panel_thickness",
-        "center": [
-          0,
-          "panel_center_y",
-          "frame_thickness - panel_recess_depth + panel_fit_clearance + panel_thickness/2"
+        "body": "Frame",
+        "edges": [
+          [
+            0,
+            81.25,
+            8
+          ]
         ],
+        "distance": 1.3,
+        "name": "DisplayReveal"
+      }
+    },
+    {
+      "command": "sketch.create",
+      "params": {
+        "name": "PanelInsertProfile",
+        "plane": "XY",
+        "offset": "frame_thickness-panel_recess_depth+panel_fit_clearance"
+      }
+    },
+    {
+      "command": "sketch.rectangle.rounded",
+      "params": {
+        "p0": [
+          -121,
+          16
+        ],
+        "p1": [
+          121,
+          81
+        ],
+        "radius": "panel_corner_radius"
+      }
+    },
+    {
+      "command": "sketch.finish",
+      "params": {}
+    },
+    {
+      "command": "solid.extrude",
+      "params": {
+        "name": "PanelInsert",
         "operation": "new",
-        "name": "DisplayPanelInsert",
+        "distance": "panel_thickness",
         "body_name": "DisplayPanel"
       }
     },
     {
-      "command": "solid.fillet",
+      "command": "solid.chamfer",
       "params": {
+        "body": "DisplayPanel",
         "edges": [
           [
-            -125,
-            17,
-            5.25
-          ],
-          [
-            125,
-            17,
-            5.25
-          ],
-          [
-            -125,
-            82,
-            5.25
-          ],
-          [
-            125,
-            82,
-            5.25
+            0,
+            81,
+            7.25
           ]
         ],
-        "radius": "panel_corner_radius",
-        "body": "DisplayPanel",
-        "name": "DisplayPanelCornerFillets"
+        "distance": 0.6,
+        "name": "InsertBevel"
+      }
+    },
+    {
+      "command": "parameters.add",
+      "params": {
+        "name": "header_text_width",
+        "expression": "rack_width - 80",
+        "unit": "mm"
+      }
+    },
+    {
+      "command": "parameters.add",
+      "params": {
+        "name": "header_text_top_margin",
+        "expression": "11 mm",
+        "unit": "mm"
+      }
+    },
+    {
+      "command": "parameters.add",
+      "params": {
+        "name": "header_text_bottom_y",
+        "expression": "rack_height/2 - header_text_top_margin - text_height",
+        "unit": "mm"
+      }
+    },
+    {
+      "command": "parameters.add",
+      "params": {
+        "name": "header_text_chamfer",
+        "expression": "text_extrusion * 0.20",
+        "unit": "mm"
       }
     },
     {
@@ -626,19 +1969,647 @@
       }
     },
     {
-      "command": "sketch.text",
+      "command": "sketch.line",
       "params": {
-        "text": "HACKATHON",
-        "at": [
-          0,
-          "rack_height/2 - header_height/2"
+        "points": [
+          [
+            "header_text_width * (-0.5)",
+            "header_text_bottom_y + text_height * (0.092593)"
+          ],
+          [
+            "header_text_width * (-0.489531)",
+            "header_text_bottom_y + text_height * (0)"
+          ],
+          [
+            "header_text_width * (-0.470268)",
+            "header_text_bottom_y + text_height * (0)"
+          ],
+          [
+            "header_text_width * (-0.470268)",
+            "header_text_bottom_y + text_height * (0.368519)"
+          ],
+          [
+            "header_text_width * (-0.429229)",
+            "header_text_bottom_y + text_height * (0.368519)"
+          ],
+          [
+            "header_text_width * (-0.429229)",
+            "header_text_bottom_y + text_height * (0)"
+          ],
+          [
+            "header_text_width * (-0.409966)",
+            "header_text_bottom_y + text_height * (0)"
+          ],
+          [
+            "header_text_width * (-0.399497)",
+            "header_text_bottom_y + text_height * (0.092593)"
+          ],
+          [
+            "header_text_width * (-0.399497)",
+            "header_text_bottom_y + text_height * (0.907407)"
+          ],
+          [
+            "header_text_width * (-0.409966)",
+            "header_text_bottom_y + text_height * (1)"
+          ],
+          [
+            "header_text_width * (-0.429229)",
+            "header_text_bottom_y + text_height * (1)"
+          ],
+          [
+            "header_text_width * (-0.429229)",
+            "header_text_bottom_y + text_height * (0.631481)"
+          ],
+          [
+            "header_text_width * (-0.470268)",
+            "header_text_bottom_y + text_height * (0.631481)"
+          ],
+          [
+            "header_text_width * (-0.470268)",
+            "header_text_bottom_y + text_height * (1)"
+          ],
+          [
+            "header_text_width * (-0.489531)",
+            "header_text_bottom_y + text_height * (1)"
+          ],
+          [
+            "header_text_width * (-0.5)",
+            "header_text_bottom_y + text_height * (0.907407)"
+          ]
         ],
-        "height": "text_height",
-        "font": "Noto Sans",
-        "bold": true,
-        "align": "center",
-        "vertical_align": "middle",
-        "letter_spacing": "text_letter_spacing"
+        "closed": true
+      }
+    },
+    {
+      "command": "sketch.line",
+      "params": {
+        "points": [
+          [
+            "header_text_width * (-0.38861)",
+            "header_text_bottom_y + text_height * (0.088889)"
+          ],
+          [
+            "header_text_width * (-0.378559)",
+            "header_text_bottom_y + text_height * (0)"
+          ],
+          [
+            "header_text_width * (-0.360553)",
+            "header_text_bottom_y + text_height * (0)"
+          ],
+          [
+            "header_text_width * (-0.350921)",
+            "header_text_bottom_y + text_height * (0.325926)"
+          ],
+          [
+            "header_text_width * (-0.322027)",
+            "header_text_bottom_y + text_height * (0.325926)"
+          ],
+          [
+            "header_text_width * (-0.311977)",
+            "header_text_bottom_y + text_height * (0)"
+          ],
+          [
+            "header_text_width * (-0.29397)",
+            "header_text_bottom_y + text_height * (0)"
+          ],
+          [
+            "header_text_width * (-0.28392)",
+            "header_text_bottom_y + text_height * (0.088889)"
+          ],
+          [
+            "header_text_width * (-0.315745)",
+            "header_text_bottom_y + text_height * (0.911111)"
+          ],
+          [
+            "header_text_width * (-0.325796)",
+            "header_text_bottom_y + text_height * (1)"
+          ],
+          [
+            "header_text_width * (-0.346734)",
+            "header_text_bottom_y + text_height * (1)"
+          ],
+          [
+            "header_text_width * (-0.356784)",
+            "header_text_bottom_y + text_height * (0.911111)"
+          ]
+        ],
+        "closed": true
+      }
+    },
+    {
+      "command": "sketch.line",
+      "params": {
+        "points": [
+          [
+            "header_text_width * (-0.347571)",
+            "header_text_bottom_y + text_height * (0.548148)"
+          ],
+          [
+            "header_text_width * (-0.33794)",
+            "header_text_bottom_y + text_height * (0.833333)"
+          ],
+          [
+            "header_text_width * (-0.33459)",
+            "header_text_bottom_y + text_height * (0.833333)"
+          ],
+          [
+            "header_text_width * (-0.324958)",
+            "header_text_bottom_y + text_height * (0.548148)"
+          ]
+        ],
+        "closed": true
+      }
+    },
+    {
+      "command": "sketch.line",
+      "params": {
+        "points": [
+          [
+            "header_text_width * (-0.262144)",
+            "header_text_bottom_y + text_height * (1)"
+          ],
+          [
+            "header_text_width * (-0.185092)",
+            "header_text_bottom_y + text_height * (1)"
+          ],
+          [
+            "header_text_width * (-0.174623)",
+            "header_text_bottom_y + text_height * (0.907407)"
+          ],
+          [
+            "header_text_width * (-0.174623)",
+            "header_text_bottom_y + text_height * (0.822222)"
+          ],
+          [
+            "header_text_width * (-0.188442)",
+            "header_text_bottom_y + text_height * (0.762963)"
+          ],
+          [
+            "header_text_width * (-0.232831)",
+            "header_text_bottom_y + text_height * (0.762963)"
+          ],
+          [
+            "header_text_width * (-0.246231)",
+            "header_text_bottom_y + text_height * (0.644444)"
+          ],
+          [
+            "header_text_width * (-0.246231)",
+            "header_text_bottom_y + text_height * (0.355556)"
+          ],
+          [
+            "header_text_width * (-0.232831)",
+            "header_text_bottom_y + text_height * (0.237037)"
+          ],
+          [
+            "header_text_width * (-0.188442)",
+            "header_text_bottom_y + text_height * (0.237037)"
+          ],
+          [
+            "header_text_width * (-0.174623)",
+            "header_text_bottom_y + text_height * (0.177778)"
+          ],
+          [
+            "header_text_width * (-0.174623)",
+            "header_text_bottom_y + text_height * (0.092593)"
+          ],
+          [
+            "header_text_width * (-0.185092)",
+            "header_text_bottom_y + text_height * (0)"
+          ],
+          [
+            "header_text_width * (-0.262144)",
+            "header_text_bottom_y + text_height * (0)"
+          ],
+          [
+            "header_text_width * (-0.273032)",
+            "header_text_bottom_y + text_height * (0.096296)"
+          ],
+          [
+            "header_text_width * (-0.273032)",
+            "header_text_bottom_y + text_height * (0.903704)"
+          ]
+        ],
+        "closed": true
+      }
+    },
+    {
+      "command": "sketch.line",
+      "params": {
+        "points": [
+          [
+            "header_text_width * (-0.163735)",
+            "header_text_bottom_y + text_height * (0.088889)"
+          ],
+          [
+            "header_text_width * (-0.153685)",
+            "header_text_bottom_y + text_height * (0)"
+          ],
+          [
+            "header_text_width * (-0.134003)",
+            "header_text_bottom_y + text_height * (0)"
+          ],
+          [
+            "header_text_width * (-0.134003)",
+            "header_text_bottom_y + text_height * (0.333333)"
+          ],
+          [
+            "header_text_width * (-0.092546)",
+            "header_text_bottom_y + text_height * (0)"
+          ],
+          [
+            "header_text_width * (-0.071189)",
+            "header_text_bottom_y + text_height * (0)"
+          ],
+          [
+            "header_text_width * (-0.061139)",
+            "header_text_bottom_y + text_height * (0.088889)"
+          ],
+          [
+            "header_text_width * (-0.108459)",
+            "header_text_bottom_y + text_height * (0.5)"
+          ],
+          [
+            "header_text_width * (-0.061139)",
+            "header_text_bottom_y + text_height * (0.911111)"
+          ],
+          [
+            "header_text_width * (-0.071189)",
+            "header_text_bottom_y + text_height * (1)"
+          ],
+          [
+            "header_text_width * (-0.092965)",
+            "header_text_bottom_y + text_height * (1)"
+          ],
+          [
+            "header_text_width * (-0.134003)",
+            "header_text_bottom_y + text_height * (0.674074)"
+          ],
+          [
+            "header_text_width * (-0.134003)",
+            "header_text_bottom_y + text_height * (1)"
+          ],
+          [
+            "header_text_width * (-0.153685)",
+            "header_text_bottom_y + text_height * (1)"
+          ],
+          [
+            "header_text_width * (-0.163735)",
+            "header_text_bottom_y + text_height * (0.911111)"
+          ]
+        ],
+        "closed": true
+      }
+    },
+    {
+      "command": "sketch.line",
+      "params": {
+        "points": [
+          [
+            "header_text_width * (-0.050251)",
+            "header_text_bottom_y + text_height * (0.088889)"
+          ],
+          [
+            "header_text_width * (-0.040201)",
+            "header_text_bottom_y + text_height * (0)"
+          ],
+          [
+            "header_text_width * (-0.022194)",
+            "header_text_bottom_y + text_height * (0)"
+          ],
+          [
+            "header_text_width * (-0.012563)",
+            "header_text_bottom_y + text_height * (0.325926)"
+          ],
+          [
+            "header_text_width * (0.016332)",
+            "header_text_bottom_y + text_height * (0.325926)"
+          ],
+          [
+            "header_text_width * (0.026382)",
+            "header_text_bottom_y + text_height * (0)"
+          ],
+          [
+            "header_text_width * (0.044389)",
+            "header_text_bottom_y + text_height * (0)"
+          ],
+          [
+            "header_text_width * (0.054439)",
+            "header_text_bottom_y + text_height * (0.088889)"
+          ],
+          [
+            "header_text_width * (0.022613)",
+            "header_text_bottom_y + text_height * (0.911111)"
+          ],
+          [
+            "header_text_width * (0.012563)",
+            "header_text_bottom_y + text_height * (1)"
+          ],
+          [
+            "header_text_width * (-0.008375)",
+            "header_text_bottom_y + text_height * (1)"
+          ],
+          [
+            "header_text_width * (-0.018425)",
+            "header_text_bottom_y + text_height * (0.911111)"
+          ]
+        ],
+        "closed": true
+      }
+    },
+    {
+      "command": "sketch.line",
+      "params": {
+        "points": [
+          [
+            "header_text_width * (-0.009213)",
+            "header_text_bottom_y + text_height * (0.548148)"
+          ],
+          [
+            "header_text_width * (0.000419)",
+            "header_text_bottom_y + text_height * (0.833333)"
+          ],
+          [
+            "header_text_width * (0.003769)",
+            "header_text_bottom_y + text_height * (0.833333)"
+          ],
+          [
+            "header_text_width * (0.0134)",
+            "header_text_bottom_y + text_height * (0.548148)"
+          ]
+        ],
+        "closed": true
+      }
+    },
+    {
+      "command": "sketch.line",
+      "params": {
+        "points": [
+          [
+            "header_text_width * (0.075796)",
+            "header_text_bottom_y + text_height * (1)"
+          ],
+          [
+            "header_text_width * (0.153266)",
+            "header_text_bottom_y + text_height * (1)"
+          ],
+          [
+            "header_text_width * (0.163735)",
+            "header_text_bottom_y + text_height * (0.907407)"
+          ],
+          [
+            "header_text_width * (0.163735)",
+            "header_text_bottom_y + text_height * (0.822222)"
+          ],
+          [
+            "header_text_width * (0.153266)",
+            "header_text_bottom_y + text_height * (0.762963)"
+          ],
+          [
+            "header_text_width * (0.127931)",
+            "header_text_bottom_y + text_height * (0.762963)"
+          ],
+          [
+            "header_text_width * (0.127931)",
+            "header_text_bottom_y + text_height * (0)"
+          ],
+          [
+            "header_text_width * (0.101131)",
+            "header_text_bottom_y + text_height * (0)"
+          ],
+          [
+            "header_text_width * (0.101131)",
+            "header_text_bottom_y + text_height * (0.762963)"
+          ],
+          [
+            "header_text_width * (0.075796)",
+            "header_text_bottom_y + text_height * (0.762963)"
+          ],
+          [
+            "header_text_width * (0.065327)",
+            "header_text_bottom_y + text_height * (0.822222)"
+          ],
+          [
+            "header_text_width * (0.065327)",
+            "header_text_bottom_y + text_height * (0.907407)"
+          ]
+        ],
+        "closed": true
+      }
+    },
+    {
+      "command": "sketch.line",
+      "params": {
+        "points": [
+          [
+            "header_text_width * (0.174623)",
+            "header_text_bottom_y + text_height * (0.092593)"
+          ],
+          [
+            "header_text_width * (0.185092)",
+            "header_text_bottom_y + text_height * (0)"
+          ],
+          [
+            "header_text_width * (0.204355)",
+            "header_text_bottom_y + text_height * (0)"
+          ],
+          [
+            "header_text_width * (0.204355)",
+            "header_text_bottom_y + text_height * (0.368519)"
+          ],
+          [
+            "header_text_width * (0.245394)",
+            "header_text_bottom_y + text_height * (0.368519)"
+          ],
+          [
+            "header_text_width * (0.245394)",
+            "header_text_bottom_y + text_height * (0)"
+          ],
+          [
+            "header_text_width * (0.264657)",
+            "header_text_bottom_y + text_height * (0)"
+          ],
+          [
+            "header_text_width * (0.275126)",
+            "header_text_bottom_y + text_height * (0.092593)"
+          ],
+          [
+            "header_text_width * (0.275126)",
+            "header_text_bottom_y + text_height * (0.907407)"
+          ],
+          [
+            "header_text_width * (0.264657)",
+            "header_text_bottom_y + text_height * (1)"
+          ],
+          [
+            "header_text_width * (0.245394)",
+            "header_text_bottom_y + text_height * (1)"
+          ],
+          [
+            "header_text_width * (0.245394)",
+            "header_text_bottom_y + text_height * (0.631481)"
+          ],
+          [
+            "header_text_width * (0.204355)",
+            "header_text_bottom_y + text_height * (0.631481)"
+          ],
+          [
+            "header_text_width * (0.204355)",
+            "header_text_bottom_y + text_height * (1)"
+          ],
+          [
+            "header_text_width * (0.185092)",
+            "header_text_bottom_y + text_height * (1)"
+          ],
+          [
+            "header_text_width * (0.174623)",
+            "header_text_bottom_y + text_height * (0.907407)"
+          ]
+        ],
+        "closed": true
+      }
+    },
+    {
+      "command": "sketch.line",
+      "params": {
+        "points": [
+          [
+            "header_text_width * (0.302764)",
+            "header_text_bottom_y + text_height * (0)"
+          ],
+          [
+            "header_text_width * (0.371859)",
+            "header_text_bottom_y + text_height * (0)"
+          ],
+          [
+            "header_text_width * (0.38861)",
+            "header_text_bottom_y + text_height * (0.148148)"
+          ],
+          [
+            "header_text_width * (0.38861)",
+            "header_text_bottom_y + text_height * (0.851852)"
+          ],
+          [
+            "header_text_width * (0.371859)",
+            "header_text_bottom_y + text_height * (1)"
+          ],
+          [
+            "header_text_width * (0.302764)",
+            "header_text_bottom_y + text_height * (1)"
+          ],
+          [
+            "header_text_width * (0.286013)",
+            "header_text_bottom_y + text_height * (0.851852)"
+          ],
+          [
+            "header_text_width * (0.286013)",
+            "header_text_bottom_y + text_height * (0.148148)"
+          ]
+        ],
+        "closed": true
+      }
+    },
+    {
+      "command": "sketch.line",
+      "params": {
+        "points": [
+          [
+            "header_text_width * (0.323283)",
+            "header_text_bottom_y + text_height * (0.237037)"
+          ],
+          [
+            "header_text_width * (0.35134)",
+            "header_text_bottom_y + text_height * (0.237037)"
+          ],
+          [
+            "header_text_width * (0.361809)",
+            "header_text_bottom_y + text_height * (0.32963)"
+          ],
+          [
+            "header_text_width * (0.361809)",
+            "header_text_bottom_y + text_height * (0.67037)"
+          ],
+          [
+            "header_text_width * (0.35134)",
+            "header_text_bottom_y + text_height * (0.762963)"
+          ],
+          [
+            "header_text_width * (0.323283)",
+            "header_text_bottom_y + text_height * (0.762963)"
+          ],
+          [
+            "header_text_width * (0.312814)",
+            "header_text_bottom_y + text_height * (0.67037)"
+          ],
+          [
+            "header_text_width * (0.312814)",
+            "header_text_bottom_y + text_height * (0.32963)"
+          ]
+        ],
+        "closed": true
+      }
+    },
+    {
+      "command": "sketch.line",
+      "params": {
+        "points": [
+          [
+            "header_text_width * (0.399497)",
+            "header_text_bottom_y + text_height * (0.092593)"
+          ],
+          [
+            "header_text_width * (0.409966)",
+            "header_text_bottom_y + text_height * (0)"
+          ],
+          [
+            "header_text_width * (0.429229)",
+            "header_text_bottom_y + text_height * (0)"
+          ],
+          [
+            "header_text_width * (0.429229)",
+            "header_text_bottom_y + text_height * (0.555556)"
+          ],
+          [
+            "header_text_width * (0.470268)",
+            "header_text_bottom_y + text_height * (0)"
+          ],
+          [
+            "header_text_width * (0.489531)",
+            "header_text_bottom_y + text_height * (0)"
+          ],
+          [
+            "header_text_width * (0.5)",
+            "header_text_bottom_y + text_height * (0.092593)"
+          ],
+          [
+            "header_text_width * (0.5)",
+            "header_text_bottom_y + text_height * (0.907407)"
+          ],
+          [
+            "header_text_width * (0.489531)",
+            "header_text_bottom_y + text_height * (1)"
+          ],
+          [
+            "header_text_width * (0.470268)",
+            "header_text_bottom_y + text_height * (1)"
+          ],
+          [
+            "header_text_width * (0.470268)",
+            "header_text_bottom_y + text_height * (0.444444)"
+          ],
+          [
+            "header_text_width * (0.429229)",
+            "header_text_bottom_y + text_height * (1)"
+          ],
+          [
+            "header_text_width * (0.409966)",
+            "header_text_bottom_y + text_height * (1)"
+          ],
+          [
+            "header_text_width * (0.399497)",
+            "header_text_bottom_y + text_height * (0.907407)"
+          ]
+        ],
+        "closed": true
       }
     },
     {
@@ -678,66 +2649,845 @@
       }
     },
     {
-      "command": "solid.box",
+      "command": "solid.chamfer",
       "params": {
-        "length": "hook_width",
-        "width": "rail_y_top - hook_top_y_bottom",
-        "height": "hook_thickness",
-        "center": [
-          "hook_x0",
-          "(rail_y_top + hook_top_y_bottom)/2",
-          "frame_thickness - 2 + hook_thickness/2"
+        "body": "HeaderText",
+        "edges": [
+          [
+            -118.74371859296483,
+            108.25,
+            11.2
+          ],
+          [
+            -115.17587939698493,
+            107,
+            11.2
+          ],
+          [
+            -112.8643216080402,
+            111.975,
+            11.2
+          ],
+          [
+            -107.9396984924623,
+            116.95,
+            11.2
+          ],
+          [
+            -103.01507537688441,
+            111.975,
+            11.2
+          ],
+          [
+            -100.7035175879397,
+            107,
+            11.2
+          ],
+          [
+            -97.1356783919598,
+            108.25,
+            11.2
+          ],
+          [
+            -95.87939698492463,
+            120.5,
+            11.2
+          ],
+          [
+            -97.1356783919598,
+            132.75,
+            11.2
+          ],
+          [
+            -100.7035175879397,
+            134,
+            11.2
+          ],
+          [
+            -103.01507537688441,
+            129.025,
+            11.2
+          ],
+          [
+            -107.9396984924623,
+            124.05,
+            11.2
+          ],
+          [
+            -112.8643216080402,
+            129.025,
+            11.2
+          ],
+          [
+            -115.17587939698493,
+            134,
+            11.2
+          ],
+          [
+            -118.74371859296483,
+            132.75,
+            11.2
+          ],
+          [
+            -120,
+            120.5,
+            11.2
+          ],
+          [
+            -92.06030150753769,
+            108.2,
+            11.2
+          ],
+          [
+            -88.69346733668341,
+            107,
+            11.2
+          ],
+          [
+            -85.37688442211055,
+            111.4,
+            11.2
+          ],
+          [
+            -80.75376884422111,
+            115.8,
+            11.2
+          ],
+          [
+            -76.08040201005025,
+            111.4,
+            11.2
+          ],
+          [
+            -72.71356783919599,
+            107,
+            11.2
+          ],
+          [
+            -69.34673366834173,
+            108.2,
+            11.2
+          ],
+          [
+            -71.95979899497488,
+            120.5,
+            11.2
+          ],
+          [
+            -76.98492462311557,
+            132.8,
+            11.2
+          ],
+          [
+            -80.7035175879397,
+            134,
+            11.2
+          ],
+          [
+            -84.42211055276383,
+            132.8,
+            11.2
+          ],
+          [
+            -89.44723618090453,
+            120.5,
+            11.2
+          ],
+          [
+            -82.26130653266333,
+            125.65,
+            11.2
+          ],
+          [
+            -80.7035175879397,
+            129.5,
+            11.2
+          ],
+          [
+            -79.14572864321607,
+            125.65,
+            11.2
+          ],
+          [
+            -80.7035175879397,
+            121.8,
+            11.2
+          ],
+          [
+            -53.66834170854271,
+            134,
+            11.2
+          ],
+          [
+            -43.165829145728644,
+            132.75,
+            11.2
+          ],
+          [
+            -41.90954773869347,
+            130.35,
+            11.2
+          ],
+          [
+            -43.5678391959799,
+            128.39999999999998,
+            11.2
+          ],
+          [
+            -50.552763819095475,
+            127.6,
+            11.2
+          ],
+          [
+            -57.48743718592965,
+            126,
+            11.2
+          ],
+          [
+            -59.095477386934675,
+            120.5,
+            11.2
+          ],
+          [
+            -57.48743718592965,
+            115,
+            11.2
+          ],
+          [
+            -50.552763819095475,
+            113.4,
+            11.2
+          ],
+          [
+            -43.5678391959799,
+            112.6,
+            11.2
+          ],
+          [
+            -41.90954773869347,
+            110.65,
+            11.2
+          ],
+          [
+            -43.165829145728644,
+            108.25,
+            11.2
+          ],
+          [
+            -53.66834170854271,
+            107,
+            11.2
+          ],
+          [
+            -64.22110552763819,
+            108.3,
+            11.2
+          ],
+          [
+            -65.52763819095478,
+            120.5,
+            11.2
+          ],
+          [
+            -64.22110552763819,
+            132.7,
+            11.2
+          ],
+          [
+            -38.090452261306524,
+            108.2,
+            11.2
+          ],
+          [
+            -34.522613065326624,
+            107,
+            11.2
+          ],
+          [
+            -32.16080402010049,
+            111.5,
+            11.2
+          ],
+          [
+            -27.1859296482412,
+            111.5,
+            11.2
+          ],
+          [
+            -19.648241206030143,
+            107,
+            11.2
+          ],
+          [
+            -15.879396984924615,
+            108.2,
+            11.2
+          ],
+          [
+            -20.351758793969843,
+            114.95,
+            11.2
+          ],
+          [
+            -20.351758793969843,
+            126.05,
+            11.2
+          ],
+          [
+            -15.879396984924615,
+            132.8,
+            11.2
+          ],
+          [
+            -19.69849246231155,
+            134,
+            11.2
+          ],
+          [
+            -27.236180904522605,
+            129.6,
+            11.2
+          ],
+          [
+            -32.16080402010049,
+            129.6,
+            11.2
+          ],
+          [
+            -34.522613065326624,
+            134,
+            11.2
+          ],
+          [
+            -38.090452261306524,
+            132.8,
+            11.2
+          ],
+          [
+            -39.29648241206029,
+            120.5,
+            11.2
+          ],
+          [
+            -10.854271356783919,
+            108.2,
+            11.2
+          ],
+          [
+            -7.487437185929648,
+            107,
+            11.2
+          ],
+          [
+            -4.1708542713567835,
+            111.4,
+            11.2
+          ],
+          [
+            0.4522613065326635,
+            115.8,
+            11.2
+          ],
+          [
+            5.125628140703518,
+            111.4,
+            11.2
+          ],
+          [
+            8.492462311557789,
+            107,
+            11.2
+          ],
+          [
+            11.85929648241206,
+            108.2,
+            11.2
+          ],
+          [
+            9.246231155778894,
+            120.5,
+            11.2
+          ],
+          [
+            4.22110552763819,
+            132.8,
+            11.2
+          ],
+          [
+            0.5025125628140703,
+            134,
+            11.2
+          ],
+          [
+            -3.21608040201005,
+            132.8,
+            11.2
+          ],
+          [
+            -8.241206030150753,
+            120.5,
+            11.2
+          ],
+          [
+            -1.0552763819095474,
+            125.65,
+            11.2
+          ],
+          [
+            0.5025125628140703,
+            129.5,
+            11.2
+          ],
+          [
+            2.060301507537688,
+            125.65,
+            11.2
+          ],
+          [
+            0.5025125628140703,
+            121.8,
+            11.2
+          ],
+          [
+            27.487437185929643,
+            134,
+            11.2
+          ],
+          [
+            38.04020100502512,
+            132.75,
+            11.2
+          ],
+          [
+            39.29648241206029,
+            130.35,
+            11.2
+          ],
+          [
+            38.04020100502512,
+            128.39999999999998,
+            11.2
+          ],
+          [
+            33.74371859296482,
+            127.6,
+            11.2
+          ],
+          [
+            30.70351758793969,
+            117.3,
+            11.2
+          ],
+          [
+            27.48743718592964,
+            107,
+            11.2
+          ],
+          [
+            24.27135678391959,
+            117.3,
+            11.2
+          ],
+          [
+            21.231155778894465,
+            127.6,
+            11.2
+          ],
+          [
+            16.934673366834165,
+            128.39999999999998,
+            11.2
+          ],
+          [
+            15.678391959798988,
+            130.35,
+            11.2
+          ],
+          [
+            16.934673366834165,
+            132.75,
+            11.2
+          ],
+          [
+            43.16582914572863,
+            108.25,
+            11.2
+          ],
+          [
+            46.73366834170853,
+            107,
+            11.2
+          ],
+          [
+            49.045226130653255,
+            111.975,
+            11.2
+          ],
+          [
+            53.96984924623114,
+            116.95,
+            11.2
+          ],
+          [
+            58.89447236180903,
+            111.975,
+            11.2
+          ],
+          [
+            61.20603015075375,
+            107,
+            11.2
+          ],
+          [
+            64.77386934673365,
+            108.25,
+            11.2
+          ],
+          [
+            66.03015075376882,
+            120.5,
+            11.2
+          ],
+          [
+            64.77386934673365,
+            132.75,
+            11.2
+          ],
+          [
+            61.20603015075375,
+            134,
+            11.2
+          ],
+          [
+            58.89447236180903,
+            129.025,
+            11.2
+          ],
+          [
+            53.96984924623114,
+            124.05,
+            11.2
+          ],
+          [
+            49.045226130653255,
+            129.025,
+            11.2
+          ],
+          [
+            46.73366834170853,
+            134,
+            11.2
+          ],
+          [
+            43.16582914572863,
+            132.75,
+            11.2
+          ],
+          [
+            41.909547738693455,
+            120.5,
+            11.2
+          ],
+          [
+            80.95477386934671,
+            107,
+            11.2
+          ],
+          [
+            91.25628140703515,
+            109,
+            11.2
+          ],
+          [
+            93.26633165829143,
+            120.5,
+            11.2
+          ],
+          [
+            91.25628140703515,
+            132,
+            11.2
+          ],
+          [
+            80.95477386934671,
+            134,
+            11.2
+          ],
+          [
+            70.65326633165827,
+            132,
+            11.2
+          ],
+          [
+            68.64321608040198,
+            120.5,
+            11.2
+          ],
+          [
+            70.65326633165827,
+            109,
+            11.2
+          ],
+          [
+            80.95477386934671,
+            113.4,
+            11.2
+          ],
+          [
+            85.57788944723615,
+            114.65,
+            11.2
+          ],
+          [
+            86.83417085427132,
+            120.5,
+            11.2
+          ],
+          [
+            85.57788944723615,
+            126.35,
+            11.2
+          ],
+          [
+            80.95477386934671,
+            127.6,
+            11.2
+          ],
+          [
+            76.33165829145727,
+            126.35,
+            11.2
+          ],
+          [
+            75.0753768844221,
+            120.5,
+            11.2
+          ],
+          [
+            76.33165829145727,
+            114.65,
+            11.2
+          ],
+          [
+            97.13567839195977,
+            108.25,
+            11.2
+          ],
+          [
+            100.70351758793967,
+            107,
+            11.2
+          ],
+          [
+            103.01507537688438,
+            114.5,
+            11.2
+          ],
+          [
+            107.93969849246227,
+            114.5,
+            11.2
+          ],
+          [
+            115.1758793969849,
+            107,
+            11.2
+          ],
+          [
+            118.7437185929648,
+            108.25,
+            11.2
+          ],
+          [
+            119.99999999999997,
+            120.5,
+            11.2
+          ],
+          [
+            118.7437185929648,
+            132.75,
+            11.2
+          ],
+          [
+            115.1758793969849,
+            134,
+            11.2
+          ],
+          [
+            112.86432160804017,
+            126.5,
+            11.2
+          ],
+          [
+            107.93969849246227,
+            126.5,
+            11.2
+          ],
+          [
+            100.70351758793967,
+            134,
+            11.2
+          ],
+          [
+            97.13567839195977,
+            132.75,
+            11.2
+          ],
+          [
+            95.8793969849246,
+            120.5,
+            11.2
+          ]
         ],
-        "operation": "join",
-        "targets": [
-          "Frame"
-        ],
-        "name": "HookStem"
+        "distance": "header_text_chamfer",
+        "name": "HeaderFrontChamfer"
       }
     },
     {
-      "command": "solid.box",
+      "command": "sketch.create",
       "params": {
-        "length": "hook_width",
-        "width": "hook_thickness",
-        "height": "hook_projection + 2",
-        "center": [
-          "hook_x0",
-          "hook_top_y_bottom + hook_thickness/2",
-          "frame_thickness - 2 + (hook_projection + 2)/2"
-        ],
-        "operation": "join",
-        "targets": [
-          "Frame"
-        ],
-        "name": "HookShelf"
+        "plane": "YZ",
+        "offset": "hook_x0 - hook_width/2",
+        "name": "HookProfileSketch"
       }
     },
     {
-      "command": "solid.box",
+      "command": "sketch.line",
       "params": {
-        "length": "hook_width",
-        "width": "hook_thickness + hook_tip_height",
-        "height": "hook_thickness",
-        "center": [
-          "hook_x0",
-          "hook_top_y_bottom + (hook_thickness + hook_tip_height)/2",
-          "frame_thickness + hook_projection - hook_thickness/2"
+        "points": [
+          [
+            "rail_y_top",
+            0
+          ],
+          [
+            "rail_y_top",
+            "frame_thickness"
+          ],
+          [
+            "hook_top_y_bottom + hook_thickness",
+            "frame_thickness"
+          ],
+          [
+            "hook_top_y_bottom + hook_thickness",
+            "frame_thickness + hook_projection - hook_thickness"
+          ],
+          [
+            "hook_top_y_bottom + hook_thickness + hook_tip_height",
+            "frame_thickness + hook_projection - hook_thickness"
+          ],
+          [
+            "hook_top_y_bottom + hook_thickness + hook_tip_height",
+            "frame_thickness + hook_projection"
+          ],
+          [
+            "hook_top_y_bottom",
+            "frame_thickness + hook_projection"
+          ],
+          [
+            "hook_top_y_bottom",
+            "frame_thickness - hook_thickness"
+          ],
+          [
+            "rail_y_top - rail_height/2 - 10",
+            "frame_thickness - hook_thickness"
+          ],
+          [
+            "rail_y_top - rail_height/2 - 3",
+            0
+          ]
         ],
+        "closed": true
+      }
+    },
+    {
+      "command": "sketch.fillet",
+      "params": {
+        "a": "l2",
+        "b": "l3",
+        "radius": "hook_root_radius"
+      }
+    },
+    {
+      "command": "sketch.fillet",
+      "params": {
+        "a": "l7",
+        "b": "l8",
+        "radius": "hook_root_radius + hook_thickness"
+      }
+    },
+    {
+      "command": "sketch.fillet",
+      "params": {
+        "a": "l3",
+        "b": "l4",
+        "radius": "hook_tip_radius"
+      }
+    },
+    {
+      "command": "sketch.fillet",
+      "params": {
+        "a": "l6",
+        "b": "l7",
+        "radius": "hook_tip_radius + hook_thickness"
+      }
+    },
+    {
+      "command": "sketch.fillet",
+      "params": {
+        "a": "l4",
+        "b": "l5",
+        "radius": "hook_tip_radius"
+      }
+    },
+    {
+      "command": "sketch.fillet",
+      "params": {
+        "a": "l5",
+        "b": "l6",
+        "radius": "hook_tip_radius"
+      }
+    },
+    {
+      "command": "sketch.fillet",
+      "params": {
+        "a": "l8",
+        "b": "l9",
+        "radius": "hook_root_radius"
+      }
+    },
+    {
+      "command": "sketch.fillet",
+      "params": {
+        "a": "l9",
+        "b": "l10",
+        "radius": "hook_root_radius"
+      }
+    },
+    {
+      "command": "sketch.solve",
+      "params": {}
+    },
+    {
+      "command": "sketch.finish",
+      "params": {}
+    },
+    {
+      "command": "solid.extrude",
+      "params": {
+        "sketch": "HookProfileSketch",
+        "distance": "hook_width",
         "operation": "join",
         "targets": [
           "Frame"
         ],
-        "name": "HookRetentionLip"
+        "name": "HookProfile"
       }
     },
     {
       "command": "solid.pattern.rectangular",
       "params": {
         "features": [
-          "HookStem",
-          "HookShelf",
-          "HookRetentionLip"
+          "HookProfile"
         ],
         "dir1": [
           1,
@@ -757,1061 +3507,4583 @@
       }
     },
     {
-      "command": "solid.box",
+      "command": "sketch.create",
       "params": {
-        "length": 5,
-        "width": 80,
-        "height": "accent_height",
-        "center": [
-          -153,
-          5,
-          "frame_thickness + accent_height/2"
+        "name": "DecorProfile",
+        "plane": "XY",
+        "offset": 8
+      }
+    },
+    {
+      "command": "sketch.line",
+      "params": {
+        "points": [
+          [
+            -28,
+            99
+          ],
+          [
+            -21,
+            99
+          ],
+          [
+            -14,
+            92
+          ],
+          [
+            14,
+            92
+          ],
+          [
+            21,
+            99
+          ],
+          [
+            28,
+            99
+          ],
+          [
+            16,
+            87
+          ],
+          [
+            -16,
+            87
+          ]
         ],
+        "closed": true
+      }
+    },
+    {
+      "command": "sketch.finish",
+      "params": {}
+    },
+    {
+      "command": "solid.extrude",
+      "params": {
+        "name": "Decor",
         "operation": "new",
-        "body_name": "Decor",
-        "name": "SideAccentLeftMain"
-      }
-    },
-    {
-      "command": "solid.box",
-      "params": {
-        "length": 12,
-        "width": 10,
-        "height": "accent_height",
-        "center": [
-          -150,
-          40,
-          "frame_thickness + accent_height/2"
-        ],
-        "operation": "join",
-        "targets": [
-          "Decor"
-        ],
-        "name": "SideAccentLeftUpper"
-      }
-    },
-    {
-      "command": "solid.box",
-      "params": {
-        "length": 12,
-        "width": 10,
-        "height": "accent_height",
-        "center": [
-          -150,
-          -30,
-          "frame_thickness + accent_height/2"
-        ],
-        "operation": "join",
-        "targets": [
-          "Decor"
-        ],
-        "name": "SideAccentLeftLower"
-      }
-    },
-    {
-      "command": "solid.box",
-      "params": {
-        "length": 5,
-        "width": 80,
-        "height": "accent_height",
-        "center": [
-          153,
-          5,
-          "frame_thickness + accent_height/2"
-        ],
-        "operation": "new",
-        "body_name": "DecorSideRight",
-        "name": "SideAccentRightMain"
-      }
-    },
-    {
-      "command": "solid.box",
-      "params": {
-        "length": 12,
-        "width": 10,
-        "height": "accent_height",
-        "center": [
-          150,
-          40,
-          "frame_thickness + accent_height/2"
-        ],
-        "operation": "join",
-        "targets": [
-          "DecorSideRight"
-        ],
-        "name": "SideAccentRightUpper"
-      }
-    },
-    {
-      "command": "solid.box",
-      "params": {
-        "length": 12,
-        "width": 10,
-        "height": "accent_height",
-        "center": [
-          150,
-          -30,
-          "frame_thickness + accent_height/2"
-        ],
-        "operation": "join",
-        "targets": [
-          "DecorSideRight"
-        ],
-        "name": "SideAccentRightLower"
-      }
-    },
-    {
-      "command": "solid.box",
-      "params": {
-        "length": 56,
-        "width": 1.5,
-        "height": "circuit_trace_height",
-        "center": [
-          -100,
-          94.5,
-          "frame_thickness + circuit_trace_height/2"
-        ],
-        "operation": "new",
-        "body_name": "DecorHeaderTraceLeft",
-        "name": "HeaderTraceLeftHorizontal"
-      }
-    },
-    {
-      "command": "solid.box",
-      "params": {
-        "length": 1.5,
-        "width": 6,
-        "height": "circuit_trace_height",
-        "center": [
-          -128,
-          97.5,
-          "frame_thickness + circuit_trace_height/2"
-        ],
-        "operation": "join",
-        "targets": [
-          "DecorHeaderTraceLeft"
-        ],
-        "name": "HeaderTraceLeftOuterRiser"
-      }
-    },
-    {
-      "command": "solid.box",
-      "params": {
-        "length": 1.5,
-        "width": 6,
-        "height": "circuit_trace_height",
-        "center": [
-          -72,
-          97.5,
-          "frame_thickness + circuit_trace_height/2"
-        ],
-        "operation": "join",
-        "targets": [
-          "DecorHeaderTraceLeft"
-        ],
-        "name": "HeaderTraceLeftInnerRiser"
-      }
-    },
-    {
-      "command": "solid.cylinder",
-      "params": {
-        "diameter": "circuit_terminal_diameter",
-        "height": "circuit_trace_height",
-        "base": [
-          -128,
-          100.5,
-          "frame_thickness"
-        ],
-        "operation": "join",
-        "targets": [
-          "DecorHeaderTraceLeft"
-        ],
-        "name": "HeaderTraceLeftNodeOuter"
-      }
-    },
-    {
-      "command": "solid.cylinder",
-      "params": {
-        "diameter": "circuit_terminal_diameter",
-        "height": "circuit_trace_height",
-        "base": [
-          -72,
-          100.5,
-          "frame_thickness"
-        ],
-        "operation": "join",
-        "targets": [
-          "DecorHeaderTraceLeft"
-        ],
-        "name": "HeaderTraceLeftNodeInner"
-      }
-    },
-    {
-      "command": "solid.cylinder",
-      "params": {
-        "diameter": "circuit_terminal_diameter",
-        "height": "circuit_trace_height",
-        "base": [
-          -100,
-          94.5,
-          "frame_thickness"
-        ],
-        "operation": "join",
-        "targets": [
-          "DecorHeaderTraceLeft"
-        ],
-        "name": "HeaderTraceLeftNodeCentre"
-      }
-    },
-    {
-      "command": "solid.box",
-      "params": {
-        "length": 56,
-        "width": 1.5,
-        "height": "circuit_trace_height",
-        "center": [
-          100,
-          94.5,
-          "frame_thickness + circuit_trace_height/2"
-        ],
-        "operation": "new",
-        "body_name": "DecorHeaderTraceRight",
-        "name": "HeaderTraceRightHorizontal"
-      }
-    },
-    {
-      "command": "solid.box",
-      "params": {
-        "length": 1.5,
-        "width": 6,
-        "height": "circuit_trace_height",
-        "center": [
-          128,
-          97.5,
-          "frame_thickness + circuit_trace_height/2"
-        ],
-        "operation": "join",
-        "targets": [
-          "DecorHeaderTraceRight"
-        ],
-        "name": "HeaderTraceRightOuterRiser"
-      }
-    },
-    {
-      "command": "solid.box",
-      "params": {
-        "length": 1.5,
-        "width": 6,
-        "height": "circuit_trace_height",
-        "center": [
-          72,
-          97.5,
-          "frame_thickness + circuit_trace_height/2"
-        ],
-        "operation": "join",
-        "targets": [
-          "DecorHeaderTraceRight"
-        ],
-        "name": "HeaderTraceRightInnerRiser"
-      }
-    },
-    {
-      "command": "solid.cylinder",
-      "params": {
-        "diameter": "circuit_terminal_diameter",
-        "height": "circuit_trace_height",
-        "base": [
-          128,
-          100.5,
-          "frame_thickness"
-        ],
-        "operation": "join",
-        "targets": [
-          "DecorHeaderTraceRight"
-        ],
-        "name": "HeaderTraceRightNodeOuter"
-      }
-    },
-    {
-      "command": "solid.cylinder",
-      "params": {
-        "diameter": "circuit_terminal_diameter",
-        "height": "circuit_trace_height",
-        "base": [
-          72,
-          100.5,
-          "frame_thickness"
-        ],
-        "operation": "join",
-        "targets": [
-          "DecorHeaderTraceRight"
-        ],
-        "name": "HeaderTraceRightNodeInner"
-      }
-    },
-    {
-      "command": "solid.cylinder",
-      "params": {
-        "diameter": "circuit_terminal_diameter",
-        "height": "circuit_trace_height",
-        "base": [
-          100,
-          94.5,
-          "frame_thickness"
-        ],
-        "operation": "join",
-        "targets": [
-          "DecorHeaderTraceRight"
-        ],
-        "name": "HeaderTraceRightNodeCentre"
-      }
-    },
-    {
-      "command": "solid.box",
-      "params": {
-        "length": 1.5,
-        "width": 65,
-        "height": "circuit_trace_height",
-        "center": [
-          -146,
-          47.5,
-          "frame_thickness + circuit_trace_height/2"
-        ],
-        "operation": "new",
-        "body_name": "DecorPillarTraceLeft",
-        "name": "PillarTraceLeftVertical"
-      }
-    },
-    {
-      "command": "solid.box",
-      "params": {
-        "length": 12,
-        "width": 1.5,
-        "height": "circuit_trace_height",
-        "center": [
-          -140,
-          34.5,
-          "frame_thickness + circuit_trace_height/2"
-        ],
-        "operation": "join",
-        "targets": [
-          "DecorPillarTraceLeft"
-        ],
-        "name": "PillarTraceLeftBranch1"
-      }
-    },
-    {
-      "command": "solid.cylinder",
-      "params": {
-        "diameter": "circuit_terminal_diameter",
-        "height": "circuit_trace_height",
-        "base": [
-          -134,
-          34.5,
-          "frame_thickness"
-        ],
-        "operation": "join",
-        "targets": [
-          "DecorPillarTraceLeft"
-        ],
-        "name": "PillarTraceLeftNode1"
-      }
-    },
-    {
-      "command": "solid.box",
-      "params": {
-        "length": 12,
-        "width": 1.5,
-        "height": "circuit_trace_height",
-        "center": [
-          -140,
-          64.5,
-          "frame_thickness + circuit_trace_height/2"
-        ],
-        "operation": "join",
-        "targets": [
-          "DecorPillarTraceLeft"
-        ],
-        "name": "PillarTraceLeftBranch2"
-      }
-    },
-    {
-      "command": "solid.cylinder",
-      "params": {
-        "diameter": "circuit_terminal_diameter",
-        "height": "circuit_trace_height",
-        "base": [
-          -134,
-          64.5,
-          "frame_thickness"
-        ],
-        "operation": "join",
-        "targets": [
-          "DecorPillarTraceLeft"
-        ],
-        "name": "PillarTraceLeftNode2"
-      }
-    },
-    {
-      "command": "solid.box",
-      "params": {
-        "length": 1.5,
-        "width": 65,
-        "height": "circuit_trace_height",
-        "center": [
-          146,
-          47.5,
-          "frame_thickness + circuit_trace_height/2"
-        ],
-        "operation": "new",
-        "body_name": "DecorPillarTraceRight",
-        "name": "PillarTraceRightVertical"
-      }
-    },
-    {
-      "command": "solid.box",
-      "params": {
-        "length": 12,
-        "width": 1.5,
-        "height": "circuit_trace_height",
-        "center": [
-          140,
-          34.5,
-          "frame_thickness + circuit_trace_height/2"
-        ],
-        "operation": "join",
-        "targets": [
-          "DecorPillarTraceRight"
-        ],
-        "name": "PillarTraceRightBranch1"
-      }
-    },
-    {
-      "command": "solid.cylinder",
-      "params": {
-        "diameter": "circuit_terminal_diameter",
-        "height": "circuit_trace_height",
-        "base": [
-          134,
-          34.5,
-          "frame_thickness"
-        ],
-        "operation": "join",
-        "targets": [
-          "DecorPillarTraceRight"
-        ],
-        "name": "PillarTraceRightNode1"
-      }
-    },
-    {
-      "command": "solid.box",
-      "params": {
-        "length": 12,
-        "width": 1.5,
-        "height": "circuit_trace_height",
-        "center": [
-          140,
-          64.5,
-          "frame_thickness + circuit_trace_height/2"
-        ],
-        "operation": "join",
-        "targets": [
-          "DecorPillarTraceRight"
-        ],
-        "name": "PillarTraceRightBranch2"
-      }
-    },
-    {
-      "command": "solid.cylinder",
-      "params": {
-        "diameter": "circuit_terminal_diameter",
-        "height": "circuit_trace_height",
-        "base": [
-          134,
-          64.5,
-          "frame_thickness"
-        ],
-        "operation": "join",
-        "targets": [
-          "DecorPillarTraceRight"
-        ],
-        "name": "PillarTraceRightNode2"
-      }
-    },
-    {
-      "command": "solid.box",
-      "params": {
-        "length": 256,
-        "width": 1.5,
-        "height": "circuit_trace_height",
-        "center": [
-          0,
-          14,
-          "frame_thickness + circuit_trace_height/2"
-        ],
-        "operation": "new",
-        "body_name": "DecorPanelBorder",
-        "name": "PanelBorderBottom"
-      }
-    },
-    {
-      "command": "solid.box",
-      "params": {
-        "length": 1.5,
-        "width": 72,
-        "height": "circuit_trace_height",
-        "center": [
-          -128,
-          50,
-          "frame_thickness + circuit_trace_height/2"
-        ],
-        "operation": "join",
-        "targets": [
-          "DecorPanelBorder"
-        ],
-        "name": "PanelBorderVerticalLeft"
-      }
-    },
-    {
-      "command": "solid.box",
-      "params": {
-        "length": 1.5,
-        "width": 72,
-        "height": "circuit_trace_height",
-        "center": [
-          128,
-          50,
-          "frame_thickness + circuit_trace_height/2"
-        ],
-        "operation": "join",
-        "targets": [
-          "DecorPanelBorder"
-        ],
-        "name": "PanelBorderVerticalRight"
-      }
-    },
-    {
-      "command": "solid.box",
-      "params": {
-        "length": 256,
-        "width": 1.5,
-        "height": "circuit_trace_height",
-        "center": [
-          0,
-          86,
-          "frame_thickness + circuit_trace_height/2"
-        ],
-        "operation": "join",
-        "targets": [
-          "DecorPanelBorder"
-        ],
-        "name": "PanelBorderTop"
-      }
-    },
-    {
-      "command": "solid.cylinder",
-      "params": {
-        "diameter": "circuit_terminal_diameter",
-        "height": "circuit_trace_height",
-        "base": [
-          -128,
-          14,
-          "frame_thickness"
-        ],
-        "operation": "join",
-        "targets": [
-          "DecorPanelBorder"
-        ],
-        "name": "PanelBorderNodeBottomLeft"
-      }
-    },
-    {
-      "command": "solid.cylinder",
-      "params": {
-        "diameter": "circuit_terminal_diameter",
-        "height": "circuit_trace_height",
-        "base": [
-          -128,
-          86,
-          "frame_thickness"
-        ],
-        "operation": "join",
-        "targets": [
-          "DecorPanelBorder"
-        ],
-        "name": "PanelBorderNodeTopLeft"
-      }
-    },
-    {
-      "command": "solid.cylinder",
-      "params": {
-        "diameter": "circuit_terminal_diameter",
-        "height": "circuit_trace_height",
-        "base": [
-          128,
-          14,
-          "frame_thickness"
-        ],
-        "operation": "join",
-        "targets": [
-          "DecorPanelBorder"
-        ],
-        "name": "PanelBorderNodeBottomRight"
-      }
-    },
-    {
-      "command": "solid.cylinder",
-      "params": {
-        "diameter": "circuit_terminal_diameter",
-        "height": "circuit_trace_height",
-        "base": [
-          128,
-          86,
-          "frame_thickness"
-        ],
-        "operation": "join",
-        "targets": [
-          "DecorPanelBorder"
-        ],
-        "name": "PanelBorderNodeTopRight"
-      }
-    },
-    {
-      "command": "solid.box",
-      "params": {
-        "length": 70,
-        "width": 7,
-        "height": "accent_height",
-        "center": [
-          0,
-          -91,
-          "frame_thickness + accent_height/2"
-        ],
-        "operation": "new",
-        "name": "RailHex1Box",
-        "body_name": "DecorRailHex1"
+        "distance": "accent_height",
+        "body_name": "Decor"
       }
     },
     {
       "command": "solid.chamfer",
       "params": {
+        "name": "DecorFacet",
+        "body": "Decor",
         "edges": [
           [
-            -35,
+            -24.5,
+            99,
+            9.8
+          ],
+          [
+            -17.5,
+            95.5,
+            9.8
+          ],
+          [
+            0,
+            92,
+            9.8
+          ],
+          [
+            17.5,
+            95.5,
+            9.8
+          ],
+          [
+            24.5,
+            99,
+            9.8
+          ],
+          [
+            22,
+            93,
+            9.8
+          ],
+          [
+            0,
+            87,
+            9.8
+          ],
+          [
+            -22,
+            93,
+            9.8
+          ]
+        ],
+        "distance": 0.65
+      }
+    },
+    {
+      "command": "sketch.create",
+      "params": {
+        "name": "RimSeatLProfile",
+        "plane": "XY",
+        "offset": 9.700000000000001
+      }
+    },
+    {
+      "command": "sketch.circle.center",
+      "params": {
+        "center": [
+          -142,
+          127
+        ],
+        "radius": 8.65
+      }
+    },
+    {
+      "command": "sketch.circle.center",
+      "params": {
+        "center": [
+          -142,
+          127
+        ],
+        "radius": 6.05
+      }
+    },
+    {
+      "command": "sketch.finish",
+      "params": {}
+    },
+    {
+      "command": "solid.extrude",
+      "params": {
+        "name": "RimSeatL",
+        "operation": "cut",
+        "distance": 1.2,
+        "targets": [
+          "Frame"
+        ]
+      }
+    },
+    {
+      "command": "sketch.create",
+      "params": {
+        "name": "RimLProfile",
+        "plane": "XY",
+        "offset": 9.700000000000001
+      }
+    },
+    {
+      "command": "sketch.circle.center",
+      "params": {
+        "center": [
+          -142,
+          127
+        ],
+        "radius": 8.4
+      }
+    },
+    {
+      "command": "sketch.circle.center",
+      "params": {
+        "center": [
+          -142,
+          127
+        ],
+        "radius": 6.3
+      }
+    },
+    {
+      "command": "sketch.finish",
+      "params": {}
+    },
+    {
+      "command": "solid.extrude",
+      "params": {
+        "name": "RimL",
+        "operation": "new",
+        "distance": "circuit_trace_height",
+        "body_name": "RimL"
+      }
+    },
+    {
+      "command": "sketch.create",
+      "params": {
+        "name": "CrownLProfile",
+        "plane": "XY",
+        "offset": 8
+      }
+    },
+    {
+      "command": "sketch.line",
+      "params": {
+        "points": [
+          [
+            -120,
+            142
+          ],
+          [
+            -125,
+            134
+          ],
+          [
+            -125,
+            119
+          ],
+          [
+            -136,
+            108
+          ],
+          [
+            -136,
+            101
+          ],
+          [
+            -130,
+            95
+          ],
+          [
+            -136,
+            95
+          ],
+          [
+            -140,
+            99
+          ],
+          [
+            -140,
+            110
+          ],
+          [
+            -129,
+            121
+          ],
+          [
+            -129,
+            135
+          ],
+          [
+            -125,
+            142
+          ]
+        ],
+        "closed": true
+      }
+    },
+    {
+      "command": "sketch.finish",
+      "params": {}
+    },
+    {
+      "command": "solid.extrude",
+      "params": {
+        "name": "CrownL",
+        "operation": "new",
+        "distance": "accent_height",
+        "body_name": "CrownL"
+      }
+    },
+    {
+      "command": "solid.chamfer",
+      "params": {
+        "name": "CrownLFacet",
+        "body": "CrownL",
+        "edges": [
+          [
+            -122.5,
+            138,
+            9.8
+          ],
+          [
+            -125,
+            126.5,
+            9.8
+          ],
+          [
+            -130.5,
+            113.5,
+            9.8
+          ],
+          [
+            -136,
+            104.5,
+            9.8
+          ],
+          [
+            -133,
+            98,
+            9.8
+          ],
+          [
+            -133,
+            95,
+            9.8
+          ],
+          [
+            -138,
+            97,
+            9.8
+          ],
+          [
+            -140,
+            104.5,
+            9.8
+          ],
+          [
+            -134.5,
+            115.5,
+            9.8
+          ],
+          [
+            -129,
+            128,
+            9.8
+          ],
+          [
+            -127,
+            138.5,
+            9.8
+          ],
+          [
+            -122.5,
+            142,
+            9.8
+          ]
+        ],
+        "distance": 0.65
+      }
+    },
+    {
+      "command": "sketch.create",
+      "params": {
+        "name": "WingLProfile",
+        "plane": "XY",
+        "offset": 10.4
+      }
+    },
+    {
+      "command": "sketch.line",
+      "params": {
+        "points": [
+          [
+            -155,
+            92
+          ],
+          [
+            -147,
+            84
+          ],
+          [
+            -147,
+            59
+          ],
+          [
+            -155,
+            51
+          ]
+        ],
+        "closed": true
+      }
+    },
+    {
+      "command": "sketch.finish",
+      "params": {}
+    },
+    {
+      "command": "solid.extrude",
+      "params": {
+        "name": "WingL",
+        "operation": "new",
+        "distance": "accent_height",
+        "body_name": "WingL"
+      }
+    },
+    {
+      "command": "solid.chamfer",
+      "params": {
+        "name": "WingLFacet",
+        "body": "WingL",
+        "edges": [
+          [
+            -151,
+            88,
+            12.200000000000001
+          ],
+          [
+            -147,
+            71.5,
+            12.200000000000001
+          ],
+          [
+            -151,
+            55,
+            12.200000000000001
+          ],
+          [
+            -155,
+            71.5,
+            12.200000000000001
+          ]
+        ],
+        "distance": 0.65
+      }
+    },
+    {
+      "command": "sketch.create",
+      "params": {
+        "name": "FinL0Profile",
+        "plane": "XY",
+        "offset": 10.4
+      }
+    },
+    {
+      "command": "sketch.line",
+      "params": {
+        "points": [
+          [
+            -147,
+            55
+          ],
+          [
+            -147,
+            50.5
+          ],
+          [
+            -155,
+            42.5
+          ],
+          [
+            -155,
+            47
+          ]
+        ],
+        "closed": true
+      }
+    },
+    {
+      "command": "sketch.finish",
+      "params": {}
+    },
+    {
+      "command": "solid.extrude",
+      "params": {
+        "name": "FinL0",
+        "operation": "new",
+        "distance": "accent_height",
+        "body_name": "FinL0"
+      }
+    },
+    {
+      "command": "solid.chamfer",
+      "params": {
+        "name": "FinL0Facet",
+        "body": "FinL0",
+        "edges": [
+          [
+            -147,
+            52.75,
+            12.200000000000001
+          ],
+          [
+            -151,
+            46.5,
+            12.200000000000001
+          ],
+          [
+            -155,
+            44.75,
+            12.200000000000001
+          ],
+          [
+            -151,
+            51,
+            12.200000000000001
+          ]
+        ],
+        "distance": 0.5
+      }
+    },
+    {
+      "command": "sketch.create",
+      "params": {
+        "name": "FinL1Profile",
+        "plane": "XY",
+        "offset": 10.4
+      }
+    },
+    {
+      "command": "sketch.line",
+      "params": {
+        "points": [
+          [
+            -147,
+            47
+          ],
+          [
+            -147,
+            42.5
+          ],
+          [
+            -155,
+            34.5
+          ],
+          [
+            -155,
+            39
+          ]
+        ],
+        "closed": true
+      }
+    },
+    {
+      "command": "sketch.finish",
+      "params": {}
+    },
+    {
+      "command": "solid.extrude",
+      "params": {
+        "name": "FinL1",
+        "operation": "new",
+        "distance": "accent_height",
+        "body_name": "FinL1"
+      }
+    },
+    {
+      "command": "solid.chamfer",
+      "params": {
+        "name": "FinL1Facet",
+        "body": "FinL1",
+        "edges": [
+          [
+            -147,
+            44.75,
+            12.200000000000001
+          ],
+          [
+            -151,
+            38.5,
+            12.200000000000001
+          ],
+          [
+            -155,
+            36.75,
+            12.200000000000001
+          ],
+          [
+            -151,
+            43,
+            12.200000000000001
+          ]
+        ],
+        "distance": 0.5
+      }
+    },
+    {
+      "command": "sketch.create",
+      "params": {
+        "name": "FinL2Profile",
+        "plane": "XY",
+        "offset": 10.4
+      }
+    },
+    {
+      "command": "sketch.line",
+      "params": {
+        "points": [
+          [
+            -147,
+            39
+          ],
+          [
+            -147,
+            34.5
+          ],
+          [
+            -155,
+            26.5
+          ],
+          [
+            -155,
+            31
+          ]
+        ],
+        "closed": true
+      }
+    },
+    {
+      "command": "sketch.finish",
+      "params": {}
+    },
+    {
+      "command": "solid.extrude",
+      "params": {
+        "name": "FinL2",
+        "operation": "new",
+        "distance": "accent_height",
+        "body_name": "FinL2"
+      }
+    },
+    {
+      "command": "solid.chamfer",
+      "params": {
+        "name": "FinL2Facet",
+        "body": "FinL2",
+        "edges": [
+          [
+            -147,
+            36.75,
+            12.200000000000001
+          ],
+          [
+            -151,
+            30.5,
+            12.200000000000001
+          ],
+          [
+            -155,
+            28.75,
+            12.200000000000001
+          ],
+          [
+            -151,
+            35,
+            12.200000000000001
+          ]
+        ],
+        "distance": 0.5
+      }
+    },
+    {
+      "command": "sketch.create",
+      "params": {
+        "name": "HeelLProfile",
+        "plane": "XY",
+        "offset": 10.4
+      }
+    },
+    {
+      "command": "sketch.line",
+      "params": {
+        "points": [
+          [
+            -155,
+            25
+          ],
+          [
+            -147,
+            33
+          ],
+          [
+            -147,
+            16
+          ],
+          [
+            -153,
+            10
+          ],
+          [
+            -155,
+            10
+          ]
+        ],
+        "closed": true
+      }
+    },
+    {
+      "command": "sketch.finish",
+      "params": {}
+    },
+    {
+      "command": "solid.extrude",
+      "params": {
+        "name": "HeelL",
+        "operation": "new",
+        "distance": "accent_height",
+        "body_name": "HeelL"
+      }
+    },
+    {
+      "command": "solid.chamfer",
+      "params": {
+        "name": "HeelLFacet",
+        "body": "HeelL",
+        "edges": [
+          [
+            -151,
+            29,
+            12.200000000000001
+          ],
+          [
+            -147,
+            24.5,
+            12.200000000000001
+          ],
+          [
+            -150,
+            13,
+            12.200000000000001
+          ],
+          [
+            -154,
+            10,
+            12.200000000000001
+          ],
+          [
+            -155,
+            17.5,
+            12.200000000000001
+          ]
+        ],
+        "distance": 0.65
+      }
+    },
+    {
+      "command": "sketch.create",
+      "params": {
+        "name": "SpineL1Profile",
+        "plane": "XY",
+        "offset": 8
+      }
+    },
+    {
+      "command": "sketch.line",
+      "params": {
+        "points": [
+          [
+            -157,
+            -69
+          ],
+          [
+            -147,
+            -73
+          ],
+          [
+            -147,
+            -91
+          ],
+          [
+            -157,
+            -98
+          ]
+        ],
+        "closed": true
+      }
+    },
+    {
+      "command": "sketch.finish",
+      "params": {}
+    },
+    {
+      "command": "solid.extrude",
+      "params": {
+        "name": "SpineL1",
+        "operation": "new",
+        "distance": "accent_height",
+        "body_name": "SpineL1"
+      }
+    },
+    {
+      "command": "solid.chamfer",
+      "params": {
+        "name": "SpineL1Facet",
+        "body": "SpineL1",
+        "edges": [
+          [
+            -152,
+            -71,
+            9.8
+          ],
+          [
+            -147,
+            -82,
+            9.8
+          ],
+          [
+            -152,
             -94.5,
-            8.6
+            9.8
           ],
           [
+            -157,
+            -83.5,
+            9.8
+          ]
+        ],
+        "distance": 0.9
+      }
+    },
+    {
+      "command": "sketch.create",
+      "params": {
+        "name": "SpineL2Profile",
+        "plane": "XY",
+        "offset": 8
+      }
+    },
+    {
+      "command": "sketch.line",
+      "params": {
+        "points": [
+          [
+            -157,
+            -17
+          ],
+          [
+            -147,
+            -21
+          ],
+          [
+            -147,
+            -39
+          ],
+          [
+            -157,
+            -46
+          ]
+        ],
+        "closed": true
+      }
+    },
+    {
+      "command": "sketch.finish",
+      "params": {}
+    },
+    {
+      "command": "solid.extrude",
+      "params": {
+        "name": "SpineL2",
+        "operation": "new",
+        "distance": "accent_height",
+        "body_name": "SpineL2"
+      }
+    },
+    {
+      "command": "solid.chamfer",
+      "params": {
+        "name": "SpineL2Facet",
+        "body": "SpineL2",
+        "edges": [
+          [
+            -152,
+            -19,
+            9.8
+          ],
+          [
+            -147,
+            -30,
+            9.8
+          ],
+          [
+            -152,
+            -42.5,
+            9.8
+          ],
+          [
+            -157,
+            -31.5,
+            9.8
+          ]
+        ],
+        "distance": 0.9
+      }
+    },
+    {
+      "command": "sketch.create",
+      "params": {
+        "name": "RimSeatRProfile",
+        "plane": "XY",
+        "offset": 9.700000000000001
+      }
+    },
+    {
+      "command": "sketch.circle.center",
+      "params": {
+        "center": [
+          142,
+          127
+        ],
+        "radius": 8.65
+      }
+    },
+    {
+      "command": "sketch.circle.center",
+      "params": {
+        "center": [
+          142,
+          127
+        ],
+        "radius": 6.05
+      }
+    },
+    {
+      "command": "sketch.finish",
+      "params": {}
+    },
+    {
+      "command": "solid.extrude",
+      "params": {
+        "name": "RimSeatR",
+        "operation": "cut",
+        "distance": 1.2,
+        "targets": [
+          "Frame"
+        ]
+      }
+    },
+    {
+      "command": "sketch.create",
+      "params": {
+        "name": "RimRProfile",
+        "plane": "XY",
+        "offset": 9.700000000000001
+      }
+    },
+    {
+      "command": "sketch.circle.center",
+      "params": {
+        "center": [
+          142,
+          127
+        ],
+        "radius": 8.4
+      }
+    },
+    {
+      "command": "sketch.circle.center",
+      "params": {
+        "center": [
+          142,
+          127
+        ],
+        "radius": 6.3
+      }
+    },
+    {
+      "command": "sketch.finish",
+      "params": {}
+    },
+    {
+      "command": "solid.extrude",
+      "params": {
+        "name": "RimR",
+        "operation": "new",
+        "distance": "circuit_trace_height",
+        "body_name": "RimR"
+      }
+    },
+    {
+      "command": "sketch.create",
+      "params": {
+        "name": "CrownRProfile",
+        "plane": "XY",
+        "offset": 8
+      }
+    },
+    {
+      "command": "sketch.line",
+      "params": {
+        "points": [
+          [
+            120,
+            142
+          ],
+          [
+            125,
+            134
+          ],
+          [
+            125,
+            119
+          ],
+          [
+            136,
+            108
+          ],
+          [
+            136,
+            101
+          ],
+          [
+            130,
+            95
+          ],
+          [
+            136,
+            95
+          ],
+          [
+            140,
+            99
+          ],
+          [
+            140,
+            110
+          ],
+          [
+            129,
+            121
+          ],
+          [
+            129,
+            135
+          ],
+          [
+            125,
+            142
+          ]
+        ],
+        "closed": true
+      }
+    },
+    {
+      "command": "sketch.finish",
+      "params": {}
+    },
+    {
+      "command": "solid.extrude",
+      "params": {
+        "name": "CrownR",
+        "operation": "new",
+        "distance": "accent_height",
+        "body_name": "CrownR"
+      }
+    },
+    {
+      "command": "solid.chamfer",
+      "params": {
+        "name": "CrownRFacet",
+        "body": "CrownR",
+        "edges": [
+          [
+            122.5,
+            138,
+            9.8
+          ],
+          [
+            125,
+            126.5,
+            9.8
+          ],
+          [
+            130.5,
+            113.5,
+            9.8
+          ],
+          [
+            136,
+            104.5,
+            9.8
+          ],
+          [
+            133,
+            98,
+            9.8
+          ],
+          [
+            133,
+            95,
+            9.8
+          ],
+          [
+            138,
+            97,
+            9.8
+          ],
+          [
+            140,
+            104.5,
+            9.8
+          ],
+          [
+            134.5,
+            115.5,
+            9.8
+          ],
+          [
+            129,
+            128,
+            9.8
+          ],
+          [
+            127,
+            138.5,
+            9.8
+          ],
+          [
+            122.5,
+            142,
+            9.8
+          ]
+        ],
+        "distance": 0.65
+      }
+    },
+    {
+      "command": "sketch.create",
+      "params": {
+        "name": "WingRProfile",
+        "plane": "XY",
+        "offset": 10.4
+      }
+    },
+    {
+      "command": "sketch.line",
+      "params": {
+        "points": [
+          [
+            155,
+            92
+          ],
+          [
+            147,
+            84
+          ],
+          [
+            147,
+            59
+          ],
+          [
+            155,
+            51
+          ]
+        ],
+        "closed": true
+      }
+    },
+    {
+      "command": "sketch.finish",
+      "params": {}
+    },
+    {
+      "command": "solid.extrude",
+      "params": {
+        "name": "WingR",
+        "operation": "new",
+        "distance": "accent_height",
+        "body_name": "WingR"
+      }
+    },
+    {
+      "command": "solid.chamfer",
+      "params": {
+        "name": "WingRFacet",
+        "body": "WingR",
+        "edges": [
+          [
+            151,
+            88,
+            12.200000000000001
+          ],
+          [
+            147,
+            71.5,
+            12.200000000000001
+          ],
+          [
+            151,
+            55,
+            12.200000000000001
+          ],
+          [
+            155,
+            71.5,
+            12.200000000000001
+          ]
+        ],
+        "distance": 0.65
+      }
+    },
+    {
+      "command": "sketch.create",
+      "params": {
+        "name": "FinR0Profile",
+        "plane": "XY",
+        "offset": 10.4
+      }
+    },
+    {
+      "command": "sketch.line",
+      "params": {
+        "points": [
+          [
+            147,
+            55
+          ],
+          [
+            147,
+            50.5
+          ],
+          [
+            155,
+            42.5
+          ],
+          [
+            155,
+            47
+          ]
+        ],
+        "closed": true
+      }
+    },
+    {
+      "command": "sketch.finish",
+      "params": {}
+    },
+    {
+      "command": "solid.extrude",
+      "params": {
+        "name": "FinR0",
+        "operation": "new",
+        "distance": "accent_height",
+        "body_name": "FinR0"
+      }
+    },
+    {
+      "command": "solid.chamfer",
+      "params": {
+        "name": "FinR0Facet",
+        "body": "FinR0",
+        "edges": [
+          [
+            147,
+            52.75,
+            12.200000000000001
+          ],
+          [
+            151,
+            46.5,
+            12.200000000000001
+          ],
+          [
+            155,
+            44.75,
+            12.200000000000001
+          ],
+          [
+            151,
+            51,
+            12.200000000000001
+          ]
+        ],
+        "distance": 0.5
+      }
+    },
+    {
+      "command": "sketch.create",
+      "params": {
+        "name": "FinR1Profile",
+        "plane": "XY",
+        "offset": 10.4
+      }
+    },
+    {
+      "command": "sketch.line",
+      "params": {
+        "points": [
+          [
+            147,
+            47
+          ],
+          [
+            147,
+            42.5
+          ],
+          [
+            155,
+            34.5
+          ],
+          [
+            155,
+            39
+          ]
+        ],
+        "closed": true
+      }
+    },
+    {
+      "command": "sketch.finish",
+      "params": {}
+    },
+    {
+      "command": "solid.extrude",
+      "params": {
+        "name": "FinR1",
+        "operation": "new",
+        "distance": "accent_height",
+        "body_name": "FinR1"
+      }
+    },
+    {
+      "command": "solid.chamfer",
+      "params": {
+        "name": "FinR1Facet",
+        "body": "FinR1",
+        "edges": [
+          [
+            147,
+            44.75,
+            12.200000000000001
+          ],
+          [
+            151,
+            38.5,
+            12.200000000000001
+          ],
+          [
+            155,
+            36.75,
+            12.200000000000001
+          ],
+          [
+            151,
+            43,
+            12.200000000000001
+          ]
+        ],
+        "distance": 0.5
+      }
+    },
+    {
+      "command": "sketch.create",
+      "params": {
+        "name": "FinR2Profile",
+        "plane": "XY",
+        "offset": 10.4
+      }
+    },
+    {
+      "command": "sketch.line",
+      "params": {
+        "points": [
+          [
+            147,
+            39
+          ],
+          [
+            147,
+            34.5
+          ],
+          [
+            155,
+            26.5
+          ],
+          [
+            155,
+            31
+          ]
+        ],
+        "closed": true
+      }
+    },
+    {
+      "command": "sketch.finish",
+      "params": {}
+    },
+    {
+      "command": "solid.extrude",
+      "params": {
+        "name": "FinR2",
+        "operation": "new",
+        "distance": "accent_height",
+        "body_name": "FinR2"
+      }
+    },
+    {
+      "command": "solid.chamfer",
+      "params": {
+        "name": "FinR2Facet",
+        "body": "FinR2",
+        "edges": [
+          [
+            147,
+            36.75,
+            12.200000000000001
+          ],
+          [
+            151,
+            30.5,
+            12.200000000000001
+          ],
+          [
+            155,
+            28.75,
+            12.200000000000001
+          ],
+          [
+            151,
             35,
+            12.200000000000001
+          ]
+        ],
+        "distance": 0.5
+      }
+    },
+    {
+      "command": "sketch.create",
+      "params": {
+        "name": "HeelRProfile",
+        "plane": "XY",
+        "offset": 10.4
+      }
+    },
+    {
+      "command": "sketch.line",
+      "params": {
+        "points": [
+          [
+            155,
+            25
+          ],
+          [
+            147,
+            33
+          ],
+          [
+            147,
+            16
+          ],
+          [
+            153,
+            10
+          ],
+          [
+            155,
+            10
+          ]
+        ],
+        "closed": true
+      }
+    },
+    {
+      "command": "sketch.finish",
+      "params": {}
+    },
+    {
+      "command": "solid.extrude",
+      "params": {
+        "name": "HeelR",
+        "operation": "new",
+        "distance": "accent_height",
+        "body_name": "HeelR"
+      }
+    },
+    {
+      "command": "solid.chamfer",
+      "params": {
+        "name": "HeelRFacet",
+        "body": "HeelR",
+        "edges": [
+          [
+            151,
+            29,
+            12.200000000000001
+          ],
+          [
+            147,
+            24.5,
+            12.200000000000001
+          ],
+          [
+            150,
+            13,
+            12.200000000000001
+          ],
+          [
+            154,
+            10,
+            12.200000000000001
+          ],
+          [
+            155,
+            17.5,
+            12.200000000000001
+          ]
+        ],
+        "distance": 0.65
+      }
+    },
+    {
+      "command": "sketch.create",
+      "params": {
+        "name": "SpineR1Profile",
+        "plane": "XY",
+        "offset": 8
+      }
+    },
+    {
+      "command": "sketch.line",
+      "params": {
+        "points": [
+          [
+            157,
+            -69
+          ],
+          [
+            147,
+            -73
+          ],
+          [
+            147,
+            -91
+          ],
+          [
+            157,
+            -98
+          ]
+        ],
+        "closed": true
+      }
+    },
+    {
+      "command": "sketch.finish",
+      "params": {}
+    },
+    {
+      "command": "solid.extrude",
+      "params": {
+        "name": "SpineR1",
+        "operation": "new",
+        "distance": "accent_height",
+        "body_name": "SpineR1"
+      }
+    },
+    {
+      "command": "solid.chamfer",
+      "params": {
+        "name": "SpineR1Facet",
+        "body": "SpineR1",
+        "edges": [
+          [
+            152,
+            -71,
+            9.8
+          ],
+          [
+            147,
+            -82,
+            9.8
+          ],
+          [
+            152,
             -94.5,
-            8.6
+            9.8
           ],
           [
-            -35,
-            -87.5,
-            8.6
-          ],
-          [
-            35,
-            -87.5,
-            8.6
+            157,
+            -83.5,
+            9.8
           ]
         ],
-        "distance": 3,
-        "body": "DecorRailHex1",
-        "name": "RailHex1Chamfer"
+        "distance": 0.9
       }
     },
     {
-      "command": "solid.box",
+      "command": "sketch.create",
       "params": {
-        "length": 70,
-        "width": 7,
-        "height": "accent_height",
-        "center": [
-          0,
-          -43,
-          "frame_thickness + accent_height/2"
+        "name": "SpineR2Profile",
+        "plane": "XY",
+        "offset": 8
+      }
+    },
+    {
+      "command": "sketch.line",
+      "params": {
+        "points": [
+          [
+            157,
+            -17
+          ],
+          [
+            147,
+            -21
+          ],
+          [
+            147,
+            -39
+          ],
+          [
+            157,
+            -46
+          ]
         ],
+        "closed": true
+      }
+    },
+    {
+      "command": "sketch.finish",
+      "params": {}
+    },
+    {
+      "command": "solid.extrude",
+      "params": {
+        "name": "SpineR2",
         "operation": "new",
-        "name": "RailHex2Box",
-        "body_name": "DecorRailHex2"
+        "distance": "accent_height",
+        "body_name": "SpineR2"
       }
     },
     {
       "command": "solid.chamfer",
       "params": {
+        "name": "SpineR2Facet",
+        "body": "SpineR2",
         "edges": [
           [
-            -35,
-            -46.5,
-            8.6
+            152,
+            -19,
+            9.8
           ],
           [
-            35,
-            -46.5,
-            8.6
+            147,
+            -30,
+            9.8
           ],
           [
-            -35,
-            -39.5,
-            8.6
+            152,
+            -42.5,
+            9.8
           ],
           [
-            35,
-            -39.5,
-            8.6
+            157,
+            -31.5,
+            9.8
           ]
         ],
-        "distance": 3,
-        "body": "DecorRailHex2",
-        "name": "RailHex2Chamfer"
+        "distance": 0.9
       }
     },
     {
-      "command": "solid.box",
+      "command": "sketch.create",
       "params": {
-        "length": 70,
-        "width": 7,
-        "height": "accent_height",
-        "center": [
-          0,
-          5,
-          "frame_thickness + accent_height/2"
+        "name": "RailShield0Profile",
+        "plane": "XY",
+        "offset": 12
+      }
+    },
+    {
+      "command": "sketch.line",
+      "params": {
+        "points": [
+          [
+            -24,
+            -109
+          ],
+          [
+            -19.5,
+            -104.5
+          ],
+          [
+            19.5,
+            -104.5
+          ],
+          [
+            24,
+            -109
+          ],
+          [
+            19.5,
+            -113.5
+          ],
+          [
+            -19.5,
+            -113.5
+          ]
         ],
+        "closed": true
+      }
+    },
+    {
+      "command": "sketch.finish",
+      "params": {}
+    },
+    {
+      "command": "solid.extrude",
+      "params": {
+        "name": "RailShield0",
         "operation": "new",
-        "name": "RailHex3Box",
-        "body_name": "DecorRailHex3"
+        "distance": "accent_height",
+        "body_name": "RailShield0"
       }
     },
     {
       "command": "solid.chamfer",
       "params": {
+        "name": "RailShield0Facet",
+        "body": "RailShield0",
         "edges": [
           [
-            -35,
-            1.5,
-            8.6
+            -21.75,
+            -106.75,
+            13.8
           ],
           [
-            35,
-            1.5,
-            8.6
+            0,
+            -104.5,
+            13.8
           ],
           [
-            -35,
-            8.5,
-            8.6
+            21.75,
+            -106.75,
+            13.8
           ],
           [
-            35,
-            8.5,
-            8.6
+            21.75,
+            -111.25,
+            13.8
+          ],
+          [
+            0,
+            -113.5,
+            13.8
+          ],
+          [
+            -21.75,
+            -111.25,
+            13.8
           ]
         ],
-        "distance": 3,
-        "body": "DecorRailHex3",
-        "name": "RailHex3Chamfer"
+        "distance": 0.65
       }
     },
     {
-      "command": "solid.box",
+      "command": "sketch.create",
       "params": {
-        "length": 76,
-        "width": 1.5,
-        "height": "circuit_trace_height",
-        "center": [
-          -80,
-          -91,
-          "frame_thickness + circuit_trace_height/2"
+        "name": "RailShield1Profile",
+        "plane": "XY",
+        "offset": 12
+      }
+    },
+    {
+      "command": "sketch.line",
+      "params": {
+        "points": [
+          [
+            -24,
+            -57
+          ],
+          [
+            -19.5,
+            -52.5
+          ],
+          [
+            19.5,
+            -52.5
+          ],
+          [
+            24,
+            -57
+          ],
+          [
+            19.5,
+            -61.5
+          ],
+          [
+            -19.5,
+            -61.5
+          ]
         ],
+        "closed": true
+      }
+    },
+    {
+      "command": "sketch.finish",
+      "params": {}
+    },
+    {
+      "command": "solid.extrude",
+      "params": {
+        "name": "RailShield1",
         "operation": "new",
-        "body_name": "DecorRailTrace1L",
-        "name": "RailTrace1LLine"
+        "distance": "accent_height",
+        "body_name": "RailShield1"
       }
     },
     {
-      "command": "solid.cylinder",
+      "command": "solid.chamfer",
       "params": {
-        "diameter": "circuit_terminal_diameter",
-        "height": "circuit_trace_height",
-        "base": [
-          -118,
-          -91,
-          "frame_thickness"
+        "name": "RailShield1Facet",
+        "body": "RailShield1",
+        "edges": [
+          [
+            -21.75,
+            -54.75,
+            13.8
+          ],
+          [
+            0,
+            -52.5,
+            13.8
+          ],
+          [
+            21.75,
+            -54.75,
+            13.8
+          ],
+          [
+            21.75,
+            -59.25,
+            13.8
+          ],
+          [
+            0,
+            -61.5,
+            13.8
+          ],
+          [
+            -21.75,
+            -59.25,
+            13.8
+          ]
         ],
-        "operation": "join",
-        "targets": [
-          "DecorRailTrace1L"
-        ],
-        "name": "RailTrace1LNodeOuter"
+        "distance": 0.65
       }
     },
     {
-      "command": "solid.cylinder",
+      "command": "sketch.create",
       "params": {
-        "diameter": "circuit_terminal_diameter",
-        "height": "circuit_trace_height",
-        "base": [
-          -42,
-          -91,
-          "frame_thickness"
-        ],
-        "operation": "join",
-        "targets": [
-          "DecorRailTrace1L"
-        ],
-        "name": "RailTrace1LNodeInner"
+        "name": "RailShield2Profile",
+        "plane": "XY",
+        "offset": 12
       }
     },
     {
-      "command": "solid.box",
+      "command": "sketch.line",
       "params": {
-        "length": 76,
-        "width": 1.5,
-        "height": "circuit_trace_height",
-        "center": [
-          80,
-          -91,
-          "frame_thickness + circuit_trace_height/2"
+        "points": [
+          [
+            -24,
+            -5
+          ],
+          [
+            -19.5,
+            -0.5
+          ],
+          [
+            19.5,
+            -0.5
+          ],
+          [
+            24,
+            -5
+          ],
+          [
+            19.5,
+            -9.5
+          ],
+          [
+            -19.5,
+            -9.5
+          ]
         ],
+        "closed": true
+      }
+    },
+    {
+      "command": "sketch.finish",
+      "params": {}
+    },
+    {
+      "command": "solid.extrude",
+      "params": {
+        "name": "RailShield2",
         "operation": "new",
-        "body_name": "DecorRailTrace1R",
-        "name": "RailTrace1RLine"
+        "distance": "accent_height",
+        "body_name": "RailShield2"
       }
     },
     {
-      "command": "solid.cylinder",
+      "command": "solid.chamfer",
       "params": {
-        "diameter": "circuit_terminal_diameter",
-        "height": "circuit_trace_height",
-        "base": [
-          118,
-          -91,
-          "frame_thickness"
+        "name": "RailShield2Facet",
+        "body": "RailShield2",
+        "edges": [
+          [
+            -21.75,
+            -2.75,
+            13.8
+          ],
+          [
+            0,
+            -0.5,
+            13.8
+          ],
+          [
+            21.75,
+            -2.75,
+            13.8
+          ],
+          [
+            21.75,
+            -7.25,
+            13.8
+          ],
+          [
+            0,
+            -9.5,
+            13.8
+          ],
+          [
+            -21.75,
+            -7.25,
+            13.8
+          ]
         ],
-        "operation": "join",
+        "distance": 0.65
+      }
+    },
+    {
+      "command": "sketch.create",
+      "params": {
+        "name": "HeaderBusChannelsProfile",
+        "plane": "XY",
+        "offset": 7.3
+      }
+    },
+    {
+      "command": "sketch.line",
+      "params": {
+        "points": [
+          [
+            -26.422520492307637,
+            88.79617489557857
+          ],
+          [
+            -37.47634559672906,
+            99.85
+          ],
+          [
+            -82.52365440327094,
+            99.85
+          ],
+          [
+            -87.52365440327094,
+            94.85
+          ],
+          [
+            -111.72403866465179,
+            94.85
+          ]
+        ]
+      }
+    },
+    {
+      "command": "sketch.arc.three_point",
+      "params": {
+        "start": [
+          -111.72403866465179,
+          94.85
+        ],
+        "through": [
+          -116.55000000000001,
+          96
+        ],
+        "end": [
+          -111.72403866465179,
+          97.15
+        ]
+      }
+    },
+    {
+      "command": "sketch.line",
+      "params": {
+        "points": [
+          [
+            -111.72403866465179,
+            97.15
+          ],
+          [
+            -88.47634559672906,
+            97.15
+          ],
+          [
+            -83.47634559672906,
+            102.15
+          ],
+          [
+            -36.52365440327094,
+            102.15
+          ],
+          [
+            -24.796174895578577,
+            90.42252049230764
+          ]
+        ]
+      }
+    },
+    {
+      "command": "sketch.arc.three_point",
+      "params": {
+        "start": [
+          -24.796174895578577,
+          90.42252049230764
+        ],
+        "through": [
+          -22.196877707974306,
+          86.19687770797431
+        ],
+        "end": [
+          -26.422520492307637,
+          88.79617489557857
+        ]
+      }
+    },
+    {
+      "command": "sketch.line",
+      "params": {
+        "points": [
+          [
+            -49.27596133534821,
+            92.85
+          ],
+          [
+            -76.52365440327094,
+            92.85
+          ],
+          [
+            -82.52365440327094,
+            86.85
+          ],
+          [
+            -118.47634559672906,
+            86.85
+          ],
+          [
+            -129.15,
+            97.52365440327094
+          ],
+          [
+            -129.15,
+            99.72403866465179
+          ]
+        ]
+      }
+    },
+    {
+      "command": "sketch.arc.three_point",
+      "params": {
+        "start": [
+          -129.15,
+          99.72403866465179
+        ],
+        "through": [
+          -128,
+          104.55000000000001
+        ],
+        "end": [
+          -126.85,
+          99.72403866465179
+        ]
+      }
+    },
+    {
+      "command": "sketch.line",
+      "params": {
+        "points": [
+          [
+            -126.85,
+            99.72403866465179
+          ],
+          [
+            -126.85,
+            98.47634559672906
+          ],
+          [
+            -117.52365440327094,
+            89.15
+          ],
+          [
+            -83.47634559672906,
+            89.15
+          ],
+          [
+            -77.47634559672906,
+            95.15
+          ],
+          [
+            -49.27596133534821,
+            95.15
+          ]
+        ]
+      }
+    },
+    {
+      "command": "sketch.arc.three_point",
+      "params": {
+        "start": [
+          -49.27596133534821,
+          95.15
+        ],
+        "through": [
+          -44.45,
+          94
+        ],
+        "end": [
+          -49.27596133534821,
+          92.85
+        ]
+      }
+    },
+    {
+      "command": "sketch.line",
+      "params": {
+        "points": [
+          [
+            24.796174895578577,
+            90.42252049230764
+          ],
+          [
+            36.52365440327094,
+            102.15
+          ],
+          [
+            83.47634559672906,
+            102.15
+          ],
+          [
+            88.47634559672906,
+            97.15
+          ],
+          [
+            111.72403866465179,
+            97.15
+          ]
+        ]
+      }
+    },
+    {
+      "command": "sketch.arc.three_point",
+      "params": {
+        "start": [
+          111.72403866465179,
+          97.15
+        ],
+        "through": [
+          116.55000000000001,
+          96
+        ],
+        "end": [
+          111.72403866465179,
+          94.85
+        ]
+      }
+    },
+    {
+      "command": "sketch.line",
+      "params": {
+        "points": [
+          [
+            111.72403866465179,
+            94.85
+          ],
+          [
+            87.52365440327094,
+            94.85
+          ],
+          [
+            82.52365440327094,
+            99.85
+          ],
+          [
+            37.47634559672906,
+            99.85
+          ],
+          [
+            26.422520492307637,
+            88.79617489557857
+          ]
+        ]
+      }
+    },
+    {
+      "command": "sketch.arc.three_point",
+      "params": {
+        "start": [
+          26.422520492307637,
+          88.79617489557857
+        ],
+        "through": [
+          22.196877707974306,
+          86.19687770797431
+        ],
+        "end": [
+          24.796174895578577,
+          90.42252049230764
+        ]
+      }
+    },
+    {
+      "command": "sketch.line",
+      "params": {
+        "points": [
+          [
+            49.27596133534821,
+            95.15
+          ],
+          [
+            77.47634559672906,
+            95.15
+          ],
+          [
+            83.47634559672906,
+            89.15
+          ],
+          [
+            117.52365440327094,
+            89.15
+          ],
+          [
+            126.85,
+            98.47634559672906
+          ],
+          [
+            126.85,
+            99.72403866465179
+          ]
+        ]
+      }
+    },
+    {
+      "command": "sketch.arc.three_point",
+      "params": {
+        "start": [
+          126.85,
+          99.72403866465179
+        ],
+        "through": [
+          128,
+          104.55000000000001
+        ],
+        "end": [
+          129.15,
+          99.72403866465179
+        ]
+      }
+    },
+    {
+      "command": "sketch.line",
+      "params": {
+        "points": [
+          [
+            129.15,
+            99.72403866465179
+          ],
+          [
+            129.15,
+            97.52365440327094
+          ],
+          [
+            118.47634559672906,
+            86.85
+          ],
+          [
+            82.52365440327094,
+            86.85
+          ],
+          [
+            76.52365440327094,
+            92.85
+          ],
+          [
+            49.27596133534821,
+            92.85
+          ]
+        ]
+      }
+    },
+    {
+      "command": "sketch.arc.three_point",
+      "params": {
+        "start": [
+          49.27596133534821,
+          92.85
+        ],
+        "through": [
+          44.45,
+          94
+        ],
+        "end": [
+          49.27596133534821,
+          95.15
+        ]
+      }
+    },
+    {
+      "command": "sketch.finish",
+      "params": {}
+    },
+    {
+      "command": "solid.extrude",
+      "params": {
+        "name": "HeaderBusChannels",
+        "operation": "cut",
+        "distance": 1.2,
         "targets": [
-          "DecorRailTrace1R"
-        ],
-        "name": "RailTrace1RNodeOuter"
+          "Frame"
+        ]
       }
     },
     {
-      "command": "solid.cylinder",
+      "command": "sketch.create",
       "params": {
-        "diameter": "circuit_terminal_diameter",
-        "height": "circuit_trace_height",
-        "base": [
-          42,
-          -91,
-          "frame_thickness"
-        ],
-        "operation": "join",
-        "targets": [
-          "DecorRailTrace1R"
-        ],
-        "name": "RailTrace1RNodeInner"
+        "name": "HeaderBusProfile",
+        "plane": "XY",
+        "offset": 7.3
       }
     },
     {
-      "command": "solid.box",
+      "command": "sketch.line",
       "params": {
-        "length": 76,
-        "width": 1.5,
-        "height": "circuit_trace_height",
-        "center": [
-          -80,
-          -43,
-          "frame_thickness + circuit_trace_height/2"
+        "points": [
+          [
+            -25.89497474683058,
+            88.90502525316943
+          ],
+          [
+            -37.28994949366117,
+            100.3
+          ],
+          [
+            -82.71005050633883,
+            100.3
+          ],
+          [
+            -87.71005050633883,
+            95.3
+          ],
+          [
+            -112.02010101267767,
+            95.3
+          ]
+        ]
+      }
+    },
+    {
+      "command": "sketch.arc.three_point",
+      "params": {
+        "start": [
+          -112.02010101267767,
+          95.3
         ],
+        "through": [
+          -116.1,
+          96
+        ],
+        "end": [
+          -112.02010101267767,
+          96.7
+        ]
+      }
+    },
+    {
+      "command": "sketch.line",
+      "params": {
+        "points": [
+          [
+            -112.02010101267767,
+            96.7
+          ],
+          [
+            -88.28994949366117,
+            96.7
+          ],
+          [
+            -83.28994949366117,
+            101.7
+          ],
+          [
+            -36.71005050633883,
+            101.7
+          ],
+          [
+            -24.905025253169416,
+            89.89497474683058
+          ]
+        ]
+      }
+    },
+    {
+      "command": "sketch.arc.three_point",
+      "params": {
+        "start": [
+          -24.905025253169416,
+          89.89497474683058
+        ],
+        "through": [
+          -22.515075759508253,
+          86.51507575950825
+        ],
+        "end": [
+          -25.89497474683058,
+          88.90502525316943
+        ]
+      }
+    },
+    {
+      "command": "sketch.line",
+      "params": {
+        "points": [
+          [
+            -48.979898987322336,
+            93.3
+          ],
+          [
+            -76.71005050633883,
+            93.3
+          ],
+          [
+            -82.71005050633883,
+            87.3
+          ],
+          [
+            -118.28994949366117,
+            87.3
+          ],
+          [
+            -128.7,
+            97.71005050633883
+          ],
+          [
+            -128.7,
+            100.02010101267767
+          ]
+        ]
+      }
+    },
+    {
+      "command": "sketch.arc.three_point",
+      "params": {
+        "start": [
+          -128.7,
+          100.02010101267767
+        ],
+        "through": [
+          -128,
+          104.1
+        ],
+        "end": [
+          -127.3,
+          100.02010101267767
+        ]
+      }
+    },
+    {
+      "command": "sketch.line",
+      "params": {
+        "points": [
+          [
+            -127.3,
+            100.02010101267767
+          ],
+          [
+            -127.3,
+            98.28994949366117
+          ],
+          [
+            -117.71005050633883,
+            88.7
+          ],
+          [
+            -83.28994949366117,
+            88.7
+          ],
+          [
+            -77.28994949366117,
+            94.7
+          ],
+          [
+            -48.979898987322336,
+            94.7
+          ]
+        ]
+      }
+    },
+    {
+      "command": "sketch.arc.three_point",
+      "params": {
+        "start": [
+          -48.979898987322336,
+          94.7
+        ],
+        "through": [
+          -44.9,
+          94
+        ],
+        "end": [
+          -48.979898987322336,
+          93.3
+        ]
+      }
+    },
+    {
+      "command": "sketch.line",
+      "params": {
+        "points": [
+          [
+            24.905025253169416,
+            89.89497474683058
+          ],
+          [
+            36.71005050633883,
+            101.7
+          ],
+          [
+            83.28994949366117,
+            101.7
+          ],
+          [
+            88.28994949366117,
+            96.7
+          ],
+          [
+            112.02010101267767,
+            96.7
+          ]
+        ]
+      }
+    },
+    {
+      "command": "sketch.arc.three_point",
+      "params": {
+        "start": [
+          112.02010101267767,
+          96.7
+        ],
+        "through": [
+          116.1,
+          96
+        ],
+        "end": [
+          112.02010101267767,
+          95.3
+        ]
+      }
+    },
+    {
+      "command": "sketch.line",
+      "params": {
+        "points": [
+          [
+            112.02010101267767,
+            95.3
+          ],
+          [
+            87.71005050633883,
+            95.3
+          ],
+          [
+            82.71005050633883,
+            100.3
+          ],
+          [
+            37.28994949366117,
+            100.3
+          ],
+          [
+            25.89497474683058,
+            88.90502525316943
+          ]
+        ]
+      }
+    },
+    {
+      "command": "sketch.arc.three_point",
+      "params": {
+        "start": [
+          25.89497474683058,
+          88.90502525316943
+        ],
+        "through": [
+          22.515075759508253,
+          86.51507575950825
+        ],
+        "end": [
+          24.905025253169416,
+          89.89497474683058
+        ]
+      }
+    },
+    {
+      "command": "sketch.line",
+      "params": {
+        "points": [
+          [
+            48.979898987322336,
+            94.7
+          ],
+          [
+            77.28994949366117,
+            94.7
+          ],
+          [
+            83.28994949366117,
+            88.7
+          ],
+          [
+            117.71005050633883,
+            88.7
+          ],
+          [
+            127.3,
+            98.28994949366117
+          ],
+          [
+            127.3,
+            100.02010101267767
+          ]
+        ]
+      }
+    },
+    {
+      "command": "sketch.arc.three_point",
+      "params": {
+        "start": [
+          127.3,
+          100.02010101267767
+        ],
+        "through": [
+          128,
+          104.1
+        ],
+        "end": [
+          128.7,
+          100.02010101267767
+        ]
+      }
+    },
+    {
+      "command": "sketch.line",
+      "params": {
+        "points": [
+          [
+            128.7,
+            100.02010101267767
+          ],
+          [
+            128.7,
+            97.71005050633883
+          ],
+          [
+            118.28994949366117,
+            87.3
+          ],
+          [
+            82.71005050633883,
+            87.3
+          ],
+          [
+            76.71005050633883,
+            93.3
+          ],
+          [
+            48.979898987322336,
+            93.3
+          ]
+        ]
+      }
+    },
+    {
+      "command": "sketch.arc.three_point",
+      "params": {
+        "start": [
+          48.979898987322336,
+          93.3
+        ],
+        "through": [
+          44.9,
+          94
+        ],
+        "end": [
+          48.979898987322336,
+          94.7
+        ]
+      }
+    },
+    {
+      "command": "sketch.finish",
+      "params": {}
+    },
+    {
+      "command": "solid.extrude",
+      "params": {
+        "name": "HeaderBus",
         "operation": "new",
-        "body_name": "DecorRailTrace2L",
-        "name": "RailTrace2LLine"
+        "distance": "circuit_trace_height",
+        "body_name": "HeaderBus"
       }
     },
     {
-      "command": "solid.cylinder",
+      "command": "sketch.create",
       "params": {
-        "diameter": "circuit_terminal_diameter",
-        "height": "circuit_trace_height",
-        "base": [
-          -118,
-          -43,
-          "frame_thickness"
+        "name": "PillarBusChannelsProfile",
+        "plane": "XY",
+        "offset": 9.700000000000001
+      }
+    },
+    {
+      "command": "sketch.line",
+      "params": {
+        "points": [
+          [
+            -138.85,
+            79.72403866465179
+          ],
+          [
+            -138.85,
+            38.47634559672906
+          ],
+          [
+            -131.85,
+            31.47634559672906
+          ],
+          [
+            -131.85,
+            22.27596133534821
+          ]
+        ]
+      }
+    },
+    {
+      "command": "sketch.arc.three_point",
+      "params": {
+        "start": [
+          -131.85,
+          22.27596133534821
         ],
-        "operation": "join",
+        "through": [
+          -133,
+          17.45
+        ],
+        "end": [
+          -134.15,
+          22.27596133534821
+        ]
+      }
+    },
+    {
+      "command": "sketch.line",
+      "params": {
+        "points": [
+          [
+            -134.15,
+            22.27596133534821
+          ],
+          [
+            -134.15,
+            30.52365440327094
+          ],
+          [
+            -141.15,
+            37.52365440327094
+          ],
+          [
+            -141.15,
+            79.72403866465179
+          ]
+        ]
+      }
+    },
+    {
+      "command": "sketch.arc.three_point",
+      "params": {
+        "start": [
+          -141.15,
+          79.72403866465179
+        ],
+        "through": [
+          -140,
+          84.55000000000001
+        ],
+        "end": [
+          -138.85,
+          79.72403866465179
+        ]
+      }
+    },
+    {
+      "command": "sketch.line",
+      "params": {
+        "points": [
+          [
+            -128.85,
+            78.72403866465179
+          ],
+          [
+            -128.85,
+            60.52365440327094
+          ],
+          [
+            -132.85,
+            56.52365440327094
+          ],
+          [
+            -132.85,
+            48.27596133534821
+          ]
+        ]
+      }
+    },
+    {
+      "command": "sketch.arc.three_point",
+      "params": {
+        "start": [
+          -132.85,
+          48.27596133534821
+        ],
+        "through": [
+          -134,
+          43.45
+        ],
+        "end": [
+          -135.15,
+          48.27596133534821
+        ]
+      }
+    },
+    {
+      "command": "sketch.line",
+      "params": {
+        "points": [
+          [
+            -135.15,
+            48.27596133534821
+          ],
+          [
+            -135.15,
+            57.47634559672906
+          ],
+          [
+            -131.15,
+            61.47634559672906
+          ],
+          [
+            -131.15,
+            78.72403866465179
+          ]
+        ]
+      }
+    },
+    {
+      "command": "sketch.arc.three_point",
+      "params": {
+        "start": [
+          -131.15,
+          78.72403866465179
+        ],
+        "through": [
+          -130,
+          83.55000000000001
+        ],
+        "end": [
+          -128.85,
+          78.72403866465179
+        ]
+      }
+    },
+    {
+      "command": "sketch.line",
+      "params": {
+        "points": [
+          [
+            141.15,
+            79.72403866465179
+          ],
+          [
+            141.15,
+            37.52365440327094
+          ],
+          [
+            134.15,
+            30.52365440327094
+          ],
+          [
+            134.15,
+            22.27596133534821
+          ]
+        ]
+      }
+    },
+    {
+      "command": "sketch.arc.three_point",
+      "params": {
+        "start": [
+          134.15,
+          22.27596133534821
+        ],
+        "through": [
+          133,
+          17.45
+        ],
+        "end": [
+          131.85,
+          22.27596133534821
+        ]
+      }
+    },
+    {
+      "command": "sketch.line",
+      "params": {
+        "points": [
+          [
+            131.85,
+            22.27596133534821
+          ],
+          [
+            131.85,
+            31.47634559672906
+          ],
+          [
+            138.85,
+            38.47634559672906
+          ],
+          [
+            138.85,
+            79.72403866465179
+          ]
+        ]
+      }
+    },
+    {
+      "command": "sketch.arc.three_point",
+      "params": {
+        "start": [
+          138.85,
+          79.72403866465179
+        ],
+        "through": [
+          140,
+          84.55000000000001
+        ],
+        "end": [
+          141.15,
+          79.72403866465179
+        ]
+      }
+    },
+    {
+      "command": "sketch.line",
+      "params": {
+        "points": [
+          [
+            131.15,
+            78.72403866465179
+          ],
+          [
+            131.15,
+            61.47634559672906
+          ],
+          [
+            135.15,
+            57.47634559672906
+          ],
+          [
+            135.15,
+            48.27596133534821
+          ]
+        ]
+      }
+    },
+    {
+      "command": "sketch.arc.three_point",
+      "params": {
+        "start": [
+          135.15,
+          48.27596133534821
+        ],
+        "through": [
+          134,
+          43.45
+        ],
+        "end": [
+          132.85,
+          48.27596133534821
+        ]
+      }
+    },
+    {
+      "command": "sketch.line",
+      "params": {
+        "points": [
+          [
+            132.85,
+            48.27596133534821
+          ],
+          [
+            132.85,
+            56.52365440327094
+          ],
+          [
+            128.85,
+            60.52365440327094
+          ],
+          [
+            128.85,
+            78.72403866465179
+          ]
+        ]
+      }
+    },
+    {
+      "command": "sketch.arc.three_point",
+      "params": {
+        "start": [
+          128.85,
+          78.72403866465179
+        ],
+        "through": [
+          130,
+          83.55000000000001
+        ],
+        "end": [
+          131.15,
+          78.72403866465179
+        ]
+      }
+    },
+    {
+      "command": "sketch.finish",
+      "params": {}
+    },
+    {
+      "command": "solid.extrude",
+      "params": {
+        "name": "PillarBusChannels",
+        "operation": "cut",
+        "distance": 1.2,
         "targets": [
-          "DecorRailTrace2L"
-        ],
-        "name": "RailTrace2LNodeOuter"
+          "Frame"
+        ]
       }
     },
     {
-      "command": "solid.cylinder",
+      "command": "sketch.create",
       "params": {
-        "diameter": "circuit_terminal_diameter",
-        "height": "circuit_trace_height",
-        "base": [
-          -42,
-          -43,
-          "frame_thickness"
-        ],
-        "operation": "join",
-        "targets": [
-          "DecorRailTrace2L"
-        ],
-        "name": "RailTrace2LNodeInner"
+        "name": "PillarBusProfile",
+        "plane": "XY",
+        "offset": 9.700000000000001
       }
     },
     {
-      "command": "solid.box",
+      "command": "sketch.line",
       "params": {
-        "length": 76,
-        "width": 1.5,
-        "height": "circuit_trace_height",
-        "center": [
-          80,
-          -43,
-          "frame_thickness + circuit_trace_height/2"
+        "points": [
+          [
+            -139.3,
+            80.02010101267767
+          ],
+          [
+            -139.3,
+            38.28994949366117
+          ],
+          [
+            -132.3,
+            31.289949493661165
+          ],
+          [
+            -132.3,
+            21.979898987322333
+          ]
+        ]
+      }
+    },
+    {
+      "command": "sketch.arc.three_point",
+      "params": {
+        "start": [
+          -132.3,
+          21.979898987322333
         ],
+        "through": [
+          -133,
+          17.9
+        ],
+        "end": [
+          -133.7,
+          21.979898987322333
+        ]
+      }
+    },
+    {
+      "command": "sketch.line",
+      "params": {
+        "points": [
+          [
+            -133.7,
+            21.979898987322333
+          ],
+          [
+            -133.7,
+            30.710050506338835
+          ],
+          [
+            -140.7,
+            37.71005050633883
+          ],
+          [
+            -140.7,
+            80.02010101267767
+          ]
+        ]
+      }
+    },
+    {
+      "command": "sketch.arc.three_point",
+      "params": {
+        "start": [
+          -140.7,
+          80.02010101267767
+        ],
+        "through": [
+          -140,
+          84.1
+        ],
+        "end": [
+          -139.3,
+          80.02010101267767
+        ]
+      }
+    },
+    {
+      "command": "sketch.line",
+      "params": {
+        "points": [
+          [
+            -129.3,
+            79.02010101267767
+          ],
+          [
+            -129.3,
+            60.71005050633883
+          ],
+          [
+            -133.3,
+            56.71005050633883
+          ],
+          [
+            -133.3,
+            47.979898987322336
+          ]
+        ]
+      }
+    },
+    {
+      "command": "sketch.arc.three_point",
+      "params": {
+        "start": [
+          -133.3,
+          47.979898987322336
+        ],
+        "through": [
+          -134,
+          43.9
+        ],
+        "end": [
+          -134.7,
+          47.979898987322336
+        ]
+      }
+    },
+    {
+      "command": "sketch.line",
+      "params": {
+        "points": [
+          [
+            -134.7,
+            47.979898987322336
+          ],
+          [
+            -134.7,
+            57.28994949366117
+          ],
+          [
+            -130.7,
+            61.28994949366117
+          ],
+          [
+            -130.7,
+            79.02010101267767
+          ]
+        ]
+      }
+    },
+    {
+      "command": "sketch.arc.three_point",
+      "params": {
+        "start": [
+          -130.7,
+          79.02010101267767
+        ],
+        "through": [
+          -130,
+          83.1
+        ],
+        "end": [
+          -129.3,
+          79.02010101267767
+        ]
+      }
+    },
+    {
+      "command": "sketch.line",
+      "params": {
+        "points": [
+          [
+            140.7,
+            80.02010101267767
+          ],
+          [
+            140.7,
+            37.71005050633883
+          ],
+          [
+            133.7,
+            30.710050506338835
+          ],
+          [
+            133.7,
+            21.979898987322333
+          ]
+        ]
+      }
+    },
+    {
+      "command": "sketch.arc.three_point",
+      "params": {
+        "start": [
+          133.7,
+          21.979898987322333
+        ],
+        "through": [
+          133,
+          17.9
+        ],
+        "end": [
+          132.3,
+          21.979898987322333
+        ]
+      }
+    },
+    {
+      "command": "sketch.line",
+      "params": {
+        "points": [
+          [
+            132.3,
+            21.979898987322333
+          ],
+          [
+            132.3,
+            31.289949493661165
+          ],
+          [
+            139.3,
+            38.28994949366117
+          ],
+          [
+            139.3,
+            80.02010101267767
+          ]
+        ]
+      }
+    },
+    {
+      "command": "sketch.arc.three_point",
+      "params": {
+        "start": [
+          139.3,
+          80.02010101267767
+        ],
+        "through": [
+          140,
+          84.1
+        ],
+        "end": [
+          140.7,
+          80.02010101267767
+        ]
+      }
+    },
+    {
+      "command": "sketch.line",
+      "params": {
+        "points": [
+          [
+            130.7,
+            79.02010101267767
+          ],
+          [
+            130.7,
+            61.28994949366117
+          ],
+          [
+            134.7,
+            57.28994949366117
+          ],
+          [
+            134.7,
+            47.979898987322336
+          ]
+        ]
+      }
+    },
+    {
+      "command": "sketch.arc.three_point",
+      "params": {
+        "start": [
+          134.7,
+          47.979898987322336
+        ],
+        "through": [
+          134,
+          43.9
+        ],
+        "end": [
+          133.3,
+          47.979898987322336
+        ]
+      }
+    },
+    {
+      "command": "sketch.line",
+      "params": {
+        "points": [
+          [
+            133.3,
+            47.979898987322336
+          ],
+          [
+            133.3,
+            56.71005050633883
+          ],
+          [
+            129.3,
+            60.71005050633883
+          ],
+          [
+            129.3,
+            79.02010101267767
+          ]
+        ]
+      }
+    },
+    {
+      "command": "sketch.arc.three_point",
+      "params": {
+        "start": [
+          129.3,
+          79.02010101267767
+        ],
+        "through": [
+          130,
+          83.1
+        ],
+        "end": [
+          130.7,
+          79.02010101267767
+        ]
+      }
+    },
+    {
+      "command": "sketch.finish",
+      "params": {}
+    },
+    {
+      "command": "solid.extrude",
+      "params": {
+        "name": "PillarBus",
         "operation": "new",
-        "body_name": "DecorRailTrace2R",
-        "name": "RailTrace2RLine"
+        "distance": "circuit_trace_height",
+        "body_name": "PillarBus"
       }
     },
     {
-      "command": "solid.cylinder",
+      "command": "sketch.create",
       "params": {
-        "diameter": "circuit_terminal_diameter",
-        "height": "circuit_trace_height",
-        "base": [
-          118,
-          -43,
-          "frame_thickness"
+        "name": "RailBusChannelsProfile",
+        "plane": "XY",
+        "offset": 11.3
+      }
+    },
+    {
+      "command": "sketch.line",
+      "params": {
+        "points": [
+          [
+            -30.27596133534821,
+            -108.25
+          ],
+          [
+            -34.52365440327094,
+            -108.25
+          ],
+          [
+            -38.52365440327094,
+            -112.25
+          ],
+          [
+            -116.47634559672906,
+            -112.25
+          ],
+          [
+            -120.47634559672906,
+            -108.25
+          ],
+          [
+            -128.7240386646518,
+            -108.25
+          ]
+        ]
+      }
+    },
+    {
+      "command": "sketch.arc.three_point",
+      "params": {
+        "start": [
+          -128.7240386646518,
+          -108.25
         ],
-        "operation": "join",
+        "through": [
+          -133.54999999999998,
+          -107.1
+        ],
+        "end": [
+          -128.7240386646518,
+          -105.94999999999999
+        ]
+      }
+    },
+    {
+      "command": "sketch.line",
+      "params": {
+        "points": [
+          [
+            -128.7240386646518,
+            -105.94999999999999
+          ],
+          [
+            -119.52365440327094,
+            -105.94999999999999
+          ],
+          [
+            -115.52365440327094,
+            -109.94999999999999
+          ],
+          [
+            -39.47634559672906,
+            -109.94999999999999
+          ],
+          [
+            -35.47634559672906,
+            -105.94999999999999
+          ],
+          [
+            -30.27596133534821,
+            -105.94999999999999
+          ]
+        ]
+      }
+    },
+    {
+      "command": "sketch.arc.three_point",
+      "params": {
+        "start": [
+          -30.27596133534821,
+          -105.94999999999999
+        ],
+        "through": [
+          -25.45,
+          -107.1
+        ],
+        "end": [
+          -30.27596133534821,
+          -108.25
+        ]
+      }
+    },
+    {
+      "command": "sketch.line",
+      "params": {
+        "points": [
+          [
+            -30.27596133534821,
+            -56.25
+          ],
+          [
+            -34.52365440327094,
+            -56.25
+          ],
+          [
+            -38.52365440327094,
+            -60.25
+          ],
+          [
+            -116.47634559672906,
+            -60.25
+          ],
+          [
+            -120.47634559672906,
+            -56.25
+          ],
+          [
+            -128.7240386646518,
+            -56.25
+          ]
+        ]
+      }
+    },
+    {
+      "command": "sketch.arc.three_point",
+      "params": {
+        "start": [
+          -128.7240386646518,
+          -56.25
+        ],
+        "through": [
+          -133.54999999999998,
+          -55.1
+        ],
+        "end": [
+          -128.7240386646518,
+          -53.95
+        ]
+      }
+    },
+    {
+      "command": "sketch.line",
+      "params": {
+        "points": [
+          [
+            -128.7240386646518,
+            -53.95
+          ],
+          [
+            -119.52365440327094,
+            -53.95
+          ],
+          [
+            -115.52365440327094,
+            -57.95
+          ],
+          [
+            -39.47634559672906,
+            -57.95
+          ],
+          [
+            -35.47634559672906,
+            -53.95
+          ],
+          [
+            -30.27596133534821,
+            -53.95
+          ]
+        ]
+      }
+    },
+    {
+      "command": "sketch.arc.three_point",
+      "params": {
+        "start": [
+          -30.27596133534821,
+          -53.95
+        ],
+        "through": [
+          -25.45,
+          -55.1
+        ],
+        "end": [
+          -30.27596133534821,
+          -56.25
+        ]
+      }
+    },
+    {
+      "command": "sketch.line",
+      "params": {
+        "points": [
+          [
+            -30.27596133534821,
+            -4.25
+          ],
+          [
+            -34.52365440327094,
+            -4.25
+          ],
+          [
+            -38.52365440327094,
+            -8.25
+          ],
+          [
+            -116.47634559672906,
+            -8.25
+          ],
+          [
+            -120.47634559672906,
+            -4.25
+          ],
+          [
+            -128.7240386646518,
+            -4.25
+          ]
+        ]
+      }
+    },
+    {
+      "command": "sketch.arc.three_point",
+      "params": {
+        "start": [
+          -128.7240386646518,
+          -4.25
+        ],
+        "through": [
+          -133.54999999999998,
+          -3.1
+        ],
+        "end": [
+          -128.7240386646518,
+          -1.9500000000000002
+        ]
+      }
+    },
+    {
+      "command": "sketch.line",
+      "params": {
+        "points": [
+          [
+            -128.7240386646518,
+            -1.9500000000000002
+          ],
+          [
+            -119.52365440327094,
+            -1.9500000000000002
+          ],
+          [
+            -115.52365440327094,
+            -5.949999999999999
+          ],
+          [
+            -39.47634559672906,
+            -5.949999999999999
+          ],
+          [
+            -35.47634559672906,
+            -1.9500000000000002
+          ],
+          [
+            -30.27596133534821,
+            -1.9500000000000002
+          ]
+        ]
+      }
+    },
+    {
+      "command": "sketch.arc.three_point",
+      "params": {
+        "start": [
+          -30.27596133534821,
+          -1.9500000000000002
+        ],
+        "through": [
+          -25.45,
+          -3.1
+        ],
+        "end": [
+          -30.27596133534821,
+          -4.25
+        ]
+      }
+    },
+    {
+      "command": "sketch.line",
+      "params": {
+        "points": [
+          [
+            30.27596133534821,
+            -105.94999999999999
+          ],
+          [
+            35.47634559672906,
+            -105.94999999999999
+          ],
+          [
+            39.47634559672906,
+            -109.94999999999999
+          ],
+          [
+            115.52365440327094,
+            -109.94999999999999
+          ],
+          [
+            119.52365440327094,
+            -105.94999999999999
+          ],
+          [
+            128.7240386646518,
+            -105.94999999999999
+          ]
+        ]
+      }
+    },
+    {
+      "command": "sketch.arc.three_point",
+      "params": {
+        "start": [
+          128.7240386646518,
+          -105.94999999999999
+        ],
+        "through": [
+          133.54999999999998,
+          -107.1
+        ],
+        "end": [
+          128.7240386646518,
+          -108.25
+        ]
+      }
+    },
+    {
+      "command": "sketch.line",
+      "params": {
+        "points": [
+          [
+            128.7240386646518,
+            -108.25
+          ],
+          [
+            120.47634559672906,
+            -108.25
+          ],
+          [
+            116.47634559672906,
+            -112.25
+          ],
+          [
+            38.52365440327094,
+            -112.25
+          ],
+          [
+            34.52365440327094,
+            -108.25
+          ],
+          [
+            30.27596133534821,
+            -108.25
+          ]
+        ]
+      }
+    },
+    {
+      "command": "sketch.arc.three_point",
+      "params": {
+        "start": [
+          30.27596133534821,
+          -108.25
+        ],
+        "through": [
+          25.45,
+          -107.1
+        ],
+        "end": [
+          30.27596133534821,
+          -105.94999999999999
+        ]
+      }
+    },
+    {
+      "command": "sketch.line",
+      "params": {
+        "points": [
+          [
+            30.27596133534821,
+            -53.95
+          ],
+          [
+            35.47634559672906,
+            -53.95
+          ],
+          [
+            39.47634559672906,
+            -57.95
+          ],
+          [
+            115.52365440327094,
+            -57.95
+          ],
+          [
+            119.52365440327094,
+            -53.95
+          ],
+          [
+            128.7240386646518,
+            -53.95
+          ]
+        ]
+      }
+    },
+    {
+      "command": "sketch.arc.three_point",
+      "params": {
+        "start": [
+          128.7240386646518,
+          -53.95
+        ],
+        "through": [
+          133.54999999999998,
+          -55.1
+        ],
+        "end": [
+          128.7240386646518,
+          -56.25
+        ]
+      }
+    },
+    {
+      "command": "sketch.line",
+      "params": {
+        "points": [
+          [
+            128.7240386646518,
+            -56.25
+          ],
+          [
+            120.47634559672906,
+            -56.25
+          ],
+          [
+            116.47634559672906,
+            -60.25
+          ],
+          [
+            38.52365440327094,
+            -60.25
+          ],
+          [
+            34.52365440327094,
+            -56.25
+          ],
+          [
+            30.27596133534821,
+            -56.25
+          ]
+        ]
+      }
+    },
+    {
+      "command": "sketch.arc.three_point",
+      "params": {
+        "start": [
+          30.27596133534821,
+          -56.25
+        ],
+        "through": [
+          25.45,
+          -55.1
+        ],
+        "end": [
+          30.27596133534821,
+          -53.95
+        ]
+      }
+    },
+    {
+      "command": "sketch.line",
+      "params": {
+        "points": [
+          [
+            30.27596133534821,
+            -1.9500000000000002
+          ],
+          [
+            35.47634559672906,
+            -1.9500000000000002
+          ],
+          [
+            39.47634559672906,
+            -5.949999999999999
+          ],
+          [
+            115.52365440327094,
+            -5.949999999999999
+          ],
+          [
+            119.52365440327094,
+            -1.9500000000000002
+          ],
+          [
+            128.7240386646518,
+            -1.9500000000000002
+          ]
+        ]
+      }
+    },
+    {
+      "command": "sketch.arc.three_point",
+      "params": {
+        "start": [
+          128.7240386646518,
+          -1.9500000000000002
+        ],
+        "through": [
+          133.54999999999998,
+          -3.1
+        ],
+        "end": [
+          128.7240386646518,
+          -4.25
+        ]
+      }
+    },
+    {
+      "command": "sketch.line",
+      "params": {
+        "points": [
+          [
+            128.7240386646518,
+            -4.25
+          ],
+          [
+            120.47634559672906,
+            -4.25
+          ],
+          [
+            116.47634559672906,
+            -8.25
+          ],
+          [
+            38.52365440327094,
+            -8.25
+          ],
+          [
+            34.52365440327094,
+            -4.25
+          ],
+          [
+            30.27596133534821,
+            -4.25
+          ]
+        ]
+      }
+    },
+    {
+      "command": "sketch.arc.three_point",
+      "params": {
+        "start": [
+          30.27596133534821,
+          -4.25
+        ],
+        "through": [
+          25.45,
+          -3.1
+        ],
+        "end": [
+          30.27596133534821,
+          -1.9500000000000002
+        ]
+      }
+    },
+    {
+      "command": "sketch.finish",
+      "params": {}
+    },
+    {
+      "command": "solid.extrude",
+      "params": {
+        "name": "RailBusChannels",
+        "operation": "cut",
+        "distance": 1.2,
         "targets": [
-          "DecorRailTrace2R"
-        ],
-        "name": "RailTrace2RNodeOuter"
+          "Frame"
+        ]
       }
     },
     {
-      "command": "solid.cylinder",
+      "command": "sketch.create",
       "params": {
-        "diameter": "circuit_terminal_diameter",
-        "height": "circuit_trace_height",
-        "base": [
-          42,
-          -43,
-          "frame_thickness"
-        ],
-        "operation": "join",
-        "targets": [
-          "DecorRailTrace2R"
-        ],
-        "name": "RailTrace2RNodeInner"
+        "name": "RailBusProfile",
+        "plane": "XY",
+        "offset": 11.3
       }
     },
     {
-      "command": "solid.box",
+      "command": "sketch.line",
       "params": {
-        "length": 76,
-        "width": 1.5,
-        "height": "circuit_trace_height",
-        "center": [
-          -80,
-          5,
-          "frame_thickness + circuit_trace_height/2"
+        "points": [
+          [
+            -29.979898987322333,
+            -107.8
+          ],
+          [
+            -34.71005050633883,
+            -107.8
+          ],
+          [
+            -38.71005050633883,
+            -111.8
+          ],
+          [
+            -116.28994949366117,
+            -111.8
+          ],
+          [
+            -120.28994949366117,
+            -107.8
+          ],
+          [
+            -129.02010101267766,
+            -107.8
+          ]
+        ]
+      }
+    },
+    {
+      "command": "sketch.arc.three_point",
+      "params": {
+        "start": [
+          -129.02010101267766,
+          -107.8
         ],
+        "through": [
+          -133.10000000000002,
+          -107.1
+        ],
+        "end": [
+          -129.02010101267766,
+          -106.39999999999999
+        ]
+      }
+    },
+    {
+      "command": "sketch.line",
+      "params": {
+        "points": [
+          [
+            -129.02010101267766,
+            -106.39999999999999
+          ],
+          [
+            -119.71005050633883,
+            -106.39999999999999
+          ],
+          [
+            -115.71005050633883,
+            -110.39999999999999
+          ],
+          [
+            -39.28994949366117,
+            -110.39999999999999
+          ],
+          [
+            -35.28994949366117,
+            -106.39999999999999
+          ],
+          [
+            -29.979898987322333,
+            -106.39999999999999
+          ]
+        ]
+      }
+    },
+    {
+      "command": "sketch.arc.three_point",
+      "params": {
+        "start": [
+          -29.979898987322333,
+          -106.39999999999999
+        ],
+        "through": [
+          -25.9,
+          -107.1
+        ],
+        "end": [
+          -29.979898987322333,
+          -107.8
+        ]
+      }
+    },
+    {
+      "command": "sketch.line",
+      "params": {
+        "points": [
+          [
+            -29.979898987322333,
+            -55.800000000000004
+          ],
+          [
+            -34.71005050633883,
+            -55.800000000000004
+          ],
+          [
+            -38.71005050633883,
+            -59.800000000000004
+          ],
+          [
+            -116.28994949366117,
+            -59.800000000000004
+          ],
+          [
+            -120.28994949366117,
+            -55.800000000000004
+          ],
+          [
+            -129.02010101267766,
+            -55.800000000000004
+          ]
+        ]
+      }
+    },
+    {
+      "command": "sketch.arc.three_point",
+      "params": {
+        "start": [
+          -129.02010101267766,
+          -55.800000000000004
+        ],
+        "through": [
+          -133.10000000000002,
+          -55.1
+        ],
+        "end": [
+          -129.02010101267766,
+          -54.4
+        ]
+      }
+    },
+    {
+      "command": "sketch.line",
+      "params": {
+        "points": [
+          [
+            -129.02010101267766,
+            -54.4
+          ],
+          [
+            -119.71005050633883,
+            -54.4
+          ],
+          [
+            -115.71005050633883,
+            -58.4
+          ],
+          [
+            -39.28994949366117,
+            -58.4
+          ],
+          [
+            -35.28994949366117,
+            -54.4
+          ],
+          [
+            -29.979898987322333,
+            -54.4
+          ]
+        ]
+      }
+    },
+    {
+      "command": "sketch.arc.three_point",
+      "params": {
+        "start": [
+          -29.979898987322333,
+          -54.4
+        ],
+        "through": [
+          -25.9,
+          -55.1
+        ],
+        "end": [
+          -29.979898987322333,
+          -55.800000000000004
+        ]
+      }
+    },
+    {
+      "command": "sketch.line",
+      "params": {
+        "points": [
+          [
+            -29.979898987322333,
+            -3.8
+          ],
+          [
+            -34.71005050633883,
+            -3.8
+          ],
+          [
+            -38.71005050633883,
+            -7.8
+          ],
+          [
+            -116.28994949366117,
+            -7.8
+          ],
+          [
+            -120.28994949366117,
+            -3.8
+          ],
+          [
+            -129.02010101267766,
+            -3.8
+          ]
+        ]
+      }
+    },
+    {
+      "command": "sketch.arc.three_point",
+      "params": {
+        "start": [
+          -129.02010101267766,
+          -3.8
+        ],
+        "through": [
+          -133.10000000000002,
+          -3.1
+        ],
+        "end": [
+          -129.02010101267766,
+          -2.4000000000000004
+        ]
+      }
+    },
+    {
+      "command": "sketch.line",
+      "params": {
+        "points": [
+          [
+            -129.02010101267766,
+            -2.4000000000000004
+          ],
+          [
+            -119.71005050633883,
+            -2.4000000000000004
+          ],
+          [
+            -115.71005050633883,
+            -6.3999999999999995
+          ],
+          [
+            -39.28994949366117,
+            -6.3999999999999995
+          ],
+          [
+            -35.28994949366117,
+            -2.4000000000000004
+          ],
+          [
+            -29.979898987322333,
+            -2.4000000000000004
+          ]
+        ]
+      }
+    },
+    {
+      "command": "sketch.arc.three_point",
+      "params": {
+        "start": [
+          -29.979898987322333,
+          -2.4000000000000004
+        ],
+        "through": [
+          -25.9,
+          -3.1
+        ],
+        "end": [
+          -29.979898987322333,
+          -3.8
+        ]
+      }
+    },
+    {
+      "command": "sketch.line",
+      "params": {
+        "points": [
+          [
+            29.979898987322333,
+            -106.39999999999999
+          ],
+          [
+            35.28994949366117,
+            -106.39999999999999
+          ],
+          [
+            39.28994949366117,
+            -110.39999999999999
+          ],
+          [
+            115.71005050633883,
+            -110.39999999999999
+          ],
+          [
+            119.71005050633883,
+            -106.39999999999999
+          ],
+          [
+            129.02010101267766,
+            -106.39999999999999
+          ]
+        ]
+      }
+    },
+    {
+      "command": "sketch.arc.three_point",
+      "params": {
+        "start": [
+          129.02010101267766,
+          -106.39999999999999
+        ],
+        "through": [
+          133.10000000000002,
+          -107.1
+        ],
+        "end": [
+          129.02010101267766,
+          -107.8
+        ]
+      }
+    },
+    {
+      "command": "sketch.line",
+      "params": {
+        "points": [
+          [
+            129.02010101267766,
+            -107.8
+          ],
+          [
+            120.28994949366117,
+            -107.8
+          ],
+          [
+            116.28994949366117,
+            -111.8
+          ],
+          [
+            38.71005050633883,
+            -111.8
+          ],
+          [
+            34.71005050633883,
+            -107.8
+          ],
+          [
+            29.979898987322333,
+            -107.8
+          ]
+        ]
+      }
+    },
+    {
+      "command": "sketch.arc.three_point",
+      "params": {
+        "start": [
+          29.979898987322333,
+          -107.8
+        ],
+        "through": [
+          25.9,
+          -107.1
+        ],
+        "end": [
+          29.979898987322333,
+          -106.39999999999999
+        ]
+      }
+    },
+    {
+      "command": "sketch.line",
+      "params": {
+        "points": [
+          [
+            29.979898987322333,
+            -54.4
+          ],
+          [
+            35.28994949366117,
+            -54.4
+          ],
+          [
+            39.28994949366117,
+            -58.4
+          ],
+          [
+            115.71005050633883,
+            -58.4
+          ],
+          [
+            119.71005050633883,
+            -54.4
+          ],
+          [
+            129.02010101267766,
+            -54.4
+          ]
+        ]
+      }
+    },
+    {
+      "command": "sketch.arc.three_point",
+      "params": {
+        "start": [
+          129.02010101267766,
+          -54.4
+        ],
+        "through": [
+          133.10000000000002,
+          -55.1
+        ],
+        "end": [
+          129.02010101267766,
+          -55.800000000000004
+        ]
+      }
+    },
+    {
+      "command": "sketch.line",
+      "params": {
+        "points": [
+          [
+            129.02010101267766,
+            -55.800000000000004
+          ],
+          [
+            120.28994949366117,
+            -55.800000000000004
+          ],
+          [
+            116.28994949366117,
+            -59.800000000000004
+          ],
+          [
+            38.71005050633883,
+            -59.800000000000004
+          ],
+          [
+            34.71005050633883,
+            -55.800000000000004
+          ],
+          [
+            29.979898987322333,
+            -55.800000000000004
+          ]
+        ]
+      }
+    },
+    {
+      "command": "sketch.arc.three_point",
+      "params": {
+        "start": [
+          29.979898987322333,
+          -55.800000000000004
+        ],
+        "through": [
+          25.9,
+          -55.1
+        ],
+        "end": [
+          29.979898987322333,
+          -54.4
+        ]
+      }
+    },
+    {
+      "command": "sketch.line",
+      "params": {
+        "points": [
+          [
+            29.979898987322333,
+            -2.4000000000000004
+          ],
+          [
+            35.28994949366117,
+            -2.4000000000000004
+          ],
+          [
+            39.28994949366117,
+            -6.3999999999999995
+          ],
+          [
+            115.71005050633883,
+            -6.3999999999999995
+          ],
+          [
+            119.71005050633883,
+            -2.4000000000000004
+          ],
+          [
+            129.02010101267766,
+            -2.4000000000000004
+          ]
+        ]
+      }
+    },
+    {
+      "command": "sketch.arc.three_point",
+      "params": {
+        "start": [
+          129.02010101267766,
+          -2.4000000000000004
+        ],
+        "through": [
+          133.10000000000002,
+          -3.1
+        ],
+        "end": [
+          129.02010101267766,
+          -3.8
+        ]
+      }
+    },
+    {
+      "command": "sketch.line",
+      "params": {
+        "points": [
+          [
+            129.02010101267766,
+            -3.8
+          ],
+          [
+            120.28994949366117,
+            -3.8
+          ],
+          [
+            116.28994949366117,
+            -7.8
+          ],
+          [
+            38.71005050633883,
+            -7.8
+          ],
+          [
+            34.71005050633883,
+            -3.8
+          ],
+          [
+            29.979898987322333,
+            -3.8
+          ]
+        ]
+      }
+    },
+    {
+      "command": "sketch.arc.three_point",
+      "params": {
+        "start": [
+          29.979898987322333,
+          -3.8
+        ],
+        "through": [
+          25.9,
+          -3.1
+        ],
+        "end": [
+          29.979898987322333,
+          -2.4000000000000004
+        ]
+      }
+    },
+    {
+      "command": "sketch.finish",
+      "params": {}
+    },
+    {
+      "command": "solid.extrude",
+      "params": {
+        "name": "RailBus",
         "operation": "new",
-        "body_name": "DecorRailTrace3L",
-        "name": "RailTrace3LLine"
-      }
-    },
-    {
-      "command": "solid.cylinder",
-      "params": {
-        "diameter": "circuit_terminal_diameter",
-        "height": "circuit_trace_height",
-        "base": [
-          -118,
-          5,
-          "frame_thickness"
-        ],
-        "operation": "join",
-        "targets": [
-          "DecorRailTrace3L"
-        ],
-        "name": "RailTrace3LNodeOuter"
-      }
-    },
-    {
-      "command": "solid.cylinder",
-      "params": {
-        "diameter": "circuit_terminal_diameter",
-        "height": "circuit_trace_height",
-        "base": [
-          -42,
-          5,
-          "frame_thickness"
-        ],
-        "operation": "join",
-        "targets": [
-          "DecorRailTrace3L"
-        ],
-        "name": "RailTrace3LNodeInner"
-      }
-    },
-    {
-      "command": "solid.box",
-      "params": {
-        "length": 76,
-        "width": 1.5,
-        "height": "circuit_trace_height",
-        "center": [
-          80,
-          5,
-          "frame_thickness + circuit_trace_height/2"
-        ],
-        "operation": "new",
-        "body_name": "DecorRailTrace3R",
-        "name": "RailTrace3RLine"
-      }
-    },
-    {
-      "command": "solid.cylinder",
-      "params": {
-        "diameter": "circuit_terminal_diameter",
-        "height": "circuit_trace_height",
-        "base": [
-          118,
-          5,
-          "frame_thickness"
-        ],
-        "operation": "join",
-        "targets": [
-          "DecorRailTrace3R"
-        ],
-        "name": "RailTrace3RNodeOuter"
-      }
-    },
-    {
-      "command": "solid.cylinder",
-      "params": {
-        "diameter": "circuit_terminal_diameter",
-        "height": "circuit_trace_height",
-        "base": [
-          42,
-          5,
-          "frame_thickness"
-        ],
-        "operation": "join",
-        "targets": [
-          "DecorRailTrace3R"
-        ],
-        "name": "RailTrace3RNodeInner"
+        "distance": "circuit_trace_height",
+        "body_name": "RailBus"
       }
     },
     {
@@ -1819,25 +8091,285 @@
       "params": {
         "target": "Decor",
         "tools": [
-          "DecorSideRight",
-          "DecorHeaderTraceLeft",
-          "DecorHeaderTraceRight",
-          "DecorPillarTraceLeft",
-          "DecorPillarTraceRight",
-          "DecorPanelBorder",
-          "DecorRailHex1",
-          "DecorRailHex2",
-          "DecorRailHex3",
-          "DecorRailTrace1L",
-          "DecorRailTrace1R",
-          "DecorRailTrace2L",
-          "DecorRailTrace2R",
-          "DecorRailTrace3L",
-          "DecorRailTrace3R"
+          "RimL",
+          "CrownL",
+          "WingL",
+          "FinL0",
+          "FinL1",
+          "FinL2",
+          "HeelL",
+          "SpineL1",
+          "SpineL2",
+          "RimR",
+          "CrownR",
+          "WingR",
+          "FinR0",
+          "FinR1",
+          "FinR2",
+          "HeelR",
+          "SpineR1",
+          "SpineR2",
+          "RailShield0",
+          "RailShield1",
+          "RailShield2",
+          "HeaderBus",
+          "HeaderBus (2)",
+          "HeaderBus (3)",
+          "HeaderBus (4)",
+          "PillarBus",
+          "PillarBus (2)",
+          "PillarBus (3)",
+          "PillarBus (4)",
+          "RailBus",
+          "RailBus (2)",
+          "RailBus (3)",
+          "RailBus (4)",
+          "RailBus (5)",
+          "RailBus (6)"
         ],
         "operation": "join",
         "touching": "one_body",
         "name": "CombineDecorations"
+      }
+    },
+    {
+      "command": "sketch.create",
+      "params": {
+        "plane": "YZ",
+        "offset": "hook_x0-hook_width/2",
+        "name": "LeftStripePath"
+      }
+    },
+    {
+      "command": "sketch.line",
+      "params": {
+        "closed": true,
+        "points": [
+          [
+            "rail_y_top-rail_height/2-4",
+            "frame_thickness-hook_thickness+stripe_inset"
+          ],
+          [
+            "rail_y_top-rail_height/2-4",
+            "frame_thickness-stripe_inset"
+          ],
+          [
+            "hook_top_y_bottom+hook_thickness-stripe_inset",
+            "frame_thickness-stripe_inset"
+          ],
+          [
+            "hook_top_y_bottom+hook_thickness-stripe_inset",
+            "frame_thickness+hook_projection-hook_thickness+stripe_inset"
+          ],
+          [
+            "hook_top_y_bottom+hook_thickness+hook_tip_height-3",
+            "frame_thickness+hook_projection-hook_thickness+stripe_inset"
+          ],
+          [
+            "hook_top_y_bottom+hook_thickness+hook_tip_height-3",
+            "frame_thickness+hook_projection-stripe_inset"
+          ],
+          [
+            "hook_top_y_bottom+stripe_inset",
+            "frame_thickness+hook_projection-stripe_inset"
+          ],
+          [
+            "hook_top_y_bottom+stripe_inset",
+            "frame_thickness-hook_thickness+stripe_inset"
+          ]
+        ]
+      }
+    },
+    {
+      "command": "sketch.fillet",
+      "params": {
+        "a": "l2",
+        "b": "l3",
+        "radius": "hook_root_radius+stripe_inset"
+      }
+    },
+    {
+      "command": "sketch.fillet",
+      "params": {
+        "a": "l7",
+        "b": "l8",
+        "radius": "hook_root_radius+hook_thickness-stripe_inset"
+      }
+    },
+    {
+      "command": "sketch.fillet",
+      "params": {
+        "a": "l3",
+        "b": "l4",
+        "radius": "hook_tip_radius+stripe_inset"
+      }
+    },
+    {
+      "command": "sketch.fillet",
+      "params": {
+        "a": "l6",
+        "b": "l7",
+        "radius": "hook_tip_radius+hook_thickness-stripe_inset"
+      }
+    },
+    {
+      "command": "sketch.finish",
+      "params": {}
+    },
+    {
+      "command": "solid.extrude",
+      "params": {
+        "distance": "stripe_depth",
+        "direction": "negative",
+        "operation": "join",
+        "targets": [
+          "Decor"
+        ],
+        "touching": "one_body",
+        "name": "LeftStripe"
+      }
+    },
+    {
+      "command": "solid.pattern.rectangular",
+      "params": {
+        "features": [
+          "LeftStripe"
+        ],
+        "dir1": [
+          1,
+          0,
+          0
+        ],
+        "count1": "hooks_per_rail",
+        "spacing1": "hook_spacing",
+        "dir2": [
+          0,
+          -1,
+          0
+        ],
+        "count2": "rail_count",
+        "spacing2": "rail_spacing",
+        "name": "LeftStripeArray"
+      }
+    },
+    {
+      "command": "sketch.create",
+      "params": {
+        "plane": "YZ",
+        "offset": "hook_x0+hook_width/2",
+        "name": "RightStripePath"
+      }
+    },
+    {
+      "command": "sketch.line",
+      "params": {
+        "closed": true,
+        "points": [
+          [
+            "rail_y_top-rail_height/2-4",
+            "frame_thickness-hook_thickness+stripe_inset"
+          ],
+          [
+            "rail_y_top-rail_height/2-4",
+            "frame_thickness-stripe_inset"
+          ],
+          [
+            "hook_top_y_bottom+hook_thickness-stripe_inset",
+            "frame_thickness-stripe_inset"
+          ],
+          [
+            "hook_top_y_bottom+hook_thickness-stripe_inset",
+            "frame_thickness+hook_projection-hook_thickness+stripe_inset"
+          ],
+          [
+            "hook_top_y_bottom+hook_thickness+hook_tip_height-3",
+            "frame_thickness+hook_projection-hook_thickness+stripe_inset"
+          ],
+          [
+            "hook_top_y_bottom+hook_thickness+hook_tip_height-3",
+            "frame_thickness+hook_projection-stripe_inset"
+          ],
+          [
+            "hook_top_y_bottom+stripe_inset",
+            "frame_thickness+hook_projection-stripe_inset"
+          ],
+          [
+            "hook_top_y_bottom+stripe_inset",
+            "frame_thickness-hook_thickness+stripe_inset"
+          ]
+        ]
+      }
+    },
+    {
+      "command": "sketch.fillet",
+      "params": {
+        "a": "l2",
+        "b": "l3",
+        "radius": "hook_root_radius+stripe_inset"
+      }
+    },
+    {
+      "command": "sketch.fillet",
+      "params": {
+        "a": "l7",
+        "b": "l8",
+        "radius": "hook_root_radius+hook_thickness-stripe_inset"
+      }
+    },
+    {
+      "command": "sketch.fillet",
+      "params": {
+        "a": "l3",
+        "b": "l4",
+        "radius": "hook_tip_radius+stripe_inset"
+      }
+    },
+    {
+      "command": "sketch.fillet",
+      "params": {
+        "a": "l6",
+        "b": "l7",
+        "radius": "hook_tip_radius+hook_thickness-stripe_inset"
+      }
+    },
+    {
+      "command": "sketch.finish",
+      "params": {}
+    },
+    {
+      "command": "solid.extrude",
+      "params": {
+        "distance": "stripe_depth",
+        "direction": "positive",
+        "operation": "join",
+        "targets": [
+          "Decor"
+        ],
+        "touching": "one_body",
+        "name": "RightStripe"
+      }
+    },
+    {
+      "command": "solid.pattern.rectangular",
+      "params": {
+        "features": [
+          "RightStripe"
+        ],
+        "dir1": [
+          1,
+          0,
+          0
+        ],
+        "count1": "hooks_per_rail",
+        "spacing1": "hook_spacing",
+        "dir2": [
+          0,
+          -1,
+          0
+        ],
+        "count2": "rail_count",
+        "spacing2": "rail_spacing",
+        "name": "RightStripeArray"
       }
     },
     {
@@ -1847,7 +8379,7 @@
           "Frame",
           "DisplayPanel"
         ],
-        "color": "#30343A"
+        "color": "#343B45"
       }
     },
     {
@@ -1857,7 +8389,7 @@
           "HeaderText",
           "Decor"
         ],
-        "color": "#168BE5"
+        "color": "#167ED6"
       }
     }
   ]

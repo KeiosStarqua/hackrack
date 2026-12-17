@@ -4,44 +4,44 @@
     256
   ],
   "frameCuts": {
-    "x": -22.5,
-    "y": -30
+    "x": -25,
+    "y": -44.5
   },
   "frameQuadrants": [
     {
       "name": "Frame_BL",
       "x0": -160,
-      "x1": -22.5,
+      "x1": -25,
       "y0": -145,
-      "y1": -30
+      "y1": -44.5
     },
     {
       "name": "Frame_BR",
-      "x0": -22.5,
+      "x0": -25,
       "x1": 160,
       "y0": -145,
-      "y1": -30
+      "y1": -44.5
     },
     {
       "name": "Frame_TL",
       "x0": -160,
-      "x1": -22.5,
-      "y0": -30,
+      "x1": -25,
+      "y0": -44.5,
       "y1": 145
     },
     {
       "name": "Frame_TR",
-      "x0": -22.5,
+      "x0": -25,
       "x1": 160,
-      "y0": -30,
+      "y0": -44.5,
       "y1": 145
     }
   ],
-  "decorCutX": -38,
+  "decorCutX": -25,
   "jointPositions": [
     {
       "seam": "vertical",
-      "x": -22.5,
+      "x": -25,
       "y": 130,
       "z": 4,
       "targets": [
@@ -51,8 +51,18 @@
     },
     {
       "seam": "vertical",
-      "x": -22.5,
-      "y": -135,
+      "x": -25,
+      "y": 98,
+      "z": 4,
+      "targets": [
+        "Frame_TL",
+        "Frame_TR"
+      ]
+    },
+    {
+      "seam": "vertical",
+      "x": -25,
+      "y": -109,
       "z": 4,
       "targets": [
         "Frame_BL",
@@ -61,8 +71,8 @@
     },
     {
       "seam": "vertical",
-      "x": -22.5,
-      "y": -91,
+      "x": -25,
+      "y": -57,
       "z": 4,
       "targets": [
         "Frame_BL",
@@ -71,18 +81,8 @@
     },
     {
       "seam": "vertical",
-      "x": -22.5,
-      "y": -43,
-      "z": 4,
-      "targets": [
-        "Frame_BL",
-        "Frame_BR"
-      ]
-    },
-    {
-      "seam": "vertical",
-      "x": -22.5,
-      "y": 5,
+      "x": -25,
+      "y": -5,
       "z": 4,
       "targets": [
         "Frame_TL",
@@ -91,8 +91,8 @@
     },
     {
       "seam": "horizontal",
-      "x": -150,
-      "y": -30,
+      "x": -151.5,
+      "y": -44.5,
       "z": 4,
       "targets": [
         "Frame_TL",
@@ -101,8 +101,8 @@
     },
     {
       "seam": "horizontal",
-      "x": 150,
-      "y": -30,
+      "x": 151.5,
+      "y": -44.5,
       "z": 4,
       "targets": [
         "Frame_TR",

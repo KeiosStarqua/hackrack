@@ -40,7 +40,7 @@ writeFileSync(
 const plan = modularPlan(params);
 const modularParts = [
   "Frame_TL", "Frame_TR", "Frame_BL", "Frame_BR",
-  "DisplayPanel", "HeaderText", "Decor_Left", "Decor_Right",
+  "DisplayPanel", "HeaderText", "Decor_TL", "Decor_TR", "Decor_BL", "Decor_BR",
   ...plan.jointPositions.map((_, i) => `JointPin${i + 1}`),
 ];
 writeFileSync(
@@ -63,3 +63,14 @@ writeFileSync(
   }, null, 2) + "\n",
 );
 console.log(`generated ${Object.keys(scripts).length} SolidCraft command scripts from config/parameters.json`);
+
+// Each 3MF keeps the two materials in registration, including side stripes.
+writeFileSync(
+  join(root, "commands/export_quadrants.json"),
+  JSON.stringify({
+    commands: ["TL", "TR", "BL", "BR"].map((suffix) => ({
+      command: "file.export",
+      params: { path: `output/3mf/Quadrant_${suffix}.3mf`, bodies: [`Frame_${suffix}`, `Decor_${suffix}`] },
+    })),
+  }, null, 2) + "\n",
+);

@@ -1,7 +1,7 @@
 {
   "bodies": [
     {
-      "area_mm2": 198181.85788549416,
+      "area_mm2": 195107.0972427137,
       "bbox": {
         "max": [
           160.0,
@@ -9,160 +9,161 @@
           30.0
         ],
         "min": [
-          -160.0,
+          -160.00000000000003,
           -145.0,
-          -1.7763568394002505e-15
+          -1.778577772975543e-15
         ]
       },
       "center_of_mass": [
-        -1.1992109018932185e-14,
-        7.890628728801952,
-        5.39320730385246
+        -1.7067859656670578e-15,
+        8.857071355753218,
+        5.694352336951887
       ],
       "closed": true,
       "density_g_cm3": 1.29,
-      "edges": 708,
+      "edges": 2194,
       "face_types": {
-        "cylinder": 4,
-        "plane": 239
+        "cone": 16,
+        "cylinder": 201,
+        "plane": 587
       },
-      "faces": 243,
+      "faces": 804,
       "kernel": {
-        "edges": 708,
-        "faces": 243,
+        "edges": 2200,
+        "faces": 806,
         "shells": 1,
-        "vertices": 470
+        "vertices": 1420
       },
-      "mass_g": 676.2356234138349,
+      "mass_g": 719.593400782262,
       "material": "Default",
       "measured_by": "smlib",
       "name": "Frame",
       "notes": [],
-      "vertices": 470,
-      "volume_mm3": 524213.6615611124
+      "vertices": 1416,
+      "volume_mm3": 557824.3416916761
     },
     {
-      "area_mm2": 34942.743338823086,
+      "area_mm2": 33625.48821098781,
       "bbox": {
         "max": [
-          125.0,
-          82.0,
+          121.0,
+          81.0,
           7.25
         ],
         "min": [
-          -125.0,
-          17.0,
+          -121.0,
+          15.99999999999999,
           3.25
         ]
       },
       "center_of_mass": [
-        -6.775475266139067e-16,
-        49.5,
-        5.25
+        -3.783263587765642e-16,
+        48.5,
+        5.246879473594435
       ],
       "closed": true,
       "density_g_cm3": 1.29,
-      "edges": 24,
+      "edges": 40,
       "face_types": {
+        "cone": 4,
         "cylinder": 4,
-        "plane": 6
+        "plane": 10
       },
-      "faces": 10,
+      "faces": 18,
       "kernel": {
-        "edges": 24,
-        "faces": 10,
+        "edges": 40,
+        "faces": 18,
         "shells": 1,
-        "vertices": 16
+        "vertices": 24
       },
-      "mass_g": 83.7392654523131,
+      "mass_g": 80.91577966529711,
       "material": "Default",
       "measured_by": "smlib",
       "name": "DisplayPanel",
       "notes": [],
-      "vertices": 16,
-      "volume_mm3": 64914.15926535899
+      "vertices": 24,
+      "volume_mm3": 62725.410593253575
     },
     {
-      "area_mm2": 9019.927175934803,
+      "area_mm2": 10569.270921711415,
       "bbox": {
         "max": [
-          125.62394957983192,
-          128.91596638655463,
-          10.5
+          120.0,
+          134.0,
+          11.200000000000015
         ],
         "min": [
-          -125.62394957983193,
-          101.1218487394958,
+          -120.0,
+          106.99999999999999,
           8.0
         ]
       },
       "center_of_mass": [
-        1.312373039690725,
-        114.99173271956596,
-        9.25
+        3.4585856671386423,
+        120.56253557113718,
+        9.571722094173353
       ],
       "closed": true,
       "density_g_cm3": 1.29,
-      "edges": 438,
+      "edges": 685,
       "face_types": {
-        "other": 63,
-        "plane": 101
+        "plane": 292
       },
-      "faces": 164,
+      "faces": 292,
       "kernel": {
-        "edges": 438,
-        "faces": 164,
+        "edges": 685,
+        "faces": 292,
         "shells": 9,
-        "vertices": 292
+        "vertices": 411
       },
-      "mass_g": 9.731011172067676,
+      "mass_g": 14.815186352790818,
       "material": "Default",
       "measured_by": "smlib",
       "name": "HeaderText",
       "notes": [],
-      "vertices": 292,
-      "volume_mm3": 7543.419513230757
+      "vertices": 411,
+      "volume_mm3": 11484.640583558772
     },
     {
-      "area_mm2": 12881.206235028267,
+      "area_mm2": 27801.08669510428,
       "bbox": {
         "max": [
-          156.0,
-          102.25000000000001,
-          9.200000000000001
+          157.0,
+          142.0,
+          27.9
         ],
         "min": [
-          -156.0,
-          -94.50000000000001,
-          8.0
+          -157.0,
+          -142.9,
+          4.1
         ]
       },
       "center_of_mass": [
-        9.149736713733061e-15,
-        -5.074750513219453,
-        8.524500747910691
+        5.148645509693288e-13,
+        -13.778839541083656,
+        11.357545090421521
       ],
       "closed": true,
       "density_g_cm3": 1.29,
-      "edges": 450,
+      "edges": 2508,
       "face_types": {
-        "cylinder": 32,
-        "plane": 146
+        "cylinder": 200,
+        "plane": 828
       },
-      "faces": 178,
+      "faces": 1028,
       "kernel": {
-        "edges": 528,
-        "faces": 204,
-        "shells": 14,
-        "vertices": 352
+        "edges": 2508,
+        "faces": 1028,
+        "shells": 78,
+        "vertices": 1636
       },
-      "mass_g": 6.206883195226485,
+      "mass_g": 15.579523758701054,
       "material": "Default",
       "measured_by": "smlib",
       "name": "Decor",
       "notes": [],
-      "vertices": 300,
-      "volume_mm3": 4811.5373606406865
+      "vertices": 1636,
+      "volume_mm3": 12077.150200543452
     }
   ],
   "body_count": 4,
@@ -197,29 +198,29 @@
     {
       "comment": "",
       "error": null,
-      "expression": "20 mm",
+      "expression": "17 mm",
       "model": false,
       "name": "frame_side_width",
       "unit": "mm",
-      "value": 20.0
+      "value": 17.0
     },
     {
       "comment": "",
       "error": null,
-      "expression": "15 mm",
+      "expression": "18 mm",
       "model": false,
       "name": "corner_chamfer",
       "unit": "mm",
-      "value": 15.0
+      "value": 18.0
     },
     {
       "comment": "",
       "error": null,
-      "expression": "4 mm",
+      "expression": "7 mm",
       "model": false,
       "name": "bottom_clearance",
       "unit": "mm",
-      "value": 4.0
+      "value": 7.0
     },
     {
       "comment": "",
@@ -242,38 +243,29 @@
     {
       "comment": "",
       "error": null,
-      "expression": "2.5 mm",
+      "expression": "3.2 mm",
       "model": false,
       "name": "text_extrusion",
       "unit": "mm",
-      "value": 2.5
+      "value": 3.2
     },
     {
       "comment": "",
       "error": null,
-      "expression": "2 mm",
+      "expression": "2.6 mm",
       "model": false,
       "name": "text_letter_spacing",
       "unit": "mm",
-      "value": 2.0
+      "value": 2.6
     },
     {
       "comment": "",
       "error": null,
-      "expression": "3 mm",
-      "model": false,
-      "name": "panel_top_gap",
-      "unit": "mm",
-      "value": 3.0
-    },
-    {
-      "comment": "",
-      "error": null,
-      "expression": "250 mm",
+      "expression": "242 mm",
       "model": false,
       "name": "panel_width",
       "unit": "mm",
-      "value": 250.0
+      "value": 242.0
     },
     {
       "comment": "",
@@ -323,11 +315,11 @@
     {
       "comment": "",
       "error": null,
-      "expression": "8 mm",
+      "expression": "4 mm",
       "model": false,
       "name": "panel_band_margin",
       "unit": "mm",
-      "value": 8.0
+      "value": 4.0
     },
     {
       "comment": "",
@@ -341,29 +333,29 @@
     {
       "comment": "",
       "error": null,
-      "expression": "16 mm",
+      "expression": "18 mm",
       "model": false,
       "name": "rail_height",
       "unit": "mm",
-      "value": 16.0
+      "value": 18.0
     },
     {
       "comment": "",
       "error": null,
-      "expression": "8 mm",
+      "expression": "12 mm",
       "model": false,
       "name": "rail_thickness",
       "unit": "mm",
-      "value": 8.0
+      "value": 12.0
     },
     {
       "comment": "",
       "error": null,
-      "expression": "48 mm",
+      "expression": "52 mm",
       "model": false,
       "name": "rail_spacing",
       "unit": "mm",
-      "value": 48.0
+      "value": 52.0
     },
     {
       "comment": "",
@@ -377,11 +369,11 @@
     {
       "comment": "",
       "error": null,
-      "expression": "10 mm",
+      "expression": "11 mm",
       "model": false,
       "name": "hook_width",
       "unit": "mm",
-      "value": 10.0
+      "value": 11.0
     },
     {
       "comment": "",
@@ -404,11 +396,11 @@
     {
       "comment": "",
       "error": null,
-      "expression": "22 mm",
+      "expression": "27 mm",
       "model": false,
       "name": "hook_drop",
       "unit": "mm",
-      "value": 22.0
+      "value": 27.0
     },
     {
       "comment": "",
@@ -422,11 +414,11 @@
     {
       "comment": "",
       "error": null,
-      "expression": "45 mm",
+      "expression": "36 mm",
       "model": false,
       "name": "hook_spacing",
       "unit": "mm",
-      "value": 45.0
+      "value": 36.0
     },
     {
       "comment": "",
@@ -440,83 +432,83 @@
     {
       "comment": "",
       "error": null,
-      "expression": "2 mm",
-      "model": false,
-      "name": "hook_tip_radius",
-      "unit": "mm",
-      "value": 2.0
-    },
-    {
-      "comment": "",
-      "error": null,
-      "expression": "5 mm",
-      "model": false,
-      "name": "mounting_hole_diameter",
-      "unit": "mm",
-      "value": 5.0
-    },
-    {
-      "comment": "",
-      "error": null,
-      "expression": "10 mm",
-      "model": false,
-      "name": "screw_head_recess_diameter",
-      "unit": "mm",
-      "value": 10.0
-    },
-    {
-      "comment": "",
-      "error": null,
       "expression": "3 mm",
       "model": false,
-      "name": "screw_head_recess_depth",
+      "name": "hook_tip_radius",
       "unit": "mm",
       "value": 3.0
     },
     {
       "comment": "",
       "error": null,
-      "expression": "15 mm",
+      "expression": "5.6 mm",
+      "model": false,
+      "name": "mounting_hole_diameter",
+      "unit": "mm",
+      "value": 5.6
+    },
+    {
+      "comment": "",
+      "error": null,
+      "expression": "11 mm",
+      "model": false,
+      "name": "screw_head_recess_diameter",
+      "unit": "mm",
+      "value": 11.0
+    },
+    {
+      "comment": "",
+      "error": null,
+      "expression": "3.6 mm",
+      "model": false,
+      "name": "screw_head_recess_depth",
+      "unit": "mm",
+      "value": 3.6
+    },
+    {
+      "comment": "",
+      "error": null,
+      "expression": "18 mm",
       "model": false,
       "name": "mounting_edge_distance",
       "unit": "mm",
-      "value": 15.0
+      "value": 18.0
     },
     {
       "comment": "",
       "error": null,
-      "expression": "1.5 mm",
+      "expression": "1.4 mm",
       "model": false,
       "name": "circuit_trace_width",
       "unit": "mm",
-      "value": 1.5
-    },
-    {
-      "comment": "",
-      "error": null,
-      "expression": "0.8 mm",
-      "model": false,
-      "name": "circuit_trace_height",
-      "unit": "mm",
-      "value": 0.8
-    },
-    {
-      "comment": "",
-      "error": null,
-      "expression": "3.5 mm",
-      "model": false,
-      "name": "circuit_terminal_diameter",
-      "unit": "mm",
-      "value": 3.5
+      "value": 1.4
     },
     {
       "comment": "",
       "error": null,
       "expression": "1.2 mm",
       "model": false,
-      "name": "accent_height",
+      "name": "circuit_trace_height",
       "unit": "mm",
       "value": 1.2
+    },
+    {
+      "comment": "",
+      "error": null,
+      "expression": "4.2 mm",
+      "model": false,
+      "name": "circuit_terminal_diameter",
+      "unit": "mm",
+      "value": 4.2
+    },
+    {
+      "comment": "",
+      "error": null,
+      "expression": "1.8 mm",
+      "model": false,
+      "name": "accent_height",
+      "unit": "mm",
+      "value": 1.8
     },
     {
       "comment": "",
@@ -548,11 +540,92 @@
     {
       "comment": "",
       "error": null,
-      "expression": "-rack_height/2 + frame_side_width + bottom_clearance + hook_drop + rail_height/2",
+      "expression": "6 mm",
+      "model": false,
+      "name": "opening_radius",
+      "unit": "mm",
+      "value": 6.0
+    },
+    {
+      "comment": "",
+      "error": null,
+      "expression": "1.6 mm",
+      "model": false,
+      "name": "edge_bevel",
+      "unit": "mm",
+      "value": 1.6
+    },
+    {
+      "comment": "",
+      "error": null,
+      "expression": "2.5 mm",
+      "model": false,
+      "name": "rail_bevel",
+      "unit": "mm",
+      "value": 2.5
+    },
+    {
+      "comment": "",
+      "error": null,
+      "expression": "2.4 mm",
+      "model": false,
+      "name": "armor_height",
+      "unit": "mm",
+      "value": 2.4
+    },
+    {
+      "comment": "",
+      "error": null,
+      "expression": "0.7 mm",
+      "model": false,
+      "name": "channel_depth",
+      "unit": "mm",
+      "value": 0.7
+    },
+    {
+      "comment": "",
+      "error": null,
+      "expression": "0.45 mm",
+      "model": false,
+      "name": "channel_margin",
+      "unit": "mm",
+      "value": 0.45
+    },
+    {
+      "comment": "",
+      "error": null,
+      "expression": "2.1 mm",
+      "model": false,
+      "name": "stripe_inset",
+      "unit": "mm",
+      "value": 2.1
+    },
+    {
+      "comment": "",
+      "error": null,
+      "expression": "0.8 mm",
+      "model": false,
+      "name": "stripe_depth",
+      "unit": "mm",
+      "value": 0.8
+    },
+    {
+      "comment": "",
+      "error": null,
+      "expression": "8 mm",
+      "model": false,
+      "name": "panel_gap",
+      "unit": "mm",
+      "value": 8.0
+    },
+    {
+      "comment": "",
+      "error": null,
+      "expression": "-rack_height/2 + hook_drop + rail_height/2",
       "model": false,
       "name": "rail_y_bottom",
       "unit": "mm",
-      "value": -91.0
+      "value": -109.0
     },
     {
       "comment": "",
@@ -561,16 +634,16 @@
       "model": false,
       "name": "rail_y_top",
       "unit": "mm",
-      "value": 5.0
+      "value": -5.0
     },
     {
       "comment": "",
       "error": null,
-      "expression": "rail_y_top + rail_height/2 + 4",
+      "expression": "rail_y_top + rail_height/2 + panel_gap + panel_band_margin",
       "model": false,
       "name": "panel_bottom",
       "unit": "mm",
-      "value": 17.0
+      "value": 16.0
     },
     {
       "comment": "",
@@ -579,7 +652,7 @@
       "model": false,
       "name": "panel_center_y",
       "unit": "mm",
-      "value": 49.5
+      "value": 48.5
     },
     {
       "comment": "",
@@ -588,7 +661,7 @@
       "model": false,
       "name": "panel_band_bottom",
       "unit": "mm",
-      "value": 9.0
+      "value": 12.0
     },
     {
       "comment": "",
@@ -597,7 +670,7 @@
       "model": false,
       "name": "panel_band_top",
       "unit": "mm",
-      "value": 90.0
+      "value": 85.0
     },
     {
       "comment": "",
@@ -606,7 +679,7 @@
       "model": false,
       "name": "hook_x0",
       "unit": "mm",
-      "value": -135.0
+      "value": -108.0
     },
     {
       "comment": "",
@@ -615,7 +688,7 @@
       "model": false,
       "name": "hook_top_y_bottom",
       "unit": "mm",
-      "value": -25.0
+      "value": -41.0
     },
     {
       "comment": "",
@@ -624,7 +697,7 @@
       "model": false,
       "name": "hook_bottom_y_bottom",
       "unit": "mm",
-      "value": -121.0
+      "value": -145.0
     },
     {
       "comment": "",
@@ -633,7 +706,7 @@
       "model": false,
       "name": "mount_hole_x",
       "unit": "mm",
-      "value": 145.0
+      "value": 142.0
     },
     {
       "comment": "",
@@ -642,16 +715,690 @@
       "model": false,
       "name": "mount_hole_y",
       "unit": "mm",
-      "value": 130.0
+      "value": 127.0
+    },
+    {
+      "comment": "",
+      "error": null,
+      "expression": "opening_radius",
+      "model": true,
+      "name": "d6",
+      "unit": "mm",
+      "value": 6.0
+    },
+    {
+      "comment": "",
+      "error": null,
+      "expression": "opening_radius",
+      "model": true,
+      "name": "d7",
+      "unit": "mm",
+      "value": 6.0
+    },
+    {
+      "comment": "",
+      "error": null,
+      "expression": "opening_radius",
+      "model": true,
+      "name": "d8",
+      "unit": "mm",
+      "value": 6.0
+    },
+    {
+      "comment": "",
+      "error": null,
+      "expression": "3.5",
+      "model": true,
+      "name": "d9",
+      "unit": "mm",
+      "value": 3.5
+    },
+    {
+      "comment": "",
+      "error": null,
+      "expression": "panel_corner_radius + panel_fit_clearance",
+      "model": true,
+      "name": "d40",
+      "unit": "mm",
+      "value": 5.25
+    },
+    {
+      "comment": "",
+      "error": null,
+      "expression": "panel_corner_radius",
+      "model": true,
+      "name": "d44",
+      "unit": "mm",
+      "value": 5.0
+    },
+    {
+      "comment": "",
+      "error": null,
+      "expression": "rack_width - 80",
+      "model": false,
+      "name": "header_text_width",
+      "unit": "mm",
+      "value": 240.0
+    },
+    {
+      "comment": "",
+      "error": null,
+      "expression": "11 mm",
+      "model": false,
+      "name": "header_text_top_margin",
+      "unit": "mm",
+      "value": 11.0
+    },
+    {
+      "comment": "",
+      "error": null,
+      "expression": "rack_height/2 - header_text_top_margin - text_height",
+      "model": false,
+      "name": "header_text_bottom_y",
+      "unit": "mm",
+      "value": 107.0
+    },
+    {
+      "comment": "",
+      "error": null,
+      "expression": "text_extrusion * 0.20",
+      "model": false,
+      "name": "header_text_chamfer",
+      "unit": "mm",
+      "value": 0.6400000000000001
+    },
+    {
+      "comment": "",
+      "error": null,
+      "expression": "hook_root_radius",
+      "model": true,
+      "name": "d51",
+      "unit": "mm",
+      "value": 4.0
+    },
+    {
+      "comment": "",
+      "error": null,
+      "expression": "hook_root_radius + hook_thickness",
+      "model": true,
+      "name": "d52",
+      "unit": "mm",
+      "value": 10.0
+    },
+    {
+      "comment": "",
+      "error": null,
+      "expression": "hook_tip_radius",
+      "model": true,
+      "name": "d53",
+      "unit": "mm",
+      "value": 3.0
+    },
+    {
+      "comment": "",
+      "error": null,
+      "expression": "hook_tip_radius + hook_thickness",
+      "model": true,
+      "name": "d54",
+      "unit": "mm",
+      "value": 9.0
+    },
+    {
+      "comment": "",
+      "error": null,
+      "expression": "hook_tip_radius",
+      "model": true,
+      "name": "d55",
+      "unit": "mm",
+      "value": 3.0
+    },
+    {
+      "comment": "",
+      "error": null,
+      "expression": "hook_tip_radius",
+      "model": true,
+      "name": "d56",
+      "unit": "mm",
+      "value": 3.0
+    },
+    {
+      "comment": "",
+      "error": null,
+      "expression": "hook_root_radius",
+      "model": true,
+      "name": "d57",
+      "unit": "mm",
+      "value": 4.0
+    },
+    {
+      "comment": "",
+      "error": null,
+      "expression": "hook_root_radius",
+      "model": true,
+      "name": "d58",
+      "unit": "mm",
+      "value": 4.0
+    },
+    {
+      "comment": "",
+      "error": null,
+      "expression": "hook_root_radius+stripe_inset",
+      "model": true,
+      "name": "d145",
+      "unit": "mm",
+      "value": 6.1
+    },
+    {
+      "comment": "",
+      "error": null,
+      "expression": "hook_root_radius+hook_thickness-stripe_inset",
+      "model": true,
+      "name": "d146",
+      "unit": "mm",
+      "value": 7.9
+    },
+    {
+      "comment": "",
+      "error": null,
+      "expression": "hook_tip_radius+stripe_inset",
+      "model": true,
+      "name": "d147",
+      "unit": "mm",
+      "value": 5.1
+    },
+    {
+      "comment": "",
+      "error": null,
+      "expression": "hook_tip_radius+hook_thickness-stripe_inset",
+      "model": true,
+      "name": "d148",
+      "unit": "mm",
+      "value": 6.9
+    },
+    {
+      "comment": "",
+      "error": null,
+      "expression": "hook_root_radius+stripe_inset",
+      "model": true,
+      "name": "d155",
+      "unit": "mm",
+      "value": 6.1
+    },
+    {
+      "comment": "",
+      "error": null,
+      "expression": "hook_root_radius+hook_thickness-stripe_inset",
+      "model": true,
+      "name": "d156",
+      "unit": "mm",
+      "value": 7.9
+    },
+    {
+      "comment": "",
+      "error": null,
+      "expression": "hook_tip_radius+stripe_inset",
+      "model": true,
+      "name": "d157",
+      "unit": "mm",
+      "value": 5.1
+    },
+    {
+      "comment": "",
+      "error": null,
+      "expression": "hook_tip_radius+hook_thickness-stripe_inset",
+      "model": true,
+      "name": "d158",
+      "unit": "mm",
+      "value": 6.9
     }
   ],
   "sketches": [
     {
-      "curves": 147,
-      "dof": 0,
+      "curves": 8,
+      "dof": 16,
+      "id": 1,
+      "name": "FramePlateProfile",
+      "profiles": 1,
+      "status": "solved",
+      "visible": false,
+      "wires_ok": true
+    },
+    {
+      "curves": 36,
+      "dof": 16,
+      "id": 5,
+      "name": "ThroughWindowsProfile",
+      "profiles": 4,
+      "status": "solved",
+      "visible": false,
+      "wires_ok": true
+    },
+    {
+      "curves": 16,
+      "dof": 32,
+      "id": 8,
+      "name": "Beam0Profile",
+      "profiles": 1,
+      "status": "solved",
+      "visible": false,
+      "wires_ok": true
+    },
+    {
+      "curves": 16,
+      "dof": 32,
       "id": 11,
+      "name": "Beam1Profile",
+      "profiles": 1,
+      "status": "solved",
+      "visible": false,
+      "wires_ok": true
+    },
+    {
+      "curves": 16,
+      "dof": 32,
+      "id": 14,
+      "name": "Beam2Profile",
+      "profiles": 1,
+      "status": "solved",
+      "visible": false,
+      "wires_ok": true
+    },
+    {
+      "curves": 9,
+      "dof": 18,
+      "id": 17,
+      "name": "ShoulderLeftProfile",
+      "profiles": 1,
+      "status": "solved",
+      "visible": false,
+      "wires_ok": true
+    },
+    {
+      "curves": 9,
+      "dof": 18,
+      "id": 20,
+      "name": "GuardLeftProfile",
+      "profiles": 1,
+      "status": "solved",
+      "visible": false,
+      "wires_ok": true
+    },
+    {
+      "curves": 9,
+      "dof": 18,
+      "id": 24,
+      "name": "ShoulderRightProfile",
+      "profiles": 1,
+      "status": "solved",
+      "visible": false,
+      "wires_ok": true
+    },
+    {
+      "curves": 9,
+      "dof": 18,
+      "id": 27,
+      "name": "GuardRightProfile",
+      "profiles": 1,
+      "status": "solved",
+      "visible": false,
+      "wires_ok": true
+    },
+    {
+      "curves": 9,
+      "dof": 4,
+      "id": 31,
+      "name": "DisplayPocketProfile",
+      "profiles": 1,
+      "status": "solved",
+      "visible": false,
+      "wires_ok": true
+    },
+    {
+      "curves": 9,
+      "dof": 4,
+      "id": 34,
+      "name": "PanelInsertProfile",
+      "profiles": 1,
+      "status": "solved",
+      "visible": false,
+      "wires_ok": true
+    },
+    {
+      "curves": 137,
+      "dof": 0,
+      "id": 37,
       "name": "HeaderTextSketch",
       "profiles": 12,
+      "status": "solved",
+      "visible": false,
+      "wires_ok": true
+    },
+    {
+      "curves": 17,
+      "dof": 2,
+      "id": 41,
+      "name": "HookProfileSketch",
+      "profiles": 1,
+      "status": "solved",
+      "visible": false,
+      "wires_ok": true
+    },
+    {
+      "curves": 8,
+      "dof": 16,
+      "id": 44,
+      "name": "DecorProfile",
+      "profiles": 1,
+      "status": "solved",
+      "visible": false,
+      "wires_ok": true
+    },
+    {
+      "curves": 2,
+      "dof": 4,
+      "id": 47,
+      "name": "RimSeatLProfile",
+      "profiles": 2,
+      "status": "solved",
+      "visible": false,
+      "wires_ok": true
+    },
+    {
+      "curves": 2,
+      "dof": 4,
+      "id": 49,
+      "name": "RimLProfile",
+      "profiles": 2,
+      "status": "solved",
+      "visible": false,
+      "wires_ok": true
+    },
+    {
+      "curves": 12,
+      "dof": 24,
+      "id": 51,
+      "name": "CrownLProfile",
+      "profiles": 1,
+      "status": "solved",
+      "visible": false,
+      "wires_ok": true
+    },
+    {
+      "curves": 4,
+      "dof": 8,
+      "id": 54,
+      "name": "WingLProfile",
+      "profiles": 1,
+      "status": "solved",
+      "visible": false,
+      "wires_ok": true
+    },
+    {
+      "curves": 4,
+      "dof": 8,
+      "id": 57,
+      "name": "FinL0Profile",
+      "profiles": 1,
+      "status": "solved",
+      "visible": false,
+      "wires_ok": true
+    },
+    {
+      "curves": 4,
+      "dof": 8,
+      "id": 60,
+      "name": "FinL1Profile",
+      "profiles": 1,
+      "status": "solved",
+      "visible": false,
+      "wires_ok": true
+    },
+    {
+      "curves": 4,
+      "dof": 8,
+      "id": 63,
+      "name": "FinL2Profile",
+      "profiles": 1,
+      "status": "solved",
+      "visible": false,
+      "wires_ok": true
+    },
+    {
+      "curves": 5,
+      "dof": 10,
+      "id": 66,
+      "name": "HeelLProfile",
+      "profiles": 1,
+      "status": "solved",
+      "visible": false,
+      "wires_ok": true
+    },
+    {
+      "curves": 4,
+      "dof": 8,
+      "id": 69,
+      "name": "SpineL1Profile",
+      "profiles": 1,
+      "status": "solved",
+      "visible": false,
+      "wires_ok": true
+    },
+    {
+      "curves": 4,
+      "dof": 8,
+      "id": 72,
+      "name": "SpineL2Profile",
+      "profiles": 1,
+      "status": "solved",
+      "visible": false,
+      "wires_ok": true
+    },
+    {
+      "curves": 2,
+      "dof": 4,
+      "id": 75,
+      "name": "RimSeatRProfile",
+      "profiles": 2,
+      "status": "solved",
+      "visible": false,
+      "wires_ok": true
+    },
+    {
+      "curves": 2,
+      "dof": 4,
+      "id": 77,
+      "name": "RimRProfile",
+      "profiles": 2,
+      "status": "solved",
+      "visible": false,
+      "wires_ok": true
+    },
+    {
+      "curves": 12,
+      "dof": 24,
+      "id": 79,
+      "name": "CrownRProfile",
+      "profiles": 1,
+      "status": "solved",
+      "visible": false,
+      "wires_ok": true
+    },
+    {
+      "curves": 4,
+      "dof": 8,
+      "id": 82,
+      "name": "WingRProfile",
+      "profiles": 1,
+      "status": "solved",
+      "visible": false,
+      "wires_ok": true
+    },
+    {
+      "curves": 4,
+      "dof": 8,
+      "id": 85,
+      "name": "FinR0Profile",
+      "profiles": 1,
+      "status": "solved",
+      "visible": false,
+      "wires_ok": true
+    },
+    {
+      "curves": 4,
+      "dof": 8,
+      "id": 88,
+      "name": "FinR1Profile",
+      "profiles": 1,
+      "status": "solved",
+      "visible": false,
+      "wires_ok": true
+    },
+    {
+      "curves": 4,
+      "dof": 8,
+      "id": 91,
+      "name": "FinR2Profile",
+      "profiles": 1,
+      "status": "solved",
+      "visible": false,
+      "wires_ok": true
+    },
+    {
+      "curves": 5,
+      "dof": 10,
+      "id": 94,
+      "name": "HeelRProfile",
+      "profiles": 1,
+      "status": "solved",
+      "visible": false,
+      "wires_ok": true
+    },
+    {
+      "curves": 4,
+      "dof": 8,
+      "id": 97,
+      "name": "SpineR1Profile",
+      "profiles": 1,
+      "status": "solved",
+      "visible": false,
+      "wires_ok": true
+    },
+    {
+      "curves": 4,
+      "dof": 8,
+      "id": 100,
+      "name": "SpineR2Profile",
+      "profiles": 1,
+      "status": "solved",
+      "visible": false,
+      "wires_ok": true
+    },
+    {
+      "curves": 6,
+      "dof": 12,
+      "id": 103,
+      "name": "RailShield0Profile",
+      "profiles": 1,
+      "status": "solved",
+      "visible": false,
+      "wires_ok": true
+    },
+    {
+      "curves": 6,
+      "dof": 12,
+      "id": 106,
+      "name": "RailShield1Profile",
+      "profiles": 1,
+      "status": "solved",
+      "visible": false,
+      "wires_ok": true
+    },
+    {
+      "curves": 6,
+      "dof": 12,
+      "id": 109,
+      "name": "RailShield2Profile",
+      "profiles": 1,
+      "status": "solved",
+      "visible": false,
+      "wires_ok": true
+    },
+    {
+      "curves": 44,
+      "dof": 96,
+      "id": 112,
+      "name": "HeaderBusChannelsProfile",
+      "profiles": 4,
+      "status": "solved",
+      "visible": false,
+      "wires_ok": true
+    },
+    {
+      "curves": 44,
+      "dof": 96,
+      "id": 114,
+      "name": "HeaderBusProfile",
+      "profiles": 4,
+      "status": "solved",
+      "visible": false,
+      "wires_ok": true
+    },
+    {
+      "curves": 32,
+      "dof": 72,
+      "id": 116,
+      "name": "PillarBusChannelsProfile",
+      "profiles": 4,
+      "status": "solved",
+      "visible": false,
+      "wires_ok": true
+    },
+    {
+      "curves": 32,
+      "dof": 72,
+      "id": 118,
+      "name": "PillarBusProfile",
+      "profiles": 4,
+      "status": "solved",
+      "visible": false,
+      "wires_ok": true
+    },
+    {
+      "curves": 72,
+      "dof": 156,
+      "id": 120,
+      "name": "RailBusChannelsProfile",
+      "profiles": 6,
+      "status": "solved",
+      "visible": false,
+      "wires_ok": true
+    },
+    {
+      "curves": 72,
+      "dof": 156,
+      "id": 122,
+      "name": "RailBusProfile",
+      "profiles": 6,
+      "status": "solved",
+      "visible": false,
+      "wires_ok": true
+    },
+    {
+      "curves": 12,
+      "dof": 0,
+      "id": 125,
+      "name": "LeftStripePath",
+      "profiles": 1,
+      "status": "solved",
+      "visible": false,
+      "wires_ok": true
+    },
+    {
+      "curves": 12,
+      "dof": 0,
+      "id": 128,
+      "name": "RightStripePath",
+      "profiles": 1,
       "status": "solved",
       "visible": false,
       "wires_ok": true
@@ -661,18 +1408,28 @@
     {
       "error": null,
       "id": 1,
-      "ms": 6.283491000000001,
-      "name": "FramePlate",
+      "ms": 0.329855,
+      "name": "FramePlateProfile",
       "rolled_back": false,
       "suppressed": false,
-      "type": "BoxFeature",
+      "type": "Sketch",
       "warning": null
     },
     {
       "error": null,
       "id": 2,
-      "ms": 35.553549,
-      "name": "FrameCornerChamfers",
+      "ms": 5.124118,
+      "name": "FramePlate",
+      "rolled_back": false,
+      "suppressed": false,
+      "type": "ExtrudeFeature",
+      "warning": null
+    },
+    {
+      "error": null,
+      "id": 3,
+      "ms": 29.585924,
+      "name": "PerimeterFacet",
       "rolled_back": false,
       "suppressed": false,
       "type": "ChamferFeature",
@@ -680,89 +1437,79 @@
     },
     {
       "error": null,
-      "id": 3,
-      "ms": 9.214032000000001,
-      "name": "OpeningBelowBottomRail",
-      "rolled_back": false,
-      "suppressed": false,
-      "type": "BoxFeature",
-      "warning": null
-    },
-    {
-      "error": null,
       "id": 4,
-      "ms": 10.552096,
-      "name": "OpeningBetweenRails1",
+      "ms": 34.617557,
+      "name": "RearEdgeBreak",
       "rolled_back": false,
       "suppressed": false,
-      "type": "BoxFeature",
+      "type": "ChamferFeature",
       "warning": null
     },
     {
       "error": null,
       "id": 5,
-      "ms": 12.818679,
-      "name": "OpeningBetweenRails2",
+      "ms": 0.5601809999999999,
+      "name": "ThroughWindowsProfile",
       "rolled_back": false,
       "suppressed": false,
-      "type": "BoxFeature",
+      "type": "Sketch",
       "warning": null
     },
     {
       "error": null,
       "id": 6,
-      "ms": 76.448054,
-      "name": "MountHoleLeft",
+      "ms": 91.26653,
+      "name": "ThroughWindows",
       "rolled_back": false,
       "suppressed": false,
-      "type": "HoleFeature",
+      "type": "ExtrudeFeature",
       "warning": null
     },
     {
       "error": null,
       "id": 7,
-      "ms": 84.55431800000001,
-      "name": "MountHoleRight",
+      "ms": 241.093121,
+      "name": "WindowBevels",
       "rolled_back": false,
       "suppressed": false,
-      "type": "HoleFeature",
+      "type": "ChamferFeature",
       "warning": null
     },
     {
       "error": null,
       "id": 8,
-      "ms": 19.17584,
-      "name": "DisplayPanelPocket",
+      "ms": 0.406719,
+      "name": "Beam0Profile",
       "rolled_back": false,
       "suppressed": false,
-      "type": "BoxFeature",
+      "type": "Sketch",
       "warning": null
     },
     {
       "error": null,
       "id": 9,
-      "ms": 3.297666,
-      "name": "DisplayPanelInsert",
+      "ms": 37.428978,
+      "name": "Beam0",
       "rolled_back": false,
       "suppressed": false,
-      "type": "BoxFeature",
+      "type": "ExtrudeFeature",
       "warning": null
     },
     {
       "error": null,
       "id": 10,
-      "ms": 16.066380000000002,
-      "name": "DisplayPanelCornerFillets",
+      "ms": 161.938594,
+      "name": "BeamFacet0",
       "rolled_back": false,
       "suppressed": false,
-      "type": "FilletFeature",
+      "type": "ChamferFeature",
       "warning": null
     },
     {
       "error": null,
       "id": 11,
-      "ms": 38.526289,
-      "name": "HeaderTextSketch",
+      "ms": 0.191453,
+      "name": "Beam1Profile",
       "rolled_back": false,
       "suppressed": false,
       "type": "Sketch",
@@ -771,8 +1518,8 @@
     {
       "error": null,
       "id": 12,
-      "ms": 248.09583800000001,
-      "name": "HeaderTextExtrusion",
+      "ms": 40.225291000000006,
+      "name": "Beam1",
       "rolled_back": false,
       "suppressed": false,
       "type": "ExtrudeFeature",
@@ -781,7 +1528,267 @@
     {
       "error": null,
       "id": 13,
-      "ms": 11.641099,
+      "ms": 184.652663,
+      "name": "BeamFacet1",
+      "rolled_back": false,
+      "suppressed": false,
+      "type": "ChamferFeature",
+      "warning": null
+    },
+    {
+      "error": null,
+      "id": 14,
+      "ms": 0.190851,
+      "name": "Beam2Profile",
+      "rolled_back": false,
+      "suppressed": false,
+      "type": "Sketch",
+      "warning": null
+    },
+    {
+      "error": null,
+      "id": 15,
+      "ms": 44.192779,
+      "name": "Beam2",
+      "rolled_back": false,
+      "suppressed": false,
+      "type": "ExtrudeFeature",
+      "warning": null
+    },
+    {
+      "error": null,
+      "id": 16,
+      "ms": 220.661092,
+      "name": "BeamFacet2",
+      "rolled_back": false,
+      "suppressed": false,
+      "type": "ChamferFeature",
+      "warning": null
+    },
+    {
+      "error": null,
+      "id": 17,
+      "ms": 0.170122,
+      "name": "ShoulderLeftProfile",
+      "rolled_back": false,
+      "suppressed": false,
+      "type": "Sketch",
+      "warning": null
+    },
+    {
+      "error": null,
+      "id": 18,
+      "ms": 40.798085,
+      "name": "ShoulderLeft",
+      "rolled_back": false,
+      "suppressed": false,
+      "type": "ExtrudeFeature",
+      "warning": null
+    },
+    {
+      "error": null,
+      "id": 19,
+      "ms": 196.783942,
+      "name": "ShoulderLeftFacet",
+      "rolled_back": false,
+      "suppressed": false,
+      "type": "ChamferFeature",
+      "warning": null
+    },
+    {
+      "error": null,
+      "id": 20,
+      "ms": 0.159963,
+      "name": "GuardLeftProfile",
+      "rolled_back": false,
+      "suppressed": false,
+      "type": "Sketch",
+      "warning": null
+    },
+    {
+      "error": null,
+      "id": 21,
+      "ms": 51.282357,
+      "name": "GuardLeft",
+      "rolled_back": false,
+      "suppressed": false,
+      "type": "ExtrudeFeature",
+      "warning": null
+    },
+    {
+      "error": null,
+      "id": 22,
+      "ms": 223.86221,
+      "name": "GuardLeftFacet",
+      "rolled_back": false,
+      "suppressed": false,
+      "type": "ChamferFeature",
+      "warning": null
+    },
+    {
+      "error": null,
+      "id": 23,
+      "ms": 168.882766,
+      "name": "RecessLeft",
+      "rolled_back": false,
+      "suppressed": false,
+      "type": "HoleFeature",
+      "warning": null
+    },
+    {
+      "error": null,
+      "id": 24,
+      "ms": 0.19869599999999998,
+      "name": "ShoulderRightProfile",
+      "rolled_back": false,
+      "suppressed": false,
+      "type": "Sketch",
+      "warning": null
+    },
+    {
+      "error": null,
+      "id": 25,
+      "ms": 51.581914,
+      "name": "ShoulderRight",
+      "rolled_back": false,
+      "suppressed": false,
+      "type": "ExtrudeFeature",
+      "warning": null
+    },
+    {
+      "error": null,
+      "id": 26,
+      "ms": 254.80363,
+      "name": "ShoulderRightFacet",
+      "rolled_back": false,
+      "suppressed": false,
+      "type": "ChamferFeature",
+      "warning": null
+    },
+    {
+      "error": null,
+      "id": 27,
+      "ms": 0.33517399999999997,
+      "name": "GuardRightProfile",
+      "rolled_back": false,
+      "suppressed": false,
+      "type": "Sketch",
+      "warning": null
+    },
+    {
+      "error": null,
+      "id": 28,
+      "ms": 60.625037999999996,
+      "name": "GuardRight",
+      "rolled_back": false,
+      "suppressed": false,
+      "type": "ExtrudeFeature",
+      "warning": null
+    },
+    {
+      "error": null,
+      "id": 29,
+      "ms": 259.935492,
+      "name": "GuardRightFacet",
+      "rolled_back": false,
+      "suppressed": false,
+      "type": "ChamferFeature",
+      "warning": null
+    },
+    {
+      "error": null,
+      "id": 30,
+      "ms": 195.056744,
+      "name": "RecessRight",
+      "rolled_back": false,
+      "suppressed": false,
+      "type": "HoleFeature",
+      "warning": null
+    },
+    {
+      "error": null,
+      "id": 31,
+      "ms": 0.24482399999999999,
+      "name": "DisplayPocketProfile",
+      "rolled_back": false,
+      "suppressed": false,
+      "type": "Sketch",
+      "warning": null
+    },
+    {
+      "error": null,
+      "id": 32,
+      "ms": 87.14184399999999,
+      "name": "DisplayPocket",
+      "rolled_back": false,
+      "suppressed": false,
+      "type": "ExtrudeFeature",
+      "warning": null
+    },
+    {
+      "error": null,
+      "id": 33,
+      "ms": 339.725322,
+      "name": "DisplayReveal",
+      "rolled_back": false,
+      "suppressed": false,
+      "type": "ChamferFeature",
+      "warning": null
+    },
+    {
+      "error": null,
+      "id": 34,
+      "ms": 0.296521,
+      "name": "PanelInsertProfile",
+      "rolled_back": false,
+      "suppressed": false,
+      "type": "Sketch",
+      "warning": null
+    },
+    {
+      "error": null,
+      "id": 35,
+      "ms": 9.510299999999999,
+      "name": "PanelInsert",
+      "rolled_back": false,
+      "suppressed": false,
+      "type": "ExtrudeFeature",
+      "warning": null
+    },
+    {
+      "error": null,
+      "id": 36,
+      "ms": 63.329235999999995,
+      "name": "InsertBevel",
+      "rolled_back": false,
+      "suppressed": false,
+      "type": "ChamferFeature",
+      "warning": null
+    },
+    {
+      "error": null,
+      "id": 37,
+      "ms": 0.9982789999999999,
+      "name": "HeaderTextSketch",
+      "rolled_back": false,
+      "suppressed": false,
+      "type": "Sketch",
+      "warning": null
+    },
+    {
+      "error": null,
+      "id": 38,
+      "ms": 56.562891,
+      "name": "HeaderTextExtrusion",
+      "rolled_back": false,
+      "suppressed": false,
+      "type": "ExtrudeFeature",
+      "warning": null
+    },
+    {
+      "error": null,
+      "id": 39,
+      "ms": 3.701716,
       "name": "JoinHeaderLetters",
       "rolled_back": false,
       "suppressed": false,
@@ -790,38 +1797,38 @@
     },
     {
       "error": null,
-      "id": 14,
-      "ms": 19.139972,
-      "name": "HookStem",
+      "id": 40,
+      "ms": 746.232977,
+      "name": "HeaderFrontChamfer",
       "rolled_back": false,
       "suppressed": false,
-      "type": "BoxFeature",
+      "type": "ChamferFeature",
       "warning": null
     },
     {
       "error": null,
-      "id": 15,
-      "ms": 28.512072,
-      "name": "HookShelf",
+      "id": 41,
+      "ms": 0.807979,
+      "name": "HookProfileSketch",
       "rolled_back": false,
       "suppressed": false,
-      "type": "BoxFeature",
+      "type": "Sketch",
       "warning": null
     },
     {
       "error": null,
-      "id": 16,
-      "ms": 25.60191,
-      "name": "HookRetentionLip",
+      "id": 42,
+      "ms": 91.922712,
+      "name": "HookProfile",
       "rolled_back": false,
       "suppressed": false,
-      "type": "BoxFeature",
+      "type": "ExtrudeFeature",
       "warning": null
     },
     {
       "error": null,
-      "id": 17,
-      "ms": 1372.33006,
+      "id": 43,
+      "ms": 1215.279602,
       "name": "MedalHookPattern",
       "rolled_back": false,
       "suppressed": false,
@@ -830,399 +1837,129 @@
     },
     {
       "error": null,
-      "id": 18,
-      "ms": 4.1522440000000005,
-      "name": "SideAccentLeftMain",
-      "rolled_back": false,
-      "suppressed": false,
-      "type": "BoxFeature",
-      "warning": null
-    },
-    {
-      "error": null,
-      "id": 19,
-      "ms": 15.495699,
-      "name": "SideAccentLeftUpper",
-      "rolled_back": false,
-      "suppressed": false,
-      "type": "BoxFeature",
-      "warning": null
-    },
-    {
-      "error": null,
-      "id": 20,
-      "ms": 24.263535,
-      "name": "SideAccentLeftLower",
-      "rolled_back": false,
-      "suppressed": false,
-      "type": "BoxFeature",
-      "warning": null
-    },
-    {
-      "error": null,
-      "id": 21,
-      "ms": 2.356383,
-      "name": "SideAccentRightMain",
-      "rolled_back": false,
-      "suppressed": false,
-      "type": "BoxFeature",
-      "warning": null
-    },
-    {
-      "error": null,
-      "id": 22,
-      "ms": 15.666272,
-      "name": "SideAccentRightUpper",
-      "rolled_back": false,
-      "suppressed": false,
-      "type": "BoxFeature",
-      "warning": null
-    },
-    {
-      "error": null,
-      "id": 23,
-      "ms": 19.003683,
-      "name": "SideAccentRightLower",
-      "rolled_back": false,
-      "suppressed": false,
-      "type": "BoxFeature",
-      "warning": null
-    },
-    {
-      "error": null,
-      "id": 24,
-      "ms": 3.7983040000000003,
-      "name": "HeaderTraceLeftHorizontal",
-      "rolled_back": false,
-      "suppressed": false,
-      "type": "BoxFeature",
-      "warning": null
-    },
-    {
-      "error": null,
-      "id": 25,
-      "ms": 13.552238,
-      "name": "HeaderTraceLeftOuterRiser",
-      "rolled_back": false,
-      "suppressed": false,
-      "type": "BoxFeature",
-      "warning": null
-    },
-    {
-      "error": null,
-      "id": 26,
-      "ms": 16.720509,
-      "name": "HeaderTraceLeftInnerRiser",
-      "rolled_back": false,
-      "suppressed": false,
-      "type": "BoxFeature",
-      "warning": null
-    },
-    {
-      "error": null,
-      "id": 27,
-      "ms": 28.16762,
-      "name": "HeaderTraceLeftNodeOuter",
-      "rolled_back": false,
-      "suppressed": false,
-      "type": "CylinderFeature",
-      "warning": null
-    },
-    {
-      "error": null,
-      "id": 28,
-      "ms": 27.403872999999997,
-      "name": "HeaderTraceLeftNodeInner",
-      "rolled_back": false,
-      "suppressed": false,
-      "type": "CylinderFeature",
-      "warning": null
-    },
-    {
-      "error": null,
-      "id": 29,
-      "ms": 44.337326000000004,
-      "name": "HeaderTraceLeftNodeCentre",
-      "rolled_back": false,
-      "suppressed": false,
-      "type": "CylinderFeature",
-      "warning": null
-    },
-    {
-      "error": null,
-      "id": 30,
-      "ms": 3.483778,
-      "name": "HeaderTraceRightHorizontal",
-      "rolled_back": false,
-      "suppressed": false,
-      "type": "BoxFeature",
-      "warning": null
-    },
-    {
-      "error": null,
-      "id": 31,
-      "ms": 13.041321,
-      "name": "HeaderTraceRightOuterRiser",
-      "rolled_back": false,
-      "suppressed": false,
-      "type": "BoxFeature",
-      "warning": null
-    },
-    {
-      "error": null,
-      "id": 32,
-      "ms": 13.48446,
-      "name": "HeaderTraceRightInnerRiser",
-      "rolled_back": false,
-      "suppressed": false,
-      "type": "BoxFeature",
-      "warning": null
-    },
-    {
-      "error": null,
-      "id": 33,
-      "ms": 22.858264,
-      "name": "HeaderTraceRightNodeOuter",
-      "rolled_back": false,
-      "suppressed": false,
-      "type": "CylinderFeature",
-      "warning": null
-    },
-    {
-      "error": null,
-      "id": 34,
-      "ms": 30.719012,
-      "name": "HeaderTraceRightNodeInner",
-      "rolled_back": false,
-      "suppressed": false,
-      "type": "CylinderFeature",
-      "warning": null
-    },
-    {
-      "error": null,
-      "id": 35,
-      "ms": 42.110569,
-      "name": "HeaderTraceRightNodeCentre",
-      "rolled_back": false,
-      "suppressed": false,
-      "type": "CylinderFeature",
-      "warning": null
-    },
-    {
-      "error": null,
-      "id": 36,
-      "ms": 2.7310630000000002,
-      "name": "PillarTraceLeftVertical",
-      "rolled_back": false,
-      "suppressed": false,
-      "type": "BoxFeature",
-      "warning": null
-    },
-    {
-      "error": null,
-      "id": 37,
-      "ms": 11.030381,
-      "name": "PillarTraceLeftBranch1",
-      "rolled_back": false,
-      "suppressed": false,
-      "type": "BoxFeature",
-      "warning": null
-    },
-    {
-      "error": null,
-      "id": 38,
-      "ms": 24.398591,
-      "name": "PillarTraceLeftNode1",
-      "rolled_back": false,
-      "suppressed": false,
-      "type": "CylinderFeature",
-      "warning": null
-    },
-    {
-      "error": null,
-      "id": 39,
-      "ms": 17.365681000000002,
-      "name": "PillarTraceLeftBranch2",
-      "rolled_back": false,
-      "suppressed": false,
-      "type": "BoxFeature",
-      "warning": null
-    },
-    {
-      "error": null,
-      "id": 40,
-      "ms": 32.273405999999994,
-      "name": "PillarTraceLeftNode2",
-      "rolled_back": false,
-      "suppressed": false,
-      "type": "CylinderFeature",
-      "warning": null
-    },
-    {
-      "error": null,
-      "id": 41,
-      "ms": 4.573672,
-      "name": "PillarTraceRightVertical",
-      "rolled_back": false,
-      "suppressed": false,
-      "type": "BoxFeature",
-      "warning": null
-    },
-    {
-      "error": null,
-      "id": 42,
-      "ms": 10.377365,
-      "name": "PillarTraceRightBranch1",
-      "rolled_back": false,
-      "suppressed": false,
-      "type": "BoxFeature",
-      "warning": null
-    },
-    {
-      "error": null,
-      "id": 43,
-      "ms": 25.166325,
-      "name": "PillarTraceRightNode1",
-      "rolled_back": false,
-      "suppressed": false,
-      "type": "CylinderFeature",
-      "warning": null
-    },
-    {
-      "error": null,
       "id": 44,
-      "ms": 17.488223,
-      "name": "PillarTraceRightBranch2",
+      "ms": 0.35789699999999997,
+      "name": "DecorProfile",
       "rolled_back": false,
       "suppressed": false,
-      "type": "BoxFeature",
+      "type": "Sketch",
       "warning": null
     },
     {
       "error": null,
       "id": 45,
-      "ms": 31.969682,
-      "name": "PillarTraceRightNode2",
+      "ms": 5.995006,
+      "name": "Decor",
       "rolled_back": false,
       "suppressed": false,
-      "type": "CylinderFeature",
+      "type": "ExtrudeFeature",
       "warning": null
     },
     {
       "error": null,
       "id": 46,
-      "ms": 4.013682,
-      "name": "PanelBorderBottom",
+      "ms": 44.146782,
+      "name": "DecorFacet",
       "rolled_back": false,
       "suppressed": false,
-      "type": "BoxFeature",
+      "type": "ChamferFeature",
       "warning": null
     },
     {
       "error": null,
       "id": 47,
-      "ms": 12.595867,
-      "name": "PanelBorderVerticalLeft",
+      "ms": 0.220647,
+      "name": "RimSeatLProfile",
       "rolled_back": false,
       "suppressed": false,
-      "type": "BoxFeature",
+      "type": "Sketch",
       "warning": null
     },
     {
       "error": null,
       "id": 48,
-      "ms": 12.292503,
-      "name": "PanelBorderVerticalRight",
+      "ms": 268.242403,
+      "name": "RimSeatL",
       "rolled_back": false,
       "suppressed": false,
-      "type": "BoxFeature",
+      "type": "ExtrudeFeature",
       "warning": null
     },
     {
       "error": null,
       "id": 49,
-      "ms": 19.827975000000002,
-      "name": "PanelBorderTop",
+      "ms": 0.14824099999999998,
+      "name": "RimLProfile",
       "rolled_back": false,
       "suppressed": false,
-      "type": "BoxFeature",
+      "type": "Sketch",
       "warning": null
     },
     {
       "error": null,
       "id": 50,
-      "ms": 43.099712,
-      "name": "PanelBorderNodeBottomLeft",
+      "ms": 6.124261,
+      "name": "RimL",
       "rolled_back": false,
       "suppressed": false,
-      "type": "CylinderFeature",
+      "type": "ExtrudeFeature",
       "warning": null
     },
     {
       "error": null,
       "id": 51,
-      "ms": 52.209877,
-      "name": "PanelBorderNodeTopLeft",
+      "ms": 0.255083,
+      "name": "CrownLProfile",
       "rolled_back": false,
       "suppressed": false,
-      "type": "CylinderFeature",
+      "type": "Sketch",
       "warning": null
     },
     {
       "error": null,
       "id": 52,
-      "ms": 84.400747,
-      "name": "PanelBorderNodeBottomRight",
+      "ms": 5.448472000000001,
+      "name": "CrownL",
       "rolled_back": false,
       "suppressed": false,
-      "type": "CylinderFeature",
+      "type": "ExtrudeFeature",
       "warning": null
     },
     {
       "error": null,
       "id": 53,
-      "ms": 62.787369999999996,
-      "name": "PanelBorderNodeTopRight",
+      "ms": 54.429182,
+      "name": "CrownLFacet",
       "rolled_back": false,
       "suppressed": false,
-      "type": "CylinderFeature",
+      "type": "ChamferFeature",
       "warning": null
     },
     {
       "error": null,
       "id": 54,
-      "ms": 3.304759,
-      "name": "RailHex1Box",
+      "ms": 0.246416,
+      "name": "WingLProfile",
       "rolled_back": false,
       "suppressed": false,
-      "type": "BoxFeature",
+      "type": "Sketch",
       "warning": null
     },
     {
       "error": null,
       "id": 55,
-      "ms": 42.268548,
-      "name": "RailHex1Chamfer",
+      "ms": 3.245312,
+      "name": "WingL",
       "rolled_back": false,
       "suppressed": false,
-      "type": "ChamferFeature",
+      "type": "ExtrudeFeature",
       "warning": null
     },
     {
       "error": null,
       "id": 56,
-      "ms": 3.435176,
-      "name": "RailHex2Box",
-      "rolled_back": false,
-      "suppressed": false,
-      "type": "BoxFeature",
-      "warning": null
-    },
-    {
-      "error": null,
-      "id": 57,
-      "ms": 39.550179,
-      "name": "RailHex2Chamfer",
+      "ms": 16.579248,
+      "name": "WingLFacet",
       "rolled_back": false,
       "suppressed": false,
       "type": "ChamferFeature",
@@ -1230,19 +1967,29 @@
     },
     {
       "error": null,
-      "id": 58,
-      "ms": 3.247351,
-      "name": "RailHex3Box",
+      "id": 57,
+      "ms": 0.267497,
+      "name": "FinL0Profile",
       "rolled_back": false,
       "suppressed": false,
-      "type": "BoxFeature",
+      "type": "Sketch",
+      "warning": null
+    },
+    {
+      "error": null,
+      "id": 58,
+      "ms": 2.657469,
+      "name": "FinL0",
+      "rolled_back": false,
+      "suppressed": false,
+      "type": "ExtrudeFeature",
       "warning": null
     },
     {
       "error": null,
       "id": 59,
-      "ms": 39.142776999999995,
-      "name": "RailHex3Chamfer",
+      "ms": 16.765829999999998,
+      "name": "FinL0Facet",
       "rolled_back": false,
       "suppressed": false,
       "type": "ChamferFeature",
@@ -1251,201 +1998,721 @@
     {
       "error": null,
       "id": 60,
-      "ms": 3.248683,
-      "name": "RailTrace1LLine",
+      "ms": 0.186142,
+      "name": "FinL1Profile",
       "rolled_back": false,
       "suppressed": false,
-      "type": "BoxFeature",
+      "type": "Sketch",
       "warning": null
     },
     {
       "error": null,
       "id": 61,
-      "ms": 18.130069,
-      "name": "RailTrace1LNodeOuter",
+      "ms": 2.799478,
+      "name": "FinL1",
       "rolled_back": false,
       "suppressed": false,
-      "type": "CylinderFeature",
+      "type": "ExtrudeFeature",
       "warning": null
     },
     {
       "error": null,
       "id": 62,
-      "ms": 23.599768,
-      "name": "RailTrace1LNodeInner",
+      "ms": 20.837777,
+      "name": "FinL1Facet",
       "rolled_back": false,
       "suppressed": false,
-      "type": "CylinderFeature",
+      "type": "ChamferFeature",
       "warning": null
     },
     {
       "error": null,
       "id": 63,
-      "ms": 3.47384,
-      "name": "RailTrace1RLine",
+      "ms": 0.23532499999999998,
+      "name": "FinL2Profile",
       "rolled_back": false,
       "suppressed": false,
-      "type": "BoxFeature",
+      "type": "Sketch",
       "warning": null
     },
     {
       "error": null,
       "id": 64,
-      "ms": 29.381017999999997,
-      "name": "RailTrace1RNodeOuter",
+      "ms": 3.1090139999999997,
+      "name": "FinL2",
       "rolled_back": false,
       "suppressed": false,
-      "type": "CylinderFeature",
+      "type": "ExtrudeFeature",
       "warning": null
     },
     {
       "error": null,
       "id": 65,
-      "ms": 33.95951,
-      "name": "RailTrace1RNodeInner",
+      "ms": 17.650835999999998,
+      "name": "FinL2Facet",
       "rolled_back": false,
       "suppressed": false,
-      "type": "CylinderFeature",
+      "type": "ChamferFeature",
       "warning": null
     },
     {
       "error": null,
       "id": 66,
-      "ms": 3.462377,
-      "name": "RailTrace2LLine",
+      "ms": 0.223523,
+      "name": "HeelLProfile",
       "rolled_back": false,
       "suppressed": false,
-      "type": "BoxFeature",
+      "type": "Sketch",
       "warning": null
     },
     {
       "error": null,
       "id": 67,
-      "ms": 24.773622,
-      "name": "RailTrace2LNodeOuter",
+      "ms": 3.22816,
+      "name": "HeelL",
       "rolled_back": false,
       "suppressed": false,
-      "type": "CylinderFeature",
+      "type": "ExtrudeFeature",
       "warning": null
     },
     {
       "error": null,
       "id": 68,
-      "ms": 22.171443,
-      "name": "RailTrace2LNodeInner",
+      "ms": 23.601869,
+      "name": "HeelLFacet",
       "rolled_back": false,
       "suppressed": false,
-      "type": "CylinderFeature",
+      "type": "ChamferFeature",
       "warning": null
     },
     {
       "error": null,
       "id": 69,
-      "ms": 2.959045,
-      "name": "RailTrace2RLine",
+      "ms": 0.225777,
+      "name": "SpineL1Profile",
       "rolled_back": false,
       "suppressed": false,
-      "type": "BoxFeature",
+      "type": "Sketch",
       "warning": null
     },
     {
       "error": null,
       "id": 70,
-      "ms": 33.331691,
-      "name": "RailTrace2RNodeOuter",
+      "ms": 2.751147,
+      "name": "SpineL1",
       "rolled_back": false,
       "suppressed": false,
-      "type": "CylinderFeature",
+      "type": "ExtrudeFeature",
       "warning": null
     },
     {
       "error": null,
       "id": 71,
-      "ms": 26.127816000000003,
-      "name": "RailTrace2RNodeInner",
+      "ms": 17.481655,
+      "name": "SpineL1Facet",
       "rolled_back": false,
       "suppressed": false,
-      "type": "CylinderFeature",
+      "type": "ChamferFeature",
       "warning": null
     },
     {
       "error": null,
       "id": 72,
-      "ms": 4.952911,
-      "name": "RailTrace3LLine",
+      "ms": 0.217843,
+      "name": "SpineL2Profile",
       "rolled_back": false,
       "suppressed": false,
-      "type": "BoxFeature",
+      "type": "Sketch",
       "warning": null
     },
     {
       "error": null,
       "id": 73,
-      "ms": 33.674800999999995,
-      "name": "RailTrace3LNodeOuter",
+      "ms": 3.526264,
+      "name": "SpineL2",
       "rolled_back": false,
       "suppressed": false,
-      "type": "CylinderFeature",
+      "type": "ExtrudeFeature",
       "warning": null
     },
     {
       "error": null,
       "id": 74,
-      "ms": 21.159186,
-      "name": "RailTrace3LNodeInner",
+      "ms": 19.311188,
+      "name": "SpineL2Facet",
       "rolled_back": false,
       "suppressed": false,
-      "type": "CylinderFeature",
+      "type": "ChamferFeature",
       "warning": null
     },
     {
       "error": null,
       "id": 75,
-      "ms": 3.3714359999999997,
-      "name": "RailTrace3RLine",
+      "ms": 0.16377899999999998,
+      "name": "RimSeatRProfile",
       "rolled_back": false,
       "suppressed": false,
-      "type": "BoxFeature",
+      "type": "Sketch",
       "warning": null
     },
     {
       "error": null,
       "id": 76,
-      "ms": 30.257388,
-      "name": "RailTrace3RNodeOuter",
+      "ms": 234.076351,
+      "name": "RimSeatR",
       "rolled_back": false,
       "suppressed": false,
-      "type": "CylinderFeature",
+      "type": "ExtrudeFeature",
       "warning": null
     },
     {
       "error": null,
       "id": 77,
-      "ms": 28.016043,
-      "name": "RailTrace3RNodeInner",
+      "ms": 0.195651,
+      "name": "RimRProfile",
       "rolled_back": false,
       "suppressed": false,
-      "type": "CylinderFeature",
+      "type": "Sketch",
       "warning": null
     },
     {
       "error": null,
       "id": 78,
-      "ms": 333.722286,
+      "ms": 6.682768,
+      "name": "RimR",
+      "rolled_back": false,
+      "suppressed": false,
+      "type": "ExtrudeFeature",
+      "warning": null
+    },
+    {
+      "error": null,
+      "id": 79,
+      "ms": 0.311169,
+      "name": "CrownRProfile",
+      "rolled_back": false,
+      "suppressed": false,
+      "type": "Sketch",
+      "warning": null
+    },
+    {
+      "error": null,
+      "id": 80,
+      "ms": 5.006375,
+      "name": "CrownR",
+      "rolled_back": false,
+      "suppressed": false,
+      "type": "ExtrudeFeature",
+      "warning": null
+    },
+    {
+      "error": null,
+      "id": 81,
+      "ms": 48.19811,
+      "name": "CrownRFacet",
+      "rolled_back": false,
+      "suppressed": false,
+      "type": "ChamferFeature",
+      "warning": null
+    },
+    {
+      "error": null,
+      "id": 82,
+      "ms": 0.192554,
+      "name": "WingRProfile",
+      "rolled_back": false,
+      "suppressed": false,
+      "type": "Sketch",
+      "warning": null
+    },
+    {
+      "error": null,
+      "id": 83,
+      "ms": 2.725088,
+      "name": "WingR",
+      "rolled_back": false,
+      "suppressed": false,
+      "type": "ExtrudeFeature",
+      "warning": null
+    },
+    {
+      "error": null,
+      "id": 84,
+      "ms": 19.199657,
+      "name": "WingRFacet",
+      "rolled_back": false,
+      "suppressed": false,
+      "type": "ChamferFeature",
+      "warning": null
+    },
+    {
+      "error": null,
+      "id": 85,
+      "ms": 0.19300599999999998,
+      "name": "FinR0Profile",
+      "rolled_back": false,
+      "suppressed": false,
+      "type": "Sketch",
+      "warning": null
+    },
+    {
+      "error": null,
+      "id": 86,
+      "ms": 3.9134260000000003,
+      "name": "FinR0",
+      "rolled_back": false,
+      "suppressed": false,
+      "type": "ExtrudeFeature",
+      "warning": null
+    },
+    {
+      "error": null,
+      "id": 87,
+      "ms": 16.942134,
+      "name": "FinR0Facet",
+      "rolled_back": false,
+      "suppressed": false,
+      "type": "ChamferFeature",
+      "warning": null
+    },
+    {
+      "error": null,
+      "id": 88,
+      "ms": 0.224725,
+      "name": "FinR1Profile",
+      "rolled_back": false,
+      "suppressed": false,
+      "type": "Sketch",
+      "warning": null
+    },
+    {
+      "error": null,
+      "id": 89,
+      "ms": 2.637842,
+      "name": "FinR1",
+      "rolled_back": false,
+      "suppressed": false,
+      "type": "ExtrudeFeature",
+      "warning": null
+    },
+    {
+      "error": null,
+      "id": 90,
+      "ms": 18.453785,
+      "name": "FinR1Facet",
+      "rolled_back": false,
+      "suppressed": false,
+      "type": "ChamferFeature",
+      "warning": null
+    },
+    {
+      "error": null,
+      "id": 91,
+      "ms": 0.295108,
+      "name": "FinR2Profile",
+      "rolled_back": false,
+      "suppressed": false,
+      "type": "Sketch",
+      "warning": null
+    },
+    {
+      "error": null,
+      "id": 92,
+      "ms": 2.642852,
+      "name": "FinR2",
+      "rolled_back": false,
+      "suppressed": false,
+      "type": "ExtrudeFeature",
+      "warning": null
+    },
+    {
+      "error": null,
+      "id": 93,
+      "ms": 18.198773000000003,
+      "name": "FinR2Facet",
+      "rolled_back": false,
+      "suppressed": false,
+      "type": "ChamferFeature",
+      "warning": null
+    },
+    {
+      "error": null,
+      "id": 94,
+      "ms": 0.29756299999999997,
+      "name": "HeelRProfile",
+      "rolled_back": false,
+      "suppressed": false,
+      "type": "Sketch",
+      "warning": null
+    },
+    {
+      "error": null,
+      "id": 95,
+      "ms": 3.295938,
+      "name": "HeelR",
+      "rolled_back": false,
+      "suppressed": false,
+      "type": "ExtrudeFeature",
+      "warning": null
+    },
+    {
+      "error": null,
+      "id": 96,
+      "ms": 22.201988999999998,
+      "name": "HeelRFacet",
+      "rolled_back": false,
+      "suppressed": false,
+      "type": "ChamferFeature",
+      "warning": null
+    },
+    {
+      "error": null,
+      "id": 97,
+      "ms": 0.21152,
+      "name": "SpineR1Profile",
+      "rolled_back": false,
+      "suppressed": false,
+      "type": "Sketch",
+      "warning": null
+    },
+    {
+      "error": null,
+      "id": 98,
+      "ms": 4.112163000000001,
+      "name": "SpineR1",
+      "rolled_back": false,
+      "suppressed": false,
+      "type": "ExtrudeFeature",
+      "warning": null
+    },
+    {
+      "error": null,
+      "id": 99,
+      "ms": 18.162634,
+      "name": "SpineR1Facet",
+      "rolled_back": false,
+      "suppressed": false,
+      "type": "ChamferFeature",
+      "warning": null
+    },
+    {
+      "error": null,
+      "id": 100,
+      "ms": 0.21733200000000003,
+      "name": "SpineR2Profile",
+      "rolled_back": false,
+      "suppressed": false,
+      "type": "Sketch",
+      "warning": null
+    },
+    {
+      "error": null,
+      "id": 101,
+      "ms": 2.639335,
+      "name": "SpineR2",
+      "rolled_back": false,
+      "suppressed": false,
+      "type": "ExtrudeFeature",
+      "warning": null
+    },
+    {
+      "error": null,
+      "id": 102,
+      "ms": 18.976775,
+      "name": "SpineR2Facet",
+      "rolled_back": false,
+      "suppressed": false,
+      "type": "ChamferFeature",
+      "warning": null
+    },
+    {
+      "error": null,
+      "id": 103,
+      "ms": 0.252658,
+      "name": "RailShield0Profile",
+      "rolled_back": false,
+      "suppressed": false,
+      "type": "Sketch",
+      "warning": null
+    },
+    {
+      "error": null,
+      "id": 104,
+      "ms": 3.7062649999999997,
+      "name": "RailShield0",
+      "rolled_back": false,
+      "suppressed": false,
+      "type": "ExtrudeFeature",
+      "warning": null
+    },
+    {
+      "error": null,
+      "id": 105,
+      "ms": 24.230378,
+      "name": "RailShield0Facet",
+      "rolled_back": false,
+      "suppressed": false,
+      "type": "ChamferFeature",
+      "warning": null
+    },
+    {
+      "error": null,
+      "id": 106,
+      "ms": 0.20912599999999998,
+      "name": "RailShield1Profile",
+      "rolled_back": false,
+      "suppressed": false,
+      "type": "Sketch",
+      "warning": null
+    },
+    {
+      "error": null,
+      "id": 107,
+      "ms": 3.267354,
+      "name": "RailShield1",
+      "rolled_back": false,
+      "suppressed": false,
+      "type": "ExtrudeFeature",
+      "warning": null
+    },
+    {
+      "error": null,
+      "id": 108,
+      "ms": 28.209749,
+      "name": "RailShield1Facet",
+      "rolled_back": false,
+      "suppressed": false,
+      "type": "ChamferFeature",
+      "warning": null
+    },
+    {
+      "error": null,
+      "id": 109,
+      "ms": 0.253429,
+      "name": "RailShield2Profile",
+      "rolled_back": false,
+      "suppressed": false,
+      "type": "Sketch",
+      "warning": null
+    },
+    {
+      "error": null,
+      "id": 110,
+      "ms": 4.341988,
+      "name": "RailShield2",
+      "rolled_back": false,
+      "suppressed": false,
+      "type": "ExtrudeFeature",
+      "warning": null
+    },
+    {
+      "error": null,
+      "id": 111,
+      "ms": 26.956638,
+      "name": "RailShield2Facet",
+      "rolled_back": false,
+      "suppressed": false,
+      "type": "ChamferFeature",
+      "warning": null
+    },
+    {
+      "error": null,
+      "id": 112,
+      "ms": 0.5225390000000001,
+      "name": "HeaderBusChannelsProfile",
+      "rolled_back": false,
+      "suppressed": false,
+      "type": "Sketch",
+      "warning": null
+    },
+    {
+      "error": null,
+      "id": 113,
+      "ms": 343.71907,
+      "name": "HeaderBusChannels",
+      "rolled_back": false,
+      "suppressed": false,
+      "type": "ExtrudeFeature",
+      "warning": null
+    },
+    {
+      "error": null,
+      "id": 114,
+      "ms": 0.466183,
+      "name": "HeaderBusProfile",
+      "rolled_back": false,
+      "suppressed": false,
+      "type": "Sketch",
+      "warning": null
+    },
+    {
+      "error": null,
+      "id": 115,
+      "ms": 38.539991,
+      "name": "HeaderBus",
+      "rolled_back": false,
+      "suppressed": false,
+      "type": "ExtrudeFeature",
+      "warning": null
+    },
+    {
+      "error": null,
+      "id": 116,
+      "ms": 0.369539,
+      "name": "PillarBusChannelsProfile",
+      "rolled_back": false,
+      "suppressed": false,
+      "type": "Sketch",
+      "warning": null
+    },
+    {
+      "error": null,
+      "id": 117,
+      "ms": 293.145054,
+      "name": "PillarBusChannels",
+      "rolled_back": false,
+      "suppressed": false,
+      "type": "ExtrudeFeature",
+      "warning": null
+    },
+    {
+      "error": null,
+      "id": 118,
+      "ms": 0.38082099999999997,
+      "name": "PillarBusProfile",
+      "rolled_back": false,
+      "suppressed": false,
+      "type": "Sketch",
+      "warning": null
+    },
+    {
+      "error": null,
+      "id": 119,
+      "ms": 35.310589,
+      "name": "PillarBus",
+      "rolled_back": false,
+      "suppressed": false,
+      "type": "ExtrudeFeature",
+      "warning": null
+    },
+    {
+      "error": null,
+      "id": 120,
+      "ms": 0.494606,
+      "name": "RailBusChannelsProfile",
+      "rolled_back": false,
+      "suppressed": false,
+      "type": "Sketch",
+      "warning": null
+    },
+    {
+      "error": null,
+      "id": 121,
+      "ms": 414.47754799999996,
+      "name": "RailBusChannels",
+      "rolled_back": false,
+      "suppressed": false,
+      "type": "ExtrudeFeature",
+      "warning": null
+    },
+    {
+      "error": null,
+      "id": 122,
+      "ms": 0.508562,
+      "name": "RailBusProfile",
+      "rolled_back": false,
+      "suppressed": false,
+      "type": "Sketch",
+      "warning": null
+    },
+    {
+      "error": null,
+      "id": 123,
+      "ms": 58.389699,
+      "name": "RailBus",
+      "rolled_back": false,
+      "suppressed": false,
+      "type": "ExtrudeFeature",
+      "warning": null
+    },
+    {
+      "error": null,
+      "id": 124,
+      "ms": 409.466544,
       "name": "CombineDecorations",
       "rolled_back": false,
       "suppressed": false,
       "type": "CombineFeature",
-      "warning": "Combine Join keeps the 14 separate pieces of `Decor` in one body"
+      "warning": "Combine Join keeps the 36 separate pieces of `Decor` in one body"
+    },
+    {
+      "error": null,
+      "id": 125,
+      "ms": 0.48936599999999997,
+      "name": "LeftStripePath",
+      "rolled_back": false,
+      "suppressed": false,
+      "type": "Sketch",
+      "warning": null
+    },
+    {
+      "error": null,
+      "id": 126,
+      "ms": 119.90197599999999,
+      "name": "LeftStripe",
+      "rolled_back": false,
+      "suppressed": false,
+      "type": "ExtrudeFeature",
+      "warning": "the joined piece doesn't touch `Decor`, so `Decor` is now in 37 separate pieces (New Body makes it a body of its own)"
+    },
+    {
+      "error": null,
+      "id": 127,
+      "ms": 434.70284599999997,
+      "name": "LeftStripeArray",
+      "rolled_back": false,
+      "suppressed": false,
+      "type": "RectangularPatternFeature",
+      "warning": "the joined piece doesn't touch `Decor`, so `Decor` is now in 57 separate pieces (New Body makes it a body of its own)"
+    },
+    {
+      "error": null,
+      "id": 128,
+      "ms": 0.35545299999999996,
+      "name": "RightStripePath",
+      "rolled_back": false,
+      "suppressed": false,
+      "type": "Sketch",
+      "warning": null
+    },
+    {
+      "error": null,
+      "id": 129,
+      "ms": 198.793937,
+      "name": "RightStripe",
+      "rolled_back": false,
+      "suppressed": false,
+      "type": "ExtrudeFeature",
+      "warning": "the joined piece doesn't touch `Decor`, so `Decor` is now in 58 separate pieces (New Body makes it a body of its own)"
+    },
+    {
+      "error": null,
+      "id": 130,
+      "ms": 535.9108719999999,
+      "name": "RightStripeArray",
+      "rolled_back": false,
+      "suppressed": false,
+      "type": "RectangularPatternFeature",
+      "warning": "the joined piece doesn't touch `Decor`, so `Decor` is now in 78 separate pieces (New Body makes it a body of its own)"
     }
   ],
   "total": {
-    "area_mm2": 255025.73463528033,
-    "edges": 1620,
-    "faces": 595,
-    "mass_g": 775.9127832334423,
+    "area_mm2": 267102.94307051715,
+    "edges": 5427,
+    "faces": 2142,
+    "mass_g": 830.903890559051,
     "open_bodies_skipped": 0,
-    "vertices": 1078,
-    "volume_mm3": 601482.7777003428
+    "vertices": 3487,
+    "volume_mm3": 644111.5430690319
   }
 }
