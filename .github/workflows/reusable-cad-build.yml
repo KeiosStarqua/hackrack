@@ -1,0 +1,57 @@
+name: Build HackRack CAD
+
+on:
+  workflow_call:
+
+permissions:
+  contents: read
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: oven-sh/setup-bun@v2
+        with:
+          bun-version: latest
+
+      - name: Install SolidCraft CLI 0.66.0
+        run: |
+          set -euo pipefail
+          appimage="$RUNNER_TEMP/solidcraft-0.66.0-linux-x86_64.AppImage"
+          curl -fsSL -o "$appimage" \
+            https://github.com/tangency-labs/solidcraft/releases/download/v0.66.0/solidcraft-0.66.0-linux-x86_64.AppImage
+          echo "48fee70cdc127a741919b9ff8473a76ea4aef027f4d56b561b63bc6ae08a5db1  $appimage" | sha256sum -c -
+          chmod +x "$appimage"
+          (cd "$RUNNER_TEMP" && "$appimage" --appimage-extract >/dev/null)
+          echo "$RUNNER_TEMP/squashfs-root/usr/bin" >> "$GITHUB_PATH"
+          "$RUNNER_TEMP/squashfs-root/usr/bin/solidcraft-cli" --version
+
+      - name: Install preview renderer dependencies
+        run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y -qq python3-pil libegl1 libgl1-mesa-dri
+
+      - name: Build CAD
+        working-directory: hackathon-medal-rack
+        run: ./scripts/build.sh
+
+      - name: Validate CAD
+        working-directory: hackathon-medal-rack
+        run: ./scripts/validate.sh
+
+      - name: Render previews
+        working-directory: hackathon-medal-rack
+        continue-on-error: true
+        run: ./scripts/render.sh
+
+      - name: Upload CAD artifacts
+        uses: actions/upload-artifact@v4
+        with:
+          name: hackrack-model
+          path: |
+            hackathon-medal-rack/models/
+            hackathon-medal-rack/output/
+          if-no-files-found: error
+          retention-days: 14

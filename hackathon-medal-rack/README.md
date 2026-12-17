@@ -38,6 +38,29 @@ The build creates editable full, modular and test models under `models/`,
 writes exports under `output/` and mirrors the active assembly to
 `../hackrack.{sc,step,stl,3mf}`. Run `python3 ../web/scripts/sync-model.py`
 to refresh the local viewer assets. Classic remains archived separately.
+Generated model files, command scripts, reports, previews and web assets are
+git-ignored and rebuilt by CI; only parameters, TypeScript, scripts and docs
+are tracked.
+
+## CI/CD
+
+GitHub Actions rebuilds the model on every push; no generated binary needs to
+be committed.
+
+- Pull requests: `.github/workflows/ci.yml` builds and validates CAD, then
+  syncs the generated assets and runs the web tests, type check and build.
+- Push to `main` / manual dispatch: `.github/workflows/deploy.yml` builds,
+  validates, tests and deploys the website to Cloudflare Workers
+  (`hackrack.taquangkhoi.com`). Requires repository secrets
+  `CLOUDFLARE_API_TOKEN` and `CLOUDFLARE_ACCOUNT_ID`.
+- Tags matching `v*`: `.github/workflows/release.yml` publishes
+  `hackrack.sc`, `hackrack.step`, `hackrack.stl`, `hackrack.3mf`,
+  `hackrack-parts.zip`, `validation-report.json` and `SHA256SUMS` as a GitHub
+  Release.
+
+The shared build lives in `.github/workflows/reusable-cad-build.yml`; it pins
+SolidCraft CLI 0.66.0 from the upstream AppImage with its SHA-256 check and
+uploads the generated model as the `hackrack-model` artifact.
 
 The hook count and spacing can also be edited live in the full design.
 Regenerate from configuration after changing the envelope, row count,

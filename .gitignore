@@ -1,2 +1,33 @@
 .~*.lock
 .cloudflare/
+node_modules
+.DS_Store
+dist
+dist-ssr
+*.local
+.env
+.nitro
+.tanstack
+.wrangler
+.cloudflare
+.output
+.vinxi
+__unconfig*
+todos.json
+
+.dev.vars*
+!.dev.vars.example
+!.env.example
+
+# Generated CAD artifacts (built by CI / scripts/build.sh)
+/hackrack.sc
+/hackrack.step
+/hackrack.stl
+/hackrack.3mf
+/hackathon-medal-rack/commands/
+/hackathon-medal-rack/models/
+/hackathon-medal-rack/output/
+
+# Generated web model assets (built by scripts/sync-model.py)
+/web/public/hackathon-medal-rack.*
+/web/src/data/rack.json

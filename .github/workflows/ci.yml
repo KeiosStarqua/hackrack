@@ -1,0 +1,50 @@
+name: CI
+
+on:
+  pull_request:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: ci-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  cad:
+    uses: ./.github/workflows/reusable-cad-build.yml
+
+  web:
+    needs: cad
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: oven-sh/setup-bun@v2
+        with:
+          bun-version: latest
+
+      - name: Download CAD artifacts
+        uses: actions/download-artifact@v4
+        with:
+          name: hackrack-model
+          path: hackathon-medal-rack
+
+      - name: Sync model
+        run: python3 web/scripts/sync-model.py
+
+      - name: Install dependencies
+        working-directory: web
+        run: bun install --frozen-lockfile
+
+      - name: Test
+        working-directory: web
+        run: bun test
+
+      - name: Type check
+        working-directory: web
+        run: bunx tsc --noEmit
+
+      - name: Build website
+        working-directory: web
+        run: bun run build
