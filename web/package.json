@@ -23,6 +23,7 @@
     "@tanstack/react-router-devtools": "1.167.5",
     "@tanstack/react-start": "1.170.1",
     "lucide-react": "^1.94.0",
+    "onedollarstats": "^0.0.27",
     "react": "^19.2.0",
     "react-dom": "^19.2.0",
     "tailwindcss": "^4.1.18",

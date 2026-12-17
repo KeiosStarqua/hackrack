@@ -3,6 +3,8 @@ import {
   Scripts,
   createRootRoute,
 } from '@tanstack/react-router'
+import { useEffect } from 'react'
+import { configure } from 'onedollarstats'
 
 import appCss from '../styles.css?url'
 
@@ -24,6 +26,10 @@ export const Route = createRootRoute({
 })
 
 function RootDocument({ children }: { children: React.ReactNode }) {
+  useEffect(() => {
+    configure({ autocollect: true })
+  }, [])
+
   return (
     <html lang="en">
       <head>
