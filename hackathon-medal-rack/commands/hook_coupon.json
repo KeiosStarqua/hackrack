@@ -1,0 +1,548 @@
+{
+  "commands": [
+    {
+      "command": "parameters.add",
+      "params": {
+        "name": "rack_width",
+        "expression": "320 mm",
+        "unit": "mm"
+      }
+    },
+    {
+      "command": "parameters.add",
+      "params": {
+        "name": "rack_height",
+        "expression": "290 mm",
+        "unit": "mm"
+      }
+    },
+    {
+      "command": "parameters.add",
+      "params": {
+        "name": "frame_thickness",
+        "expression": "8 mm",
+        "unit": "mm"
+      }
+    },
+    {
+      "command": "parameters.add",
+      "params": {
+        "name": "frame_side_width",
+        "expression": "20 mm",
+        "unit": "mm"
+      }
+    },
+    {
+      "command": "parameters.add",
+      "params": {
+        "name": "corner_chamfer",
+        "expression": "15 mm",
+        "unit": "mm"
+      }
+    },
+    {
+      "command": "parameters.add",
+      "params": {
+        "name": "bottom_clearance",
+        "expression": "4 mm",
+        "unit": "mm"
+      }
+    },
+    {
+      "command": "parameters.add",
+      "params": {
+        "name": "header_height",
+        "expression": "60 mm",
+        "unit": "mm"
+      }
+    },
+    {
+      "command": "parameters.add",
+      "params": {
+        "name": "text_height",
+        "expression": "27 mm",
+        "unit": "mm"
+      }
+    },
+    {
+      "command": "parameters.add",
+      "params": {
+        "name": "text_extrusion",
+        "expression": "2.5 mm",
+        "unit": "mm"
+      }
+    },
+    {
+      "command": "parameters.add",
+      "params": {
+        "name": "text_letter_spacing",
+        "expression": "2 mm",
+        "unit": "mm"
+      }
+    },
+    {
+      "command": "parameters.add",
+      "params": {
+        "name": "panel_top_gap",
+        "expression": "3 mm",
+        "unit": "mm"
+      }
+    },
+    {
+      "command": "parameters.add",
+      "params": {
+        "name": "panel_width",
+        "expression": "250 mm",
+        "unit": "mm"
+      }
+    },
+    {
+      "command": "parameters.add",
+      "params": {
+        "name": "panel_height",
+        "expression": "65 mm",
+        "unit": "mm"
+      }
+    },
+    {
+      "command": "parameters.add",
+      "params": {
+        "name": "panel_thickness",
+        "expression": "4 mm",
+        "unit": "mm"
+      }
+    },
+    {
+      "command": "parameters.add",
+      "params": {
+        "name": "panel_corner_radius",
+        "expression": "5 mm",
+        "unit": "mm"
+      }
+    },
+    {
+      "command": "parameters.add",
+      "params": {
+        "name": "panel_recess_depth",
+        "expression": "5 mm",
+        "unit": "mm"
+      }
+    },
+    {
+      "command": "parameters.add",
+      "params": {
+        "name": "panel_fit_clearance",
+        "expression": "0.25 mm",
+        "unit": "mm"
+      }
+    },
+    {
+      "command": "parameters.add",
+      "params": {
+        "name": "panel_band_margin",
+        "expression": "8 mm",
+        "unit": "mm"
+      }
+    },
+    {
+      "command": "parameters.add",
+      "params": {
+        "name": "rail_count",
+        "expression": "3",
+        "unit": ""
+      }
+    },
+    {
+      "command": "parameters.add",
+      "params": {
+        "name": "rail_height",
+        "expression": "16 mm",
+        "unit": "mm"
+      }
+    },
+    {
+      "command": "parameters.add",
+      "params": {
+        "name": "rail_thickness",
+        "expression": "8 mm",
+        "unit": "mm"
+      }
+    },
+    {
+      "command": "parameters.add",
+      "params": {
+        "name": "rail_spacing",
+        "expression": "48 mm",
+        "unit": "mm"
+      }
+    },
+    {
+      "command": "parameters.add",
+      "params": {
+        "name": "hooks_per_rail",
+        "expression": "7",
+        "unit": ""
+      }
+    },
+    {
+      "command": "parameters.add",
+      "params": {
+        "name": "hook_width",
+        "expression": "10 mm",
+        "unit": "mm"
+      }
+    },
+    {
+      "command": "parameters.add",
+      "params": {
+        "name": "hook_thickness",
+        "expression": "6 mm",
+        "unit": "mm"
+      }
+    },
+    {
+      "command": "parameters.add",
+      "params": {
+        "name": "hook_projection",
+        "expression": "22 mm",
+        "unit": "mm"
+      }
+    },
+    {
+      "command": "parameters.add",
+      "params": {
+        "name": "hook_drop",
+        "expression": "22 mm",
+        "unit": "mm"
+      }
+    },
+    {
+      "command": "parameters.add",
+      "params": {
+        "name": "hook_tip_height",
+        "expression": "10 mm",
+        "unit": "mm"
+      }
+    },
+    {
+      "command": "parameters.add",
+      "params": {
+        "name": "hook_spacing",
+        "expression": "45 mm",
+        "unit": "mm"
+      }
+    },
+    {
+      "command": "parameters.add",
+      "params": {
+        "name": "hook_root_radius",
+        "expression": "4 mm",
+        "unit": "mm"
+      }
+    },
+    {
+      "command": "parameters.add",
+      "params": {
+        "name": "hook_tip_radius",
+        "expression": "2 mm",
+        "unit": "mm"
+      }
+    },
+    {
+      "command": "parameters.add",
+      "params": {
+        "name": "mounting_hole_diameter",
+        "expression": "5 mm",
+        "unit": "mm"
+      }
+    },
+    {
+      "command": "parameters.add",
+      "params": {
+        "name": "screw_head_recess_diameter",
+        "expression": "10 mm",
+        "unit": "mm"
+      }
+    },
+    {
+      "command": "parameters.add",
+      "params": {
+        "name": "screw_head_recess_depth",
+        "expression": "3 mm",
+        "unit": "mm"
+      }
+    },
+    {
+      "command": "parameters.add",
+      "params": {
+        "name": "mounting_edge_distance",
+        "expression": "15 mm",
+        "unit": "mm"
+      }
+    },
+    {
+      "command": "parameters.add",
+      "params": {
+        "name": "circuit_trace_width",
+        "expression": "1.5 mm",
+        "unit": "mm"
+      }
+    },
+    {
+      "command": "parameters.add",
+      "params": {
+        "name": "circuit_trace_height",
+        "expression": "0.8 mm",
+        "unit": "mm"
+      }
+    },
+    {
+      "command": "parameters.add",
+      "params": {
+        "name": "circuit_terminal_diameter",
+        "expression": "3.5 mm",
+        "unit": "mm"
+      }
+    },
+    {
+      "command": "parameters.add",
+      "params": {
+        "name": "accent_height",
+        "expression": "1.2 mm",
+        "unit": "mm"
+      }
+    },
+    {
+      "command": "parameters.add",
+      "params": {
+        "name": "joint_clearance",
+        "expression": "0.25 mm",
+        "unit": "mm"
+      }
+    },
+    {
+      "command": "parameters.add",
+      "params": {
+        "name": "printer_bed_width",
+        "expression": "256 mm",
+        "unit": "mm"
+      }
+    },
+    {
+      "command": "parameters.add",
+      "params": {
+        "name": "printer_bed_depth",
+        "expression": "256 mm",
+        "unit": "mm"
+      }
+    },
+    {
+      "command": "parameters.add",
+      "params": {
+        "name": "rail_y_bottom",
+        "expression": "-rack_height/2 + frame_side_width + bottom_clearance + hook_drop + rail_height/2",
+        "unit": "mm"
+      }
+    },
+    {
+      "command": "parameters.add",
+      "params": {
+        "name": "rail_y_top",
+        "expression": "rail_y_bottom + (rail_count - 1) * rail_spacing",
+        "unit": "mm"
+      }
+    },
+    {
+      "command": "parameters.add",
+      "params": {
+        "name": "panel_bottom",
+        "expression": "rail_y_top + rail_height/2 + 4",
+        "unit": "mm"
+      }
+    },
+    {
+      "command": "parameters.add",
+      "params": {
+        "name": "panel_center_y",
+        "expression": "panel_bottom + panel_height/2",
+        "unit": "mm"
+      }
+    },
+    {
+      "command": "parameters.add",
+      "params": {
+        "name": "panel_band_bottom",
+        "expression": "panel_center_y - panel_height/2 - panel_band_margin",
+        "unit": "mm"
+      }
+    },
+    {
+      "command": "parameters.add",
+      "params": {
+        "name": "panel_band_top",
+        "expression": "panel_center_y + panel_height/2 + panel_band_margin",
+        "unit": "mm"
+      }
+    },
+    {
+      "command": "parameters.add",
+      "params": {
+        "name": "hook_x0",
+        "expression": "-(hooks_per_rail - 1) * hook_spacing / 2",
+        "unit": "mm"
+      }
+    },
+    {
+      "command": "parameters.add",
+      "params": {
+        "name": "hook_top_y_bottom",
+        "expression": "rail_y_top - rail_height/2 - hook_drop",
+        "unit": "mm"
+      }
+    },
+    {
+      "command": "parameters.add",
+      "params": {
+        "name": "hook_bottom_y_bottom",
+        "expression": "rail_y_bottom - rail_height/2 - hook_drop",
+        "unit": "mm"
+      }
+    },
+    {
+      "command": "parameters.add",
+      "params": {
+        "name": "mount_hole_x",
+        "expression": "rack_width/2 - mounting_edge_distance",
+        "unit": "mm"
+      }
+    },
+    {
+      "command": "parameters.add",
+      "params": {
+        "name": "mount_hole_y",
+        "expression": "rack_height/2 - mounting_edge_distance",
+        "unit": "mm"
+      }
+    },
+    {
+      "command": "solid.box",
+      "params": {
+        "length": 60,
+        "width": 20,
+        "height": "frame_thickness",
+        "center": [
+          0,
+          0,
+          "frame_thickness/2"
+        ],
+        "operation": "new",
+        "name": "CouponBase",
+        "body_name": "CouponBase"
+      }
+    },
+    {
+      "command": "solid.box",
+      "params": {
+        "length": "hook_width",
+        "width": "rail_height/2 + hook_drop",
+        "height": "hook_thickness",
+        "center": [
+          0,
+          "(rail_height/2 + hook_drop)/2 * -1",
+          "frame_thickness - 2 + hook_thickness/2"
+        ],
+        "operation": "join",
+        "targets": [
+          "CouponBase"
+        ],
+        "name": "CouponHookStem"
+      }
+    },
+    {
+      "command": "solid.box",
+      "params": {
+        "length": "hook_width",
+        "width": "hook_thickness",
+        "height": "hook_projection + 2",
+        "center": [
+          0,
+          "-(rail_height/2 + hook_drop) + hook_thickness/2",
+          "frame_thickness - 2 + (hook_projection + 2)/2"
+        ],
+        "operation": "join",
+        "targets": [
+          "CouponBase"
+        ],
+        "name": "CouponHookShelf"
+      }
+    },
+    {
+      "command": "solid.box",
+      "params": {
+        "length": "hook_width",
+        "width": "hook_thickness + hook_tip_height",
+        "height": "hook_thickness",
+        "center": [
+          0,
+          "-(rail_height/2 + hook_drop) + (hook_thickness + hook_tip_height)/2",
+          "frame_thickness + hook_projection - hook_thickness/2"
+        ],
+        "operation": "join",
+        "targets": [
+          "CouponBase"
+        ],
+        "name": "CouponHookLip"
+      }
+    },
+    {
+      "command": "solid.cylinder",
+      "params": {
+        "diameter": "3 + 2*joint_clearance",
+        "height": "frame_thickness + 2",
+        "base": [
+          24,
+          0,
+          -1
+        ],
+        "operation": "cut",
+        "targets": [
+          "CouponBase"
+        ],
+        "name": "CouponJointHole"
+      }
+    },
+    {
+      "command": "solid.cylinder",
+      "params": {
+        "diameter": 3,
+        "height": 10,
+        "base": [
+          -24,
+          18,
+          0
+        ],
+        "operation": "new",
+        "name": "CouponPin",
+        "body_name": "CouponPin"
+      }
+    },
+    {
+      "command": "appearance.assign",
+      "params": {
+        "bodies": [
+          "CouponBase"
+        ],
+        "color": "#30343A"
+      }
+    },
+    {
+      "command": "appearance.assign",
+      "params": {
+        "bodies": [
+          "CouponPin"
+        ],
+        "color": "#168BE5"
+      }
+    }
+  ]
+}

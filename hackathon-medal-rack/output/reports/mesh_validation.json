@@ -1,0 +1,464 @@
+[
+  {
+    "path": "output/stl/hackathon-medal-rack.stl",
+    "bytes": 1239084,
+    "triangles": 24780,
+    "vertices": 12419,
+    "watertight": true,
+    "bad_edges": 0,
+    "inconsistent_directed_edges": 0,
+    "signed_volume_mm3": 601482.0,
+    "bbox_min": [
+      -160.0,
+      -145.0,
+      -0.0
+    ],
+    "bbox_max": [
+      160.0,
+      145.0,
+      30.0
+    ],
+    "degenerate_skipped": 0,
+    "overhang_area_fraction": 0.3837
+  },
+  {
+    "path": "output/stl/hook-test-coupon.stl",
+    "bytes": 902784,
+    "triangles": 18054,
+    "vertices": 9029,
+    "watertight": true,
+    "bad_edges": 0,
+    "inconsistent_directed_edges": 0,
+    "signed_volume_mm3": 12874.05,
+    "bbox_min": [
+      -30.0,
+      -30.0,
+      0.0
+    ],
+    "bbox_max": [
+      30.0,
+      19.5,
+      30.0
+    ],
+    "degenerate_skipped": 0,
+    "overhang_area_fraction": 0.2697
+  },
+  {
+    "path": "output/stl/parts/full/Frame.stl",
+    "bytes": 285884,
+    "triangles": 5716,
+    "vertices": 2850,
+    "watertight": true,
+    "bad_edges": 0,
+    "inconsistent_directed_edges": 0,
+    "signed_volume_mm3": 524221.18,
+    "bbox_min": [
+      -160.0,
+      -145.0,
+      -0.0
+    ],
+    "bbox_max": [
+      160.0,
+      145.0,
+      30.0
+    ],
+    "degenerate_skipped": 0,
+    "overhang_area_fraction": 0.3725
+  },
+  {
+    "path": "output/stl/parts/full/DisplayPanel.stl",
+    "bytes": 67084,
+    "triangles": 1340,
+    "vertices": 672,
+    "watertight": true,
+    "bad_edges": 0,
+    "inconsistent_directed_edges": 0,
+    "signed_volume_mm3": 64912.22,
+    "bbox_min": [
+      -125.0,
+      17.0,
+      3.25
+    ],
+    "bbox_max": [
+      125.0,
+      82.0,
+      7.25
+    ],
+    "degenerate_skipped": 0,
+    "overhang_area_fraction": 0.4644
+  },
+  {
+    "path": "output/stl/parts/full/HeaderText.stl",
+    "bytes": 146584,
+    "triangles": 2930,
+    "vertices": 1477,
+    "watertight": true,
+    "bad_edges": 0,
+    "inconsistent_directed_edges": 0,
+    "signed_volume_mm3": 7541.85,
+    "bbox_min": [
+      -125.624,
+      101.122,
+      8.0
+    ],
+    "bbox_max": [
+      125.624,
+      128.916,
+      10.5
+    ],
+    "degenerate_skipped": 0,
+    "overhang_area_fraction": 0.3345
+  },
+  {
+    "path": "output/stl/parts/full/Decor.stl",
+    "bytes": 739784,
+    "triangles": 14794,
+    "vertices": 7423,
+    "watertight": true,
+    "bad_edges": 0,
+    "inconsistent_directed_edges": 0,
+    "signed_volume_mm3": 4806.76,
+    "bbox_min": [
+      -156.0,
+      -94.5,
+      8.0
+    ],
+    "bbox_max": [
+      156.0,
+      102.249,
+      9.2
+    ],
+    "degenerate_skipped": 0,
+    "overhang_area_fraction": 0.3699
+  },
+  {
+    "path": "output/stl/parts/Decor_Left.stl",
+    "bytes": 298884,
+    "triangles": 5976,
+    "vertices": 3000,
+    "watertight": true,
+    "bad_edges": 0,
+    "inconsistent_directed_edges": 0,
+    "signed_volume_mm3": 1463.39,
+    "bbox_min": [
+      -156.0,
+      -92.738,
+      8.0
+    ],
+    "bbox_max": [
+      -38.0,
+      102.249,
+      9.2
+    ],
+    "degenerate_skipped": 0,
+    "overhang_area_fraction": 0.3537
+  },
+  {
+    "path": "output/stl/parts/Decor_Right.stl",
+    "bytes": 391384,
+    "triangles": 7826,
+    "vertices": 3931,
+    "watertight": true,
+    "bad_edges": 0,
+    "inconsistent_directed_edges": 0,
+    "signed_volume_mm3": 3344.8,
+    "bbox_min": [
+      -38.0,
+      -94.5,
+      8.0
+    ],
+    "bbox_max": [
+      156.0,
+      102.249,
+      9.2
+    ],
+    "degenerate_skipped": 0,
+    "overhang_area_fraction": 0.3782
+  },
+  {
+    "path": "output/stl/parts/DisplayPanel.stl",
+    "bytes": 67084,
+    "triangles": 1340,
+    "vertices": 672,
+    "watertight": true,
+    "bad_edges": 0,
+    "inconsistent_directed_edges": 0,
+    "signed_volume_mm3": 64912.22,
+    "bbox_min": [
+      -125.0,
+      17.0,
+      3.25
+    ],
+    "bbox_max": [
+      125.0,
+      82.0,
+      7.25
+    ],
+    "degenerate_skipped": 0,
+    "overhang_area_fraction": 0.4644
+  },
+  {
+    "path": "output/stl/parts/Frame_BL.stl",
+    "bytes": 231384,
+    "triangles": 4626,
+    "vertices": 2315,
+    "watertight": true,
+    "bad_edges": 0,
+    "inconsistent_directed_edges": 0,
+    "signed_volume_mm3": 86081.42,
+    "bbox_min": [
+      -160.0,
+      -145.0,
+      0.0
+    ],
+    "bbox_max": [
+      -22.5,
+      -30.0,
+      30.0
+    ],
+    "degenerate_skipped": 0,
+    "overhang_area_fraction": 0.2954
+  },
+  {
+    "path": "output/stl/parts/Frame_BR.stl",
+    "bytes": 225484,
+    "triangles": 4508,
+    "vertices": 2256,
+    "watertight": true,
+    "bad_edges": 0,
+    "inconsistent_directed_edges": 0,
+    "signed_volume_mm3": 111442.12,
+    "bbox_min": [
+      -22.5,
+      -145.0,
+      0.0
+    ],
+    "bbox_max": [
+      160.0,
+      -30.0,
+      30.0
+    ],
+    "degenerate_skipped": 0,
+    "overhang_area_fraction": 0.2938
+  },
+  {
+    "path": "output/stl/parts/Frame_TL.stl",
+    "bytes": 234384,
+    "triangles": 4686,
+    "vertices": 2343,
+    "watertight": true,
+    "bad_edges": 0,
+    "inconsistent_directed_edges": 0,
+    "signed_volume_mm3": 142034.32,
+    "bbox_min": [
+      -160.0,
+      -30.0,
+      -0.0
+    ],
+    "bbox_max": [
+      -22.5,
+      145.0,
+      30.0
+    ],
+    "degenerate_skipped": 0,
+    "overhang_area_fraction": 0.4111
+  },
+  {
+    "path": "output/stl/parts/Frame_TR.stl",
+    "bytes": 241884,
+    "triangles": 4836,
+    "vertices": 2418,
+    "watertight": true,
+    "bad_edges": 0,
+    "inconsistent_directed_edges": 0,
+    "signed_volume_mm3": 183897.45,
+    "bbox_min": [
+      -22.5,
+      -30.0,
+      -0.0
+    ],
+    "bbox_max": [
+      160.0,
+      145.0,
+      30.0
+    ],
+    "degenerate_skipped": 0,
+    "overhang_area_fraction": 0.4155
+  },
+  {
+    "path": "output/stl/parts/HeaderText.stl",
+    "bytes": 146584,
+    "triangles": 2930,
+    "vertices": 1477,
+    "watertight": true,
+    "bad_edges": 0,
+    "inconsistent_directed_edges": 0,
+    "signed_volume_mm3": 7541.85,
+    "bbox_min": [
+      -125.624,
+      101.122,
+      8.0
+    ],
+    "bbox_max": [
+      125.624,
+      128.916,
+      10.5
+    ],
+    "degenerate_skipped": 0,
+    "overhang_area_fraction": 0.3345
+  },
+  {
+    "path": "output/stl/parts/JointPin1.stl",
+    "bytes": 763284,
+    "triangles": 15264,
+    "vertices": 7634,
+    "watertight": true,
+    "bad_edges": 0,
+    "inconsistent_directed_edges": 0,
+    "signed_volume_mm3": 70.64,
+    "bbox_min": [
+      -27.5,
+      128.5,
+      2.5
+    ],
+    "bbox_max": [
+      -17.5,
+      131.5,
+      5.5
+    ],
+    "degenerate_skipped": 0,
+    "overhang_area_fraction": 0.2867
+  },
+  {
+    "path": "output/stl/parts/JointPin2.stl",
+    "bytes": 764084,
+    "triangles": 15280,
+    "vertices": 7642,
+    "watertight": true,
+    "bad_edges": 0,
+    "inconsistent_directed_edges": 0,
+    "signed_volume_mm3": 70.64,
+    "bbox_min": [
+      -27.5,
+      -136.5,
+      2.5
+    ],
+    "bbox_max": [
+      -17.5,
+      -133.5,
+      5.5
+    ],
+    "degenerate_skipped": 0,
+    "overhang_area_fraction": 0.2867
+  },
+  {
+    "path": "output/stl/parts/JointPin3.stl",
+    "bytes": 763284,
+    "triangles": 15264,
+    "vertices": 7634,
+    "watertight": true,
+    "bad_edges": 0,
+    "inconsistent_directed_edges": 0,
+    "signed_volume_mm3": 70.64,
+    "bbox_min": [
+      -27.5,
+      -92.5,
+      2.5
+    ],
+    "bbox_max": [
+      -17.5,
+      -89.5,
+      5.5
+    ],
+    "degenerate_skipped": 0,
+    "overhang_area_fraction": 0.2867
+  },
+  {
+    "path": "output/stl/parts/JointPin4.stl",
+    "bytes": 764284,
+    "triangles": 15284,
+    "vertices": 7644,
+    "watertight": true,
+    "bad_edges": 0,
+    "inconsistent_directed_edges": 0,
+    "signed_volume_mm3": 70.64,
+    "bbox_min": [
+      -27.5,
+      -44.5,
+      2.5
+    ],
+    "bbox_max": [
+      -17.5,
+      -41.5,
+      5.5
+    ],
+    "degenerate_skipped": 0,
+    "overhang_area_fraction": 0.2867
+  },
+  {
+    "path": "output/stl/parts/JointPin5.stl",
+    "bytes": 763584,
+    "triangles": 15270,
+    "vertices": 7637,
+    "watertight": true,
+    "bad_edges": 0,
+    "inconsistent_directed_edges": 0,
+    "signed_volume_mm3": 70.64,
+    "bbox_min": [
+      -27.5,
+      3.5,
+      2.5
+    ],
+    "bbox_max": [
+      -17.5,
+      6.5,
+      5.5
+    ],
+    "degenerate_skipped": 0,
+    "overhang_area_fraction": 0.2867
+  },
+  {
+    "path": "output/stl/parts/JointPin6.stl",
+    "bytes": 763684,
+    "triangles": 15272,
+    "vertices": 7638,
+    "watertight": true,
+    "bad_edges": 0,
+    "inconsistent_directed_edges": 0,
+    "signed_volume_mm3": 70.64,
+    "bbox_min": [
+      -151.5,
+      -35.0,
+      2.5
+    ],
+    "bbox_max": [
+      -148.5,
+      -25.0,
+      5.5
+    ],
+    "degenerate_skipped": 0,
+    "overhang_area_fraction": 0.2867
+  },
+  {
+    "path": "output/stl/parts/JointPin7.stl",
+    "bytes": 762084,
+    "triangles": 15240,
+    "vertices": 7622,
+    "watertight": true,
+    "bad_edges": 0,
+    "inconsistent_directed_edges": 0,
+    "signed_volume_mm3": 70.64,
+    "bbox_min": [
+      148.5,
+      -35.0,
+      2.5
+    ],
+    "bbox_max": [
+      151.5,
+      -25.0,
+      5.5
+    ],
+    "degenerate_skipped": 0,
+    "overhang_area_fraction": 0.2867
+  }
+]

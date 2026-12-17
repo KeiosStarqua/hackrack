@@ -1,0 +1,119 @@
+{
+  "bed": [
+    256,
+    256
+  ],
+  "frameCuts": {
+    "x": -22.5,
+    "y": -30
+  },
+  "frameQuadrants": [
+    {
+      "name": "Frame_BL",
+      "x0": -160,
+      "x1": -22.5,
+      "y0": -145,
+      "y1": -30
+    },
+    {
+      "name": "Frame_BR",
+      "x0": -22.5,
+      "x1": 160,
+      "y0": -145,
+      "y1": -30
+    },
+    {
+      "name": "Frame_TL",
+      "x0": -160,
+      "x1": -22.5,
+      "y0": -30,
+      "y1": 145
+    },
+    {
+      "name": "Frame_TR",
+      "x0": -22.5,
+      "x1": 160,
+      "y0": -30,
+      "y1": 145
+    }
+  ],
+  "decorCutX": -38,
+  "jointPositions": [
+    {
+      "seam": "vertical",
+      "x": -22.5,
+      "y": 130,
+      "z": 4,
+      "targets": [
+        "Frame_TL",
+        "Frame_TR"
+      ]
+    },
+    {
+      "seam": "vertical",
+      "x": -22.5,
+      "y": -135,
+      "z": 4,
+      "targets": [
+        "Frame_BL",
+        "Frame_BR"
+      ]
+    },
+    {
+      "seam": "vertical",
+      "x": -22.5,
+      "y": -91,
+      "z": 4,
+      "targets": [
+        "Frame_BL",
+        "Frame_BR"
+      ]
+    },
+    {
+      "seam": "vertical",
+      "x": -22.5,
+      "y": -43,
+      "z": 4,
+      "targets": [
+        "Frame_BL",
+        "Frame_BR"
+      ]
+    },
+    {
+      "seam": "vertical",
+      "x": -22.5,
+      "y": 5,
+      "z": 4,
+      "targets": [
+        "Frame_TL",
+        "Frame_TR"
+      ]
+    },
+    {
+      "seam": "horizontal",
+      "x": -150,
+      "y": -30,
+      "z": 4,
+      "targets": [
+        "Frame_TL",
+        "Frame_BL"
+      ]
+    },
+    {
+      "seam": "horizontal",
+      "x": 150,
+      "y": -30,
+      "z": 4,
+      "targets": [
+        "Frame_TR",
+        "Frame_BR"
+      ]
+    }
+  ],
+  "pins": {
+    "diameter": 3,
+    "length": 10,
+    "clearance": 0.25,
+    "count": 7
+  }
+}

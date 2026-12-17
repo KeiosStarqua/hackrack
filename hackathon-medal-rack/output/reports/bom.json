@@ -1,0 +1,217 @@
+{
+  "assembly": "Parametric Hackathon Medal Display Rack",
+  "full_model_bodies": [
+    {
+      "name": "Frame",
+      "volume_mm3": 524213.66,
+      "color": "#30343A"
+    },
+    {
+      "name": "DisplayPanel",
+      "volume_mm3": 64914.16,
+      "color": "#30343A"
+    },
+    {
+      "name": "HeaderText",
+      "volume_mm3": 7543.42,
+      "color": "#168BE5"
+    },
+    {
+      "name": "Decor",
+      "volume_mm3": 4811.54,
+      "color": "#168BE5"
+    }
+  ],
+  "modular_parts": [
+    {
+      "name": "Frame_TR",
+      "size_mm": [
+        182.5,
+        175.0,
+        30.0
+      ],
+      "volume_mm3": 183892.12,
+      "closed": true,
+      "shells": 1,
+      "fits_bed_256_with_2mm_margin": true
+    },
+    {
+      "name": "DisplayPanel",
+      "size_mm": [
+        250.0,
+        65.0,
+        4.0
+      ],
+      "volume_mm3": 64914.16,
+      "closed": true,
+      "shells": 1,
+      "fits_bed_256_with_2mm_margin": true
+    },
+    {
+      "name": "HeaderText",
+      "size_mm": [
+        251.25,
+        27.79,
+        2.5
+      ],
+      "volume_mm3": 7543.42,
+      "closed": true,
+      "shells": 9,
+      "fits_bed_256_with_2mm_margin": true
+    },
+    {
+      "name": "Decor_Right",
+      "size_mm": [
+        194.0,
+        196.75,
+        1.2
+      ],
+      "volume_mm3": 3346.57,
+      "closed": true,
+      "shells": 9,
+      "fits_bed_256_with_2mm_margin": true
+    },
+    {
+      "name": "Frame_TL",
+      "size_mm": [
+        137.5,
+        175.0,
+        30.0
+      ],
+      "volume_mm3": 142029.62,
+      "closed": true,
+      "shells": 1,
+      "fits_bed_256_with_2mm_margin": true
+    },
+    {
+      "name": "Frame_BR",
+      "size_mm": [
+        182.5,
+        115.0,
+        30.0
+      ],
+      "volume_mm3": 111438.71,
+      "closed": true,
+      "shells": 1,
+      "fits_bed_256_with_2mm_margin": true
+    },
+    {
+      "name": "Frame_BL",
+      "size_mm": [
+        137.5,
+        115.0,
+        30.0
+      ],
+      "volume_mm3": 86078.71,
+      "closed": true,
+      "shells": 1,
+      "fits_bed_256_with_2mm_margin": true
+    },
+    {
+      "name": "Decor_Left",
+      "size_mm": [
+        118.0,
+        195.0,
+        1.2
+      ],
+      "volume_mm3": 1464.97,
+      "closed": true,
+      "shells": 6,
+      "fits_bed_256_with_2mm_margin": true
+    },
+    {
+      "name": "JointPin1",
+      "size_mm": [
+        10.0,
+        3.0,
+        3.0
+      ],
+      "volume_mm3": 70.69,
+      "closed": true,
+      "shells": 1,
+      "fits_bed_256_with_2mm_margin": true
+    },
+    {
+      "name": "JointPin2",
+      "size_mm": [
+        10.0,
+        3.0,
+        3.0
+      ],
+      "volume_mm3": 70.69,
+      "closed": true,
+      "shells": 1,
+      "fits_bed_256_with_2mm_margin": true
+    },
+    {
+      "name": "JointPin3",
+      "size_mm": [
+        10.0,
+        3.0,
+        3.0
+      ],
+      "volume_mm3": 70.69,
+      "closed": true,
+      "shells": 1,
+      "fits_bed_256_with_2mm_margin": true
+    },
+    {
+      "name": "JointPin4",
+      "size_mm": [
+        10.0,
+        3.0,
+        3.0
+      ],
+      "volume_mm3": 70.69,
+      "closed": true,
+      "shells": 1,
+      "fits_bed_256_with_2mm_margin": true
+    },
+    {
+      "name": "JointPin5",
+      "size_mm": [
+        10.0,
+        3.0,
+        3.0
+      ],
+      "volume_mm3": 70.69,
+      "closed": true,
+      "shells": 1,
+      "fits_bed_256_with_2mm_margin": true
+    },
+    {
+      "name": "JointPin6",
+      "size_mm": [
+        3.0,
+        10.0,
+        3.0
+      ],
+      "volume_mm3": 70.69,
+      "closed": true,
+      "shells": 1,
+      "fits_bed_256_with_2mm_margin": true
+    },
+    {
+      "name": "JointPin7",
+      "size_mm": [
+        3.0,
+        10.0,
+        3.0
+      ],
+      "volume_mm3": 70.69,
+      "closed": true,
+      "shells": 1,
+      "fits_bed_256_with_2mm_margin": true
+    }
+  ],
+  "hardware": {
+    "wall_mount": "2 x M5 (5 mm clearance, 10 mm screw-head recess x 3 mm deep); anchors not specified - choose by wall type",
+    "alignment_pins": "7 x printed \u00d83 x 10 mm pins in \u00d83.5 mm clearance holes (0.25 mm radial clearance)"
+  },
+  "hooks": {
+    "count": 21,
+    "arrangement": "3 rails x 7 hooks",
+    "style": "integrated in default frame (replaceable not implemented in this revision)"
+  },
+  "estimated_mass_g_default_density": 775.91
+}

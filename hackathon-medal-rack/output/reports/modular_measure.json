@@ -1,0 +1,2082 @@
+{
+  "bodies": [
+    {
+      "area_mm2": 69213.39697172285,
+      "bbox": {
+        "max": [
+          160.0,
+          145.0,
+          30.0
+        ],
+        "min": [
+          -22.5,
+          -30.0,
+          -1.7763568394002505e-15
+        ]
+      },
+      "center_of_mass": [
+        74.6085984313848,
+        67.96673510718523,
+        4.487764390462301
+      ],
+      "closed": true,
+      "density_g_cm3": 1.29,
+      "edges": 167,
+      "face_types": {
+        "cylinder": 5,
+        "plane": 57
+      },
+      "faces": 62,
+      "kernel": {
+        "edges": 167,
+        "faces": 62,
+        "shells": 1,
+        "vertices": 111
+      },
+      "mass_g": 237.22083006718736,
+      "material": "Default",
+      "measured_by": "smlib",
+      "name": "Frame_TR",
+      "notes": [],
+      "vertices": 111,
+      "volume_mm3": 183892.116331153
+    },
+    {
+      "area_mm2": 34942.743338823086,
+      "bbox": {
+        "max": [
+          125.0,
+          82.0,
+          7.25
+        ],
+        "min": [
+          -125.0,
+          17.0,
+          3.25
+        ]
+      },
+      "center_of_mass": [
+        -6.775475266139067e-16,
+        49.5,
+        5.25
+      ],
+      "closed": true,
+      "density_g_cm3": 1.29,
+      "edges": 24,
+      "face_types": {
+        "cylinder": 4,
+        "plane": 6
+      },
+      "faces": 10,
+      "kernel": {
+        "edges": 24,
+        "faces": 10,
+        "shells": 1,
+        "vertices": 16
+      },
+      "mass_g": 83.7392654523131,
+      "material": "Default",
+      "measured_by": "smlib",
+      "name": "DisplayPanel",
+      "notes": [],
+      "vertices": 16,
+      "volume_mm3": 64914.15926535899
+    },
+    {
+      "area_mm2": 9019.927175934803,
+      "bbox": {
+        "max": [
+          125.62394957983192,
+          128.91596638655463,
+          10.5
+        ],
+        "min": [
+          -125.62394957983193,
+          101.1218487394958,
+          8.0
+        ]
+      },
+      "center_of_mass": [
+        1.312373039690725,
+        114.99173271956596,
+        9.25
+      ],
+      "closed": true,
+      "density_g_cm3": 1.29,
+      "edges": 438,
+      "face_types": {
+        "other": 63,
+        "plane": 101
+      },
+      "faces": 164,
+      "kernel": {
+        "edges": 438,
+        "faces": 164,
+        "shells": 9,
+        "vertices": 292
+      },
+      "mass_g": 9.731011172067676,
+      "material": "Default",
+      "measured_by": "smlib",
+      "name": "HeaderText",
+      "notes": [],
+      "vertices": 292,
+      "volume_mm3": 7543.419513230757
+    },
+    {
+      "area_mm2": 8473.150130461385,
+      "bbox": {
+        "max": [
+          156.0,
+          102.25000000000001,
+          9.200000000000001
+        ],
+        "min": [
+          -38.00000000000003,
+          -94.50000000000001,
+          8.0
+        ]
+      },
+      "center_of_mass": [
+        52.96635521363632,
+        -13.202022747943126,
+        8.540275023417438
+      ],
+      "closed": true,
+      "density_g_cm3": 1.29,
+      "edges": 273,
+      "face_types": {
+        "cylinder": 16,
+        "plane": 93
+      },
+      "faces": 109,
+      "kernel": {
+        "edges": 312,
+        "faces": 122,
+        "shells": 9,
+        "vertices": 208
+      },
+      "mass_g": 4.317073597613243,
+      "material": "Default",
+      "measured_by": "smlib",
+      "name": "Decor_Right",
+      "notes": [],
+      "vertices": 182,
+      "volume_mm3": 3346.568680320343
+    },
+    {
+      "area_mm2": 52979.39697172282,
+      "bbox": {
+        "max": [
+          -22.5,
+          145.0,
+          30.0
+        ],
+        "min": [
+          -160.0,
+          -30.0,
+          -1.7763568394002505e-15
+        ]
+      },
+      "center_of_mass": [
+        -96.56404405535345,
+        66.85572526535375,
+        4.500756658155453
+      ],
+      "closed": true,
+      "density_g_cm3": 1.29,
+      "edges": 137,
+      "face_types": {
+        "cylinder": 5,
+        "plane": 47
+      },
+      "faces": 52,
+      "kernel": {
+        "edges": 137,
+        "faces": 52,
+        "shells": 1,
+        "vertices": 91
+      },
+      "mass_g": 183.21820506718763,
+      "material": "Default",
+      "measured_by": "smlib",
+      "name": "Frame_TL",
+      "notes": [],
+      "vertices": 91,
+      "volume_mm3": 142029.6163311532
+    },
+    {
+      "area_mm2": 45193.603836098744,
+      "bbox": {
+        "max": [
+          160.0,
+          -30.0,
+          30.0
+        ],
+        "min": [
+          -22.5,
+          -145.0,
+          0.0
+        ]
+      },
+      "center_of_mass": [
+        75.1961192299513,
+        -90.44773992256387,
+        6.920349563644326
+      ],
+      "closed": true,
+      "density_g_cm3": 1.29,
+      "edges": 295,
+      "face_types": {
+        "cylinder": 4,
+        "plane": 101
+      },
+      "faces": 105,
+      "kernel": {
+        "edges": 295,
+        "faces": 105,
+        "shells": 1,
+        "vertices": 196
+      },
+      "mass_g": 143.75594114702704,
+      "material": "Default",
+      "measured_by": "smlib",
+      "name": "Frame_BR",
+      "notes": [],
+      "vertices": 196,
+      "volume_mm3": 111438.71406746282
+    },
+    {
+      "area_mm2": 34865.603836098744,
+      "bbox": {
+        "max": [
+          -22.5,
+          -30.0,
+          30.0
+        ],
+        "min": [
+          -160.0,
+          -145.0,
+          0.0
+        ]
+      },
+      "center_of_mass": [
+        -97.26319125846395,
+        -90.11310068130842,
+        6.835544218384886
+      ],
+      "closed": true,
+      "density_g_cm3": 1.29,
+      "edges": 235,
+      "face_types": {
+        "cylinder": 4,
+        "plane": 81
+      },
+      "faces": 85,
+      "kernel": {
+        "edges": 235,
+        "faces": 85,
+        "shells": 1,
+        "vertices": 156
+      },
+      "mass_g": 111.04154114702698,
+      "material": "Default",
+      "measured_by": "smlib",
+      "name": "Frame_BL",
+      "notes": [],
+      "vertices": 156,
+      "volume_mm3": 86078.71406746277
+    },
+    {
+      "area_mm2": 4412.856104566871,
+      "bbox": {
+        "max": [
+          -38.0,
+          102.25,
+          9.2
+        ],
+        "min": [
+          -156.0,
+          -92.75,
+          8.0
+        ]
+      },
+      "center_of_mass": [
+        -120.99613312546542,
+        13.491158152633846,
+        8.488466055104784
+      ],
+      "closed": true,
+      "density_g_cm3": 1.29,
+      "edges": 201,
+      "face_types": {
+        "cylinder": 16,
+        "plane": 63
+      },
+      "faces": 79,
+      "kernel": {
+        "edges": 240,
+        "faces": 92,
+        "shells": 6,
+        "vertices": 160
+      },
+      "mass_g": 1.8898095976132399,
+      "material": "Default",
+      "measured_by": "smlib",
+      "name": "Decor_Left",
+      "notes": [],
+      "vertices": 134,
+      "volume_mm3": 1464.968680320341
+    },
+    {
+      "area_mm2": 108.38494654884676,
+      "bbox": {
+        "max": [
+          -17.5,
+          131.5,
+          5.4999999999999885
+        ],
+        "min": [
+          -27.5,
+          128.5,
+          2.500000000000013
+        ]
+      },
+      "center_of_mass": [
+        -22.5,
+        130.0,
+        4.0
+      ],
+      "closed": true,
+      "density_g_cm3": 1.29,
+      "edges": 3,
+      "face_types": {
+        "cylinder": 1,
+        "plane": 2
+      },
+      "faces": 3,
+      "kernel": {
+        "edges": 3,
+        "faces": 3,
+        "shells": 1,
+        "vertices": 2
+      },
+      "mass_g": 0.09118472677044208,
+      "material": "Default",
+      "measured_by": "smlib",
+      "name": "JointPin1",
+      "notes": [],
+      "vertices": 2,
+      "volume_mm3": 70.68583470576905
+    },
+    {
+      "area_mm2": 108.38494654884674,
+      "bbox": {
+        "max": [
+          -17.499999999999996,
+          -133.5,
+          5.499999999999988
+        ],
+        "min": [
+          -27.500000000000004,
+          -136.5,
+          2.5000000000000124
+        ]
+      },
+      "center_of_mass": [
+        -22.5,
+        -135.0,
+        4.0
+      ],
+      "closed": true,
+      "density_g_cm3": 1.29,
+      "edges": 3,
+      "face_types": {
+        "cylinder": 1,
+        "plane": 2
+      },
+      "faces": 3,
+      "kernel": {
+        "edges": 3,
+        "faces": 3,
+        "shells": 1,
+        "vertices": 2
+      },
+      "mass_g": 0.09118472677044208,
+      "material": "Default",
+      "measured_by": "smlib",
+      "name": "JointPin2",
+      "notes": [],
+      "vertices": 2,
+      "volume_mm3": 70.68583470576905
+    },
+    {
+      "area_mm2": 108.38494654884771,
+      "bbox": {
+        "max": [
+          -17.5,
+          -89.5,
+          5.5
+        ],
+        "min": [
+          -27.500000000000004,
+          -92.5,
+          2.5000000000000004
+        ]
+      },
+      "center_of_mass": [
+        -22.5,
+        -91.0,
+        4.0
+      ],
+      "closed": true,
+      "density_g_cm3": 1.29,
+      "edges": 3,
+      "face_types": {
+        "cylinder": 1,
+        "plane": 2
+      },
+      "faces": 3,
+      "kernel": {
+        "edges": 3,
+        "faces": 3,
+        "shells": 1,
+        "vertices": 2
+      },
+      "mass_g": 0.09118472677044354,
+      "material": "Default",
+      "measured_by": "smlib",
+      "name": "JointPin3",
+      "notes": [],
+      "vertices": 2,
+      "volume_mm3": 70.68583470577018
+    },
+    {
+      "area_mm2": 108.3849465488479,
+      "bbox": {
+        "max": [
+          -17.499999999999996,
+          -41.49999999999999,
+          5.500000000000002
+        ],
+        "min": [
+          -27.500000000000004,
+          -44.50000000000001,
+          2.499999999999999
+        ]
+      },
+      "center_of_mass": [
+        -22.5,
+        -43.0,
+        4.0
+      ],
+      "closed": true,
+      "density_g_cm3": 1.29,
+      "edges": 3,
+      "face_types": {
+        "cylinder": 1,
+        "plane": 2
+      },
+      "faces": 3,
+      "kernel": {
+        "edges": 3,
+        "faces": 3,
+        "shells": 1,
+        "vertices": 2
+      },
+      "mass_g": 0.0911847267704438,
+      "material": "Default",
+      "measured_by": "smlib",
+      "name": "JointPin4",
+      "notes": [],
+      "vertices": 2,
+      "volume_mm3": 70.68583470577039
+    },
+    {
+      "area_mm2": 108.38494654884789,
+      "bbox": {
+        "max": [
+          -17.499999999999996,
+          6.500000000000001,
+          5.500000000000001
+        ],
+        "min": [
+          -27.500000000000004,
+          3.5,
+          2.4999999999999996
+        ]
+      },
+      "center_of_mass": [
+        -22.5,
+        5.0,
+        4.0
+      ],
+      "closed": true,
+      "density_g_cm3": 1.29,
+      "edges": 3,
+      "face_types": {
+        "cylinder": 1,
+        "plane": 2
+      },
+      "faces": 3,
+      "kernel": {
+        "edges": 3,
+        "faces": 3,
+        "shells": 1,
+        "vertices": 2
+      },
+      "mass_g": 0.09118472677044377,
+      "material": "Default",
+      "measured_by": "smlib",
+      "name": "JointPin5",
+      "notes": [],
+      "vertices": 2,
+      "volume_mm3": 70.68583470577036
+    },
+    {
+      "area_mm2": 108.38494654884676,
+      "bbox": {
+        "max": [
+          -148.5,
+          -24.999999999999996,
+          5.4999999999999885
+        ],
+        "min": [
+          -151.5,
+          -35.00000000000001,
+          2.500000000000013
+        ]
+      },
+      "center_of_mass": [
+        -150.0,
+        -30.0,
+        3.9999999999999996
+      ],
+      "closed": true,
+      "density_g_cm3": 1.29,
+      "edges": 3,
+      "face_types": {
+        "cylinder": 1,
+        "plane": 2
+      },
+      "faces": 3,
+      "kernel": {
+        "edges": 3,
+        "faces": 3,
+        "shells": 1,
+        "vertices": 2
+      },
+      "mass_g": 0.09118472677044194,
+      "material": "Default",
+      "measured_by": "smlib",
+      "name": "JointPin6",
+      "notes": [],
+      "vertices": 2,
+      "volume_mm3": 70.68583470576894
+    },
+    {
+      "area_mm2": 108.38494654884677,
+      "bbox": {
+        "max": [
+          151.50000000000003,
+          -24.999999999999996,
+          5.499999999999988
+        ],
+        "min": [
+          148.5,
+          -35.00000000000001,
+          2.500000000000013
+        ]
+      },
+      "center_of_mass": [
+        150.0,
+        -30.0,
+        3.9999999999999996
+      ],
+      "closed": true,
+      "density_g_cm3": 1.29,
+      "edges": 3,
+      "face_types": {
+        "cylinder": 1,
+        "plane": 2
+      },
+      "faces": 3,
+      "kernel": {
+        "edges": 3,
+        "faces": 3,
+        "shells": 1,
+        "vertices": 2
+      },
+      "mass_g": 0.0911847267704421,
+      "material": "Default",
+      "measured_by": "smlib",
+      "name": "JointPin7",
+      "notes": [],
+      "vertices": 2,
+      "volume_mm3": 70.68583470576908
+    }
+  ],
+  "body_count": 15,
+  "params": [
+    {
+      "comment": "",
+      "error": null,
+      "expression": "320 mm",
+      "model": false,
+      "name": "rack_width",
+      "unit": "mm",
+      "value": 320.0
+    },
+    {
+      "comment": "",
+      "error": null,
+      "expression": "290 mm",
+      "model": false,
+      "name": "rack_height",
+      "unit": "mm",
+      "value": 290.0
+    },
+    {
+      "comment": "",
+      "error": null,
+      "expression": "8 mm",
+      "model": false,
+      "name": "frame_thickness",
+      "unit": "mm",
+      "value": 8.0
+    },
+    {
+      "comment": "",
+      "error": null,
+      "expression": "20 mm",
+      "model": false,
+      "name": "frame_side_width",
+      "unit": "mm",
+      "value": 20.0
+    },
+    {
+      "comment": "",
+      "error": null,
+      "expression": "15 mm",
+      "model": false,
+      "name": "corner_chamfer",
+      "unit": "mm",
+      "value": 15.0
+    },
+    {
+      "comment": "",
+      "error": null,
+      "expression": "4 mm",
+      "model": false,
+      "name": "bottom_clearance",
+      "unit": "mm",
+      "value": 4.0
+    },
+    {
+      "comment": "",
+      "error": null,
+      "expression": "60 mm",
+      "model": false,
+      "name": "header_height",
+      "unit": "mm",
+      "value": 60.0
+    },
+    {
+      "comment": "",
+      "error": null,
+      "expression": "27 mm",
+      "model": false,
+      "name": "text_height",
+      "unit": "mm",
+      "value": 27.0
+    },
+    {
+      "comment": "",
+      "error": null,
+      "expression": "2.5 mm",
+      "model": false,
+      "name": "text_extrusion",
+      "unit": "mm",
+      "value": 2.5
+    },
+    {
+      "comment": "",
+      "error": null,
+      "expression": "2 mm",
+      "model": false,
+      "name": "text_letter_spacing",
+      "unit": "mm",
+      "value": 2.0
+    },
+    {
+      "comment": "",
+      "error": null,
+      "expression": "3 mm",
+      "model": false,
+      "name": "panel_top_gap",
+      "unit": "mm",
+      "value": 3.0
+    },
+    {
+      "comment": "",
+      "error": null,
+      "expression": "250 mm",
+      "model": false,
+      "name": "panel_width",
+      "unit": "mm",
+      "value": 250.0
+    },
+    {
+      "comment": "",
+      "error": null,
+      "expression": "65 mm",
+      "model": false,
+      "name": "panel_height",
+      "unit": "mm",
+      "value": 65.0
+    },
+    {
+      "comment": "",
+      "error": null,
+      "expression": "4 mm",
+      "model": false,
+      "name": "panel_thickness",
+      "unit": "mm",
+      "value": 4.0
+    },
+    {
+      "comment": "",
+      "error": null,
+      "expression": "5 mm",
+      "model": false,
+      "name": "panel_corner_radius",
+      "unit": "mm",
+      "value": 5.0
+    },
+    {
+      "comment": "",
+      "error": null,
+      "expression": "5 mm",
+      "model": false,
+      "name": "panel_recess_depth",
+      "unit": "mm",
+      "value": 5.0
+    },
+    {
+      "comment": "",
+      "error": null,
+      "expression": "0.25 mm",
+      "model": false,
+      "name": "panel_fit_clearance",
+      "unit": "mm",
+      "value": 0.25
+    },
+    {
+      "comment": "",
+      "error": null,
+      "expression": "8 mm",
+      "model": false,
+      "name": "panel_band_margin",
+      "unit": "mm",
+      "value": 8.0
+    },
+    {
+      "comment": "",
+      "error": null,
+      "expression": "3",
+      "model": false,
+      "name": "rail_count",
+      "unit": "",
+      "value": 3.0
+    },
+    {
+      "comment": "",
+      "error": null,
+      "expression": "16 mm",
+      "model": false,
+      "name": "rail_height",
+      "unit": "mm",
+      "value": 16.0
+    },
+    {
+      "comment": "",
+      "error": null,
+      "expression": "8 mm",
+      "model": false,
+      "name": "rail_thickness",
+      "unit": "mm",
+      "value": 8.0
+    },
+    {
+      "comment": "",
+      "error": null,
+      "expression": "48 mm",
+      "model": false,
+      "name": "rail_spacing",
+      "unit": "mm",
+      "value": 48.0
+    },
+    {
+      "comment": "",
+      "error": null,
+      "expression": "7",
+      "model": false,
+      "name": "hooks_per_rail",
+      "unit": "",
+      "value": 7.0
+    },
+    {
+      "comment": "",
+      "error": null,
+      "expression": "10 mm",
+      "model": false,
+      "name": "hook_width",
+      "unit": "mm",
+      "value": 10.0
+    },
+    {
+      "comment": "",
+      "error": null,
+      "expression": "6 mm",
+      "model": false,
+      "name": "hook_thickness",
+      "unit": "mm",
+      "value": 6.0
+    },
+    {
+      "comment": "",
+      "error": null,
+      "expression": "22 mm",
+      "model": false,
+      "name": "hook_projection",
+      "unit": "mm",
+      "value": 22.0
+    },
+    {
+      "comment": "",
+      "error": null,
+      "expression": "22 mm",
+      "model": false,
+      "name": "hook_drop",
+      "unit": "mm",
+      "value": 22.0
+    },
+    {
+      "comment": "",
+      "error": null,
+      "expression": "10 mm",
+      "model": false,
+      "name": "hook_tip_height",
+      "unit": "mm",
+      "value": 10.0
+    },
+    {
+      "comment": "",
+      "error": null,
+      "expression": "45 mm",
+      "model": false,
+      "name": "hook_spacing",
+      "unit": "mm",
+      "value": 45.0
+    },
+    {
+      "comment": "",
+      "error": null,
+      "expression": "4 mm",
+      "model": false,
+      "name": "hook_root_radius",
+      "unit": "mm",
+      "value": 4.0
+    },
+    {
+      "comment": "",
+      "error": null,
+      "expression": "2 mm",
+      "model": false,
+      "name": "hook_tip_radius",
+      "unit": "mm",
+      "value": 2.0
+    },
+    {
+      "comment": "",
+      "error": null,
+      "expression": "5 mm",
+      "model": false,
+      "name": "mounting_hole_diameter",
+      "unit": "mm",
+      "value": 5.0
+    },
+    {
+      "comment": "",
+      "error": null,
+      "expression": "10 mm",
+      "model": false,
+      "name": "screw_head_recess_diameter",
+      "unit": "mm",
+      "value": 10.0
+    },
+    {
+      "comment": "",
+      "error": null,
+      "expression": "3 mm",
+      "model": false,
+      "name": "screw_head_recess_depth",
+      "unit": "mm",
+      "value": 3.0
+    },
+    {
+      "comment": "",
+      "error": null,
+      "expression": "15 mm",
+      "model": false,
+      "name": "mounting_edge_distance",
+      "unit": "mm",
+      "value": 15.0
+    },
+    {
+      "comment": "",
+      "error": null,
+      "expression": "1.5 mm",
+      "model": false,
+      "name": "circuit_trace_width",
+      "unit": "mm",
+      "value": 1.5
+    },
+    {
+      "comment": "",
+      "error": null,
+      "expression": "0.8 mm",
+      "model": false,
+      "name": "circuit_trace_height",
+      "unit": "mm",
+      "value": 0.8
+    },
+    {
+      "comment": "",
+      "error": null,
+      "expression": "3.5 mm",
+      "model": false,
+      "name": "circuit_terminal_diameter",
+      "unit": "mm",
+      "value": 3.5
+    },
+    {
+      "comment": "",
+      "error": null,
+      "expression": "1.2 mm",
+      "model": false,
+      "name": "accent_height",
+      "unit": "mm",
+      "value": 1.2
+    },
+    {
+      "comment": "",
+      "error": null,
+      "expression": "0.25 mm",
+      "model": false,
+      "name": "joint_clearance",
+      "unit": "mm",
+      "value": 0.25
+    },
+    {
+      "comment": "",
+      "error": null,
+      "expression": "256 mm",
+      "model": false,
+      "name": "printer_bed_width",
+      "unit": "mm",
+      "value": 256.0
+    },
+    {
+      "comment": "",
+      "error": null,
+      "expression": "256 mm",
+      "model": false,
+      "name": "printer_bed_depth",
+      "unit": "mm",
+      "value": 256.0
+    },
+    {
+      "comment": "",
+      "error": null,
+      "expression": "-rack_height/2 + frame_side_width + bottom_clearance + hook_drop + rail_height/2",
+      "model": false,
+      "name": "rail_y_bottom",
+      "unit": "mm",
+      "value": -91.0
+    },
+    {
+      "comment": "",
+      "error": null,
+      "expression": "rail_y_bottom + (rail_count - 1) * rail_spacing",
+      "model": false,
+      "name": "rail_y_top",
+      "unit": "mm",
+      "value": 5.0
+    },
+    {
+      "comment": "",
+      "error": null,
+      "expression": "rail_y_top + rail_height/2 + 4",
+      "model": false,
+      "name": "panel_bottom",
+      "unit": "mm",
+      "value": 17.0
+    },
+    {
+      "comment": "",
+      "error": null,
+      "expression": "panel_bottom + panel_height/2",
+      "model": false,
+      "name": "panel_center_y",
+      "unit": "mm",
+      "value": 49.5
+    },
+    {
+      "comment": "",
+      "error": null,
+      "expression": "panel_center_y - panel_height/2 - panel_band_margin",
+      "model": false,
+      "name": "panel_band_bottom",
+      "unit": "mm",
+      "value": 9.0
+    },
+    {
+      "comment": "",
+      "error": null,
+      "expression": "panel_center_y + panel_height/2 + panel_band_margin",
+      "model": false,
+      "name": "panel_band_top",
+      "unit": "mm",
+      "value": 90.0
+    },
+    {
+      "comment": "",
+      "error": null,
+      "expression": "-(hooks_per_rail - 1) * hook_spacing / 2",
+      "model": false,
+      "name": "hook_x0",
+      "unit": "mm",
+      "value": -135.0
+    },
+    {
+      "comment": "",
+      "error": null,
+      "expression": "rail_y_top - rail_height/2 - hook_drop",
+      "model": false,
+      "name": "hook_top_y_bottom",
+      "unit": "mm",
+      "value": -25.0
+    },
+    {
+      "comment": "",
+      "error": null,
+      "expression": "rail_y_bottom - rail_height/2 - hook_drop",
+      "model": false,
+      "name": "hook_bottom_y_bottom",
+      "unit": "mm",
+      "value": -121.0
+    },
+    {
+      "comment": "",
+      "error": null,
+      "expression": "rack_width/2 - mounting_edge_distance",
+      "model": false,
+      "name": "mount_hole_x",
+      "unit": "mm",
+      "value": 145.0
+    },
+    {
+      "comment": "",
+      "error": null,
+      "expression": "rack_height/2 - mounting_edge_distance",
+      "model": false,
+      "name": "mount_hole_y",
+      "unit": "mm",
+      "value": 130.0
+    }
+  ],
+  "sketches": [
+    {
+      "curves": 147,
+      "dof": 0,
+      "id": 11,
+      "name": "HeaderTextSketch",
+      "profiles": 12,
+      "status": "solved",
+      "visible": false,
+      "wires_ok": true
+    }
+  ],
+  "timeline": [
+    {
+      "error": null,
+      "id": 1,
+      "ms": 5.387424,
+      "name": "FramePlate",
+      "rolled_back": false,
+      "suppressed": false,
+      "type": "BoxFeature",
+      "warning": null
+    },
+    {
+      "error": null,
+      "id": 2,
+      "ms": 40.724954000000004,
+      "name": "FrameCornerChamfers",
+      "rolled_back": false,
+      "suppressed": false,
+      "type": "ChamferFeature",
+      "warning": null
+    },
+    {
+      "error": null,
+      "id": 3,
+      "ms": 9.461621,
+      "name": "OpeningBelowBottomRail",
+      "rolled_back": false,
+      "suppressed": false,
+      "type": "BoxFeature",
+      "warning": null
+    },
+    {
+      "error": null,
+      "id": 4,
+      "ms": 9.554637,
+      "name": "OpeningBetweenRails1",
+      "rolled_back": false,
+      "suppressed": false,
+      "type": "BoxFeature",
+      "warning": null
+    },
+    {
+      "error": null,
+      "id": 5,
+      "ms": 10.932706,
+      "name": "OpeningBetweenRails2",
+      "rolled_back": false,
+      "suppressed": false,
+      "type": "BoxFeature",
+      "warning": null
+    },
+    {
+      "error": null,
+      "id": 6,
+      "ms": 44.37124,
+      "name": "MountHoleLeft",
+      "rolled_back": false,
+      "suppressed": false,
+      "type": "HoleFeature",
+      "warning": null
+    },
+    {
+      "error": null,
+      "id": 7,
+      "ms": 45.903211,
+      "name": "MountHoleRight",
+      "rolled_back": false,
+      "suppressed": false,
+      "type": "HoleFeature",
+      "warning": null
+    },
+    {
+      "error": null,
+      "id": 8,
+      "ms": 10.927417,
+      "name": "DisplayPanelPocket",
+      "rolled_back": false,
+      "suppressed": false,
+      "type": "BoxFeature",
+      "warning": null
+    },
+    {
+      "error": null,
+      "id": 9,
+      "ms": 2.271513,
+      "name": "DisplayPanelInsert",
+      "rolled_back": false,
+      "suppressed": false,
+      "type": "BoxFeature",
+      "warning": null
+    },
+    {
+      "error": null,
+      "id": 10,
+      "ms": 15.809273,
+      "name": "DisplayPanelCornerFillets",
+      "rolled_back": false,
+      "suppressed": false,
+      "type": "FilletFeature",
+      "warning": null
+    },
+    {
+      "error": null,
+      "id": 11,
+      "ms": 27.234512,
+      "name": "HeaderTextSketch",
+      "rolled_back": false,
+      "suppressed": false,
+      "type": "Sketch",
+      "warning": null
+    },
+    {
+      "error": null,
+      "id": 12,
+      "ms": 140.254645,
+      "name": "HeaderTextExtrusion",
+      "rolled_back": false,
+      "suppressed": false,
+      "type": "ExtrudeFeature",
+      "warning": null
+    },
+    {
+      "error": null,
+      "id": 13,
+      "ms": 10.870318000000001,
+      "name": "JoinHeaderLetters",
+      "rolled_back": false,
+      "suppressed": false,
+      "type": "CombineFeature",
+      "warning": "Combine Join keeps the 9 separate pieces of `HeaderText` in one body"
+    },
+    {
+      "error": null,
+      "id": 14,
+      "ms": 22.847744,
+      "name": "HookStem",
+      "rolled_back": false,
+      "suppressed": false,
+      "type": "BoxFeature",
+      "warning": null
+    },
+    {
+      "error": null,
+      "id": 15,
+      "ms": 20.634903,
+      "name": "HookShelf",
+      "rolled_back": false,
+      "suppressed": false,
+      "type": "BoxFeature",
+      "warning": null
+    },
+    {
+      "error": null,
+      "id": 16,
+      "ms": 14.865385,
+      "name": "HookRetentionLip",
+      "rolled_back": false,
+      "suppressed": false,
+      "type": "BoxFeature",
+      "warning": null
+    },
+    {
+      "error": null,
+      "id": 17,
+      "ms": 1020.4065600000001,
+      "name": "MedalHookPattern",
+      "rolled_back": false,
+      "suppressed": false,
+      "type": "RectangularPatternFeature",
+      "warning": null
+    },
+    {
+      "error": null,
+      "id": 18,
+      "ms": 3.722901,
+      "name": "SideAccentLeftMain",
+      "rolled_back": false,
+      "suppressed": false,
+      "type": "BoxFeature",
+      "warning": null
+    },
+    {
+      "error": null,
+      "id": 19,
+      "ms": 11.914285999999999,
+      "name": "SideAccentLeftUpper",
+      "rolled_back": false,
+      "suppressed": false,
+      "type": "BoxFeature",
+      "warning": null
+    },
+    {
+      "error": null,
+      "id": 20,
+      "ms": 16.526802,
+      "name": "SideAccentLeftLower",
+      "rolled_back": false,
+      "suppressed": false,
+      "type": "BoxFeature",
+      "warning": null
+    },
+    {
+      "error": null,
+      "id": 21,
+      "ms": 2.177744,
+      "name": "SideAccentRightMain",
+      "rolled_back": false,
+      "suppressed": false,
+      "type": "BoxFeature",
+      "warning": null
+    },
+    {
+      "error": null,
+      "id": 22,
+      "ms": 9.840428,
+      "name": "SideAccentRightUpper",
+      "rolled_back": false,
+      "suppressed": false,
+      "type": "BoxFeature",
+      "warning": null
+    },
+    {
+      "error": null,
+      "id": 23,
+      "ms": 11.815619,
+      "name": "SideAccentRightLower",
+      "rolled_back": false,
+      "suppressed": false,
+      "type": "BoxFeature",
+      "warning": null
+    },
+    {
+      "error": null,
+      "id": 24,
+      "ms": 2.588833,
+      "name": "HeaderTraceLeftHorizontal",
+      "rolled_back": false,
+      "suppressed": false,
+      "type": "BoxFeature",
+      "warning": null
+    },
+    {
+      "error": null,
+      "id": 25,
+      "ms": 7.659207,
+      "name": "HeaderTraceLeftOuterRiser",
+      "rolled_back": false,
+      "suppressed": false,
+      "type": "BoxFeature",
+      "warning": null
+    },
+    {
+      "error": null,
+      "id": 26,
+      "ms": 9.214813000000001,
+      "name": "HeaderTraceLeftInnerRiser",
+      "rolled_back": false,
+      "suppressed": false,
+      "type": "BoxFeature",
+      "warning": null
+    },
+    {
+      "error": null,
+      "id": 27,
+      "ms": 15.790788,
+      "name": "HeaderTraceLeftNodeOuter",
+      "rolled_back": false,
+      "suppressed": false,
+      "type": "CylinderFeature",
+      "warning": null
+    },
+    {
+      "error": null,
+      "id": 28,
+      "ms": 16.870803,
+      "name": "HeaderTraceLeftNodeInner",
+      "rolled_back": false,
+      "suppressed": false,
+      "type": "CylinderFeature",
+      "warning": null
+    },
+    {
+      "error": null,
+      "id": 29,
+      "ms": 28.287416999999998,
+      "name": "HeaderTraceLeftNodeCentre",
+      "rolled_back": false,
+      "suppressed": false,
+      "type": "CylinderFeature",
+      "warning": null
+    },
+    {
+      "error": null,
+      "id": 30,
+      "ms": 2.531555,
+      "name": "HeaderTraceRightHorizontal",
+      "rolled_back": false,
+      "suppressed": false,
+      "type": "BoxFeature",
+      "warning": null
+    },
+    {
+      "error": null,
+      "id": 31,
+      "ms": 9.652482000000001,
+      "name": "HeaderTraceRightOuterRiser",
+      "rolled_back": false,
+      "suppressed": false,
+      "type": "BoxFeature",
+      "warning": null
+    },
+    {
+      "error": null,
+      "id": 32,
+      "ms": 10.605427,
+      "name": "HeaderTraceRightInnerRiser",
+      "rolled_back": false,
+      "suppressed": false,
+      "type": "BoxFeature",
+      "warning": null
+    },
+    {
+      "error": null,
+      "id": 33,
+      "ms": 17.683663,
+      "name": "HeaderTraceRightNodeOuter",
+      "rolled_back": false,
+      "suppressed": false,
+      "type": "CylinderFeature",
+      "warning": null
+    },
+    {
+      "error": null,
+      "id": 34,
+      "ms": 16.798667,
+      "name": "HeaderTraceRightNodeInner",
+      "rolled_back": false,
+      "suppressed": false,
+      "type": "CylinderFeature",
+      "warning": null
+    },
+    {
+      "error": null,
+      "id": 35,
+      "ms": 25.458659,
+      "name": "HeaderTraceRightNodeCentre",
+      "rolled_back": false,
+      "suppressed": false,
+      "type": "CylinderFeature",
+      "warning": null
+    },
+    {
+      "error": null,
+      "id": 36,
+      "ms": 2.0112799999999997,
+      "name": "PillarTraceLeftVertical",
+      "rolled_back": false,
+      "suppressed": false,
+      "type": "BoxFeature",
+      "warning": null
+    },
+    {
+      "error": null,
+      "id": 37,
+      "ms": 7.554899000000001,
+      "name": "PillarTraceLeftBranch1",
+      "rolled_back": false,
+      "suppressed": false,
+      "type": "BoxFeature",
+      "warning": null
+    },
+    {
+      "error": null,
+      "id": 38,
+      "ms": 16.185015,
+      "name": "PillarTraceLeftNode1",
+      "rolled_back": false,
+      "suppressed": false,
+      "type": "CylinderFeature",
+      "warning": null
+    },
+    {
+      "error": null,
+      "id": 39,
+      "ms": 10.444001,
+      "name": "PillarTraceLeftBranch2",
+      "rolled_back": false,
+      "suppressed": false,
+      "type": "BoxFeature",
+      "warning": null
+    },
+    {
+      "error": null,
+      "id": 40,
+      "ms": 25.027272,
+      "name": "PillarTraceLeftNode2",
+      "rolled_back": false,
+      "suppressed": false,
+      "type": "CylinderFeature",
+      "warning": null
+    },
+    {
+      "error": null,
+      "id": 41,
+      "ms": 2.003615,
+      "name": "PillarTraceRightVertical",
+      "rolled_back": false,
+      "suppressed": false,
+      "type": "BoxFeature",
+      "warning": null
+    },
+    {
+      "error": null,
+      "id": 42,
+      "ms": 7.398623,
+      "name": "PillarTraceRightBranch1",
+      "rolled_back": false,
+      "suppressed": false,
+      "type": "BoxFeature",
+      "warning": null
+    },
+    {
+      "error": null,
+      "id": 43,
+      "ms": 17.763354,
+      "name": "PillarTraceRightNode1",
+      "rolled_back": false,
+      "suppressed": false,
+      "type": "CylinderFeature",
+      "warning": null
+    },
+    {
+      "error": null,
+      "id": 44,
+      "ms": 15.709865,
+      "name": "PillarTraceRightBranch2",
+      "rolled_back": false,
+      "suppressed": false,
+      "type": "BoxFeature",
+      "warning": null
+    },
+    {
+      "error": null,
+      "id": 45,
+      "ms": 29.020255,
+      "name": "PillarTraceRightNode2",
+      "rolled_back": false,
+      "suppressed": false,
+      "type": "CylinderFeature",
+      "warning": null
+    },
+    {
+      "error": null,
+      "id": 46,
+      "ms": 2.014124,
+      "name": "PanelBorderBottom",
+      "rolled_back": false,
+      "suppressed": false,
+      "type": "BoxFeature",
+      "warning": null
+    },
+    {
+      "error": null,
+      "id": 47,
+      "ms": 7.27034,
+      "name": "PanelBorderVerticalLeft",
+      "rolled_back": false,
+      "suppressed": false,
+      "type": "BoxFeature",
+      "warning": null
+    },
+    {
+      "error": null,
+      "id": 48,
+      "ms": 9.018882000000001,
+      "name": "PanelBorderVerticalRight",
+      "rolled_back": false,
+      "suppressed": false,
+      "type": "BoxFeature",
+      "warning": null
+    },
+    {
+      "error": null,
+      "id": 49,
+      "ms": 14.485466,
+      "name": "PanelBorderTop",
+      "rolled_back": false,
+      "suppressed": false,
+      "type": "BoxFeature",
+      "warning": null
+    },
+    {
+      "error": null,
+      "id": 50,
+      "ms": 45.380932,
+      "name": "PanelBorderNodeBottomLeft",
+      "rolled_back": false,
+      "suppressed": false,
+      "type": "CylinderFeature",
+      "warning": null
+    },
+    {
+      "error": null,
+      "id": 51,
+      "ms": 24.849225,
+      "name": "PanelBorderNodeTopLeft",
+      "rolled_back": false,
+      "suppressed": false,
+      "type": "CylinderFeature",
+      "warning": null
+    },
+    {
+      "error": null,
+      "id": 52,
+      "ms": 53.476616,
+      "name": "PanelBorderNodeBottomRight",
+      "rolled_back": false,
+      "suppressed": false,
+      "type": "CylinderFeature",
+      "warning": null
+    },
+    {
+      "error": null,
+      "id": 53,
+      "ms": 47.066995,
+      "name": "PanelBorderNodeTopRight",
+      "rolled_back": false,
+      "suppressed": false,
+      "type": "CylinderFeature",
+      "warning": null
+    },
+    {
+      "error": null,
+      "id": 54,
+      "ms": 1.995419,
+      "name": "RailHex1Box",
+      "rolled_back": false,
+      "suppressed": false,
+      "type": "BoxFeature",
+      "warning": null
+    },
+    {
+      "error": null,
+      "id": 55,
+      "ms": 22.969295000000002,
+      "name": "RailHex1Chamfer",
+      "rolled_back": false,
+      "suppressed": false,
+      "type": "ChamferFeature",
+      "warning": null
+    },
+    {
+      "error": null,
+      "id": 56,
+      "ms": 2.340913,
+      "name": "RailHex2Box",
+      "rolled_back": false,
+      "suppressed": false,
+      "type": "BoxFeature",
+      "warning": null
+    },
+    {
+      "error": null,
+      "id": 57,
+      "ms": 22.790034000000002,
+      "name": "RailHex2Chamfer",
+      "rolled_back": false,
+      "suppressed": false,
+      "type": "ChamferFeature",
+      "warning": null
+    },
+    {
+      "error": null,
+      "id": 58,
+      "ms": 3.489439,
+      "name": "RailHex3Box",
+      "rolled_back": false,
+      "suppressed": false,
+      "type": "BoxFeature",
+      "warning": null
+    },
+    {
+      "error": null,
+      "id": 59,
+      "ms": 38.014860999999996,
+      "name": "RailHex3Chamfer",
+      "rolled_back": false,
+      "suppressed": false,
+      "type": "ChamferFeature",
+      "warning": null
+    },
+    {
+      "error": null,
+      "id": 60,
+      "ms": 3.832258,
+      "name": "RailTrace1LLine",
+      "rolled_back": false,
+      "suppressed": false,
+      "type": "BoxFeature",
+      "warning": null
+    },
+    {
+      "error": null,
+      "id": 61,
+      "ms": 17.145042999999998,
+      "name": "RailTrace1LNodeOuter",
+      "rolled_back": false,
+      "suppressed": false,
+      "type": "CylinderFeature",
+      "warning": null
+    },
+    {
+      "error": null,
+      "id": 62,
+      "ms": 15.389057,
+      "name": "RailTrace1LNodeInner",
+      "rolled_back": false,
+      "suppressed": false,
+      "type": "CylinderFeature",
+      "warning": null
+    },
+    {
+      "error": null,
+      "id": 63,
+      "ms": 1.966565,
+      "name": "RailTrace1RLine",
+      "rolled_back": false,
+      "suppressed": false,
+      "type": "BoxFeature",
+      "warning": null
+    },
+    {
+      "error": null,
+      "id": 64,
+      "ms": 14.211597,
+      "name": "RailTrace1RNodeOuter",
+      "rolled_back": false,
+      "suppressed": false,
+      "type": "CylinderFeature",
+      "warning": null
+    },
+    {
+      "error": null,
+      "id": 65,
+      "ms": 14.080368,
+      "name": "RailTrace1RNodeInner",
+      "rolled_back": false,
+      "suppressed": false,
+      "type": "CylinderFeature",
+      "warning": null
+    },
+    {
+      "error": null,
+      "id": 66,
+      "ms": 2.073277,
+      "name": "RailTrace2LLine",
+      "rolled_back": false,
+      "suppressed": false,
+      "type": "BoxFeature",
+      "warning": null
+    },
+    {
+      "error": null,
+      "id": 67,
+      "ms": 14.072945,
+      "name": "RailTrace2LNodeOuter",
+      "rolled_back": false,
+      "suppressed": false,
+      "type": "CylinderFeature",
+      "warning": null
+    },
+    {
+      "error": null,
+      "id": 68,
+      "ms": 14.839025000000001,
+      "name": "RailTrace2LNodeInner",
+      "rolled_back": false,
+      "suppressed": false,
+      "type": "CylinderFeature",
+      "warning": null
+    },
+    {
+      "error": null,
+      "id": 69,
+      "ms": 1.9294939999999998,
+      "name": "RailTrace2RLine",
+      "rolled_back": false,
+      "suppressed": false,
+      "type": "BoxFeature",
+      "warning": null
+    },
+    {
+      "error": null,
+      "id": 70,
+      "ms": 13.687374,
+      "name": "RailTrace2RNodeOuter",
+      "rolled_back": false,
+      "suppressed": false,
+      "type": "CylinderFeature",
+      "warning": null
+    },
+    {
+      "error": null,
+      "id": 71,
+      "ms": 14.753313,
+      "name": "RailTrace2RNodeInner",
+      "rolled_back": false,
+      "suppressed": false,
+      "type": "CylinderFeature",
+      "warning": null
+    },
+    {
+      "error": null,
+      "id": 72,
+      "ms": 2.163738,
+      "name": "RailTrace3LLine",
+      "rolled_back": false,
+      "suppressed": false,
+      "type": "BoxFeature",
+      "warning": null
+    },
+    {
+      "error": null,
+      "id": 73,
+      "ms": 14.039181,
+      "name": "RailTrace3LNodeOuter",
+      "rolled_back": false,
+      "suppressed": false,
+      "type": "CylinderFeature",
+      "warning": null
+    },
+    {
+      "error": null,
+      "id": 74,
+      "ms": 14.974703,
+      "name": "RailTrace3LNodeInner",
+      "rolled_back": false,
+      "suppressed": false,
+      "type": "CylinderFeature",
+      "warning": null
+    },
+    {
+      "error": null,
+      "id": 75,
+      "ms": 2.276662,
+      "name": "RailTrace3RLine",
+      "rolled_back": false,
+      "suppressed": false,
+      "type": "BoxFeature",
+      "warning": null
+    },
+    {
+      "error": null,
+      "id": 76,
+      "ms": 13.750734000000001,
+      "name": "RailTrace3RNodeOuter",
+      "rolled_back": false,
+      "suppressed": false,
+      "type": "CylinderFeature",
+      "warning": null
+    },
+    {
+      "error": null,
+      "id": 77,
+      "ms": 14.509051,
+      "name": "RailTrace3RNodeInner",
+      "rolled_back": false,
+      "suppressed": false,
+      "type": "CylinderFeature",
+      "warning": null
+    },
+    {
+      "error": null,
+      "id": 78,
+      "ms": 265.879381,
+      "name": "CombineDecorations",
+      "rolled_back": false,
+      "suppressed": false,
+      "type": "CombineFeature",
+      "warning": "Combine Join keeps the 14 separate pieces of `Decor_Right` in one body"
+    },
+    {
+      "error": null,
+      "id": 79,
+      "ms": 150.178331,
+      "name": "SplitFrameVertical",
+      "rolled_back": false,
+      "suppressed": false,
+      "type": "SplitBodyFeature",
+      "warning": null
+    },
+    {
+      "error": null,
+      "id": 80,
+      "ms": 95.375543,
+      "name": "SplitFrameRightHoriz",
+      "rolled_back": false,
+      "suppressed": false,
+      "type": "SplitBodyFeature",
+      "warning": null
+    },
+    {
+      "error": null,
+      "id": 81,
+      "ms": 51.851758,
+      "name": "SplitFrameLeftHoriz",
+      "rolled_back": false,
+      "suppressed": false,
+      "type": "SplitBodyFeature",
+      "warning": null
+    },
+    {
+      "error": null,
+      "id": 82,
+      "ms": 91.06352600000001,
+      "name": "SplitDecorPrinterBed",
+      "rolled_back": false,
+      "suppressed": false,
+      "type": "SplitBodyFeature",
+      "warning": null
+    },
+    {
+      "error": null,
+      "id": 83,
+      "ms": 30.858426,
+      "name": "JointSeamHole1",
+      "rolled_back": false,
+      "suppressed": false,
+      "type": "CylinderFeature",
+      "warning": null
+    },
+    {
+      "error": null,
+      "id": 84,
+      "ms": 41.436150999999995,
+      "name": "JointSeamHole2",
+      "rolled_back": false,
+      "suppressed": false,
+      "type": "CylinderFeature",
+      "warning": null
+    },
+    {
+      "error": null,
+      "id": 85,
+      "ms": 44.923796,
+      "name": "JointSeamHole3",
+      "rolled_back": false,
+      "suppressed": false,
+      "type": "CylinderFeature",
+      "warning": null
+    },
+    {
+      "error": null,
+      "id": 86,
+      "ms": 36.148115000000004,
+      "name": "JointSeamHole4",
+      "rolled_back": false,
+      "suppressed": false,
+      "type": "CylinderFeature",
+      "warning": null
+    },
+    {
+      "error": null,
+      "id": 87,
+      "ms": 23.726539000000002,
+      "name": "JointSeamHole5",
+      "rolled_back": false,
+      "suppressed": false,
+      "type": "CylinderFeature",
+      "warning": null
+    },
+    {
+      "error": null,
+      "id": 88,
+      "ms": 27.852843,
+      "name": "JointSeamHole6",
+      "rolled_back": false,
+      "suppressed": false,
+      "type": "CylinderFeature",
+      "warning": null
+    },
+    {
+      "error": null,
+      "id": 89,
+      "ms": 28.475513,
+      "name": "JointSeamHole7",
+      "rolled_back": false,
+      "suppressed": false,
+      "type": "CylinderFeature",
+      "warning": null
+    },
+    {
+      "error": null,
+      "id": 90,
+      "ms": 3.258772,
+      "name": "JointPin1Body",
+      "rolled_back": false,
+      "suppressed": false,
+      "type": "CylinderFeature",
+      "warning": null
+    },
+    {
+      "error": null,
+      "id": 91,
+      "ms": 3.4395939999999996,
+      "name": "JointPin2Body",
+      "rolled_back": false,
+      "suppressed": false,
+      "type": "CylinderFeature",
+      "warning": null
+    },
+    {
+      "error": null,
+      "id": 92,
+      "ms": 3.737419,
+      "name": "JointPin3Body",
+      "rolled_back": false,
+      "suppressed": false,
+      "type": "CylinderFeature",
+      "warning": null
+    },
+    {
+      "error": null,
+      "id": 93,
+      "ms": 4.009665,
+      "name": "JointPin4Body",
+      "rolled_back": false,
+      "suppressed": false,
+      "type": "CylinderFeature",
+      "warning": null
+    },
+    {
+      "error": null,
+      "id": 94,
+      "ms": 4.460318,
+      "name": "JointPin5Body",
+      "rolled_back": false,
+      "suppressed": false,
+      "type": "CylinderFeature",
+      "warning": null
+    },
+    {
+      "error": null,
+      "id": 95,
+      "ms": 3.409729,
+      "name": "JointPin6Body",
+      "rolled_back": false,
+      "suppressed": false,
+      "type": "CylinderFeature",
+      "warning": null
+    },
+    {
+      "error": null,
+      "id": 96,
+      "ms": 3.4462569999999997,
+      "name": "JointPin7Body",
+      "rolled_back": false,
+      "suppressed": false,
+      "type": "CylinderFeature",
+      "warning": null
+    }
+  ],
+  "total": {
+    "area_mm2": 259859.37299127123,
+    "edges": 1791,
+    "faces": 687,
+    "mass_g": 775.551970335429,
+    "open_bodies_skipped": 0,
+    "vertices": 1192,
+    "volume_mm3": 601203.0777794021
+  }
+}

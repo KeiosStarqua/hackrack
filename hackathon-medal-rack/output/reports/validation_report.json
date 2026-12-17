@@ -1,0 +1,292 @@
+{
+  "summary": {
+    "total": 52,
+    "passed": 52,
+    "failed": 0
+  },
+  "assumptions": {
+    "units": "mm",
+    "bed_mm": [
+      256,
+      256
+    ],
+    "density_g_cm3_default": 1.29,
+    "note": "Mass values use SolidCraft default density and are not a material/load certification.",
+    "replaceable_hooks": "not implemented in this revision (integrated J-hooks; standalone hook test coupon provided)",
+    "freecad_inspection": "not run: FreeCAD not installed in environment; STEP validation done via SolidCraft rebuild + STL mesh checks",
+    "unsupported_or_deferred": [
+      "text edge chamfer (0.5 mm) not applied to sketch-text solid",
+      "hook root fillet (4 mm) and tip radius (2 mm) not modeled; hooks are rectangular J-sections",
+      "replaceable/detachable hooks not implemented; hooks integrated with frame quadrants",
+      "exploded assembly preview not generated (explode.create requires component occurrences; bodies are at root)",
+      "modular combined STL omitted because touching split bodies form non-manifold seams; individual parts are watertight"
+    ]
+  },
+  "checks": [
+    {
+      "check": "hook total equals 21",
+      "ok": true,
+      "detail": "7 x 3 = 21"
+    },
+    {
+      "check": "hooks fit within rail span",
+      "ok": true,
+      "detail": "280 mm span <= 280 mm"
+    },
+    {
+      "check": "hook spacing prevents overlap",
+      "ok": true,
+      "detail": "spacing 45 mm"
+    },
+    {
+      "check": "frame wall >= 3 x nozzle",
+      "ok": true,
+      "detail": "side wall 20 mm"
+    },
+    {
+      "check": "base thickness >= 3 x nozzle",
+      "ok": true,
+      "detail": "8 mm"
+    },
+    {
+      "check": "hook fillet parameter fits hook width",
+      "ok": true,
+      "detail": "4 mm (fillet not yet modeled in SolidCraft timeline)"
+    },
+    {
+      "check": "Frame volume matches analytic 21-hook model",
+      "ok": true,
+      "detail": "measured 524213.66 mm3 vs expected 524213.66 mm3"
+    },
+    {
+      "check": "Frame bbox = 320 x 290 x 30 mm (21 hooks)",
+      "ok": true,
+      "detail": "{\"max\": [160.0, 145.0, 30.0], \"min\": [-160.0, -145.0, -1.7763568394002505e-15]}"
+    },
+    {
+      "check": "Frame is closed single shell",
+      "ok": true,
+      "detail": "closed=True shells=1 faces=243"
+    },
+    {
+      "check": "Frame has 4 cylindrical faces (2 clearance + 2 counterbores)",
+      "ok": true,
+      "detail": "cylinders=4"
+    },
+    {
+      "check": "DisplayPanel volume matches 250x65x4 rounded rect",
+      "ok": true,
+      "detail": "measured 64914.16 vs expected 64914.16 mm3"
+    },
+    {
+      "check": "DisplayPanel recessed inside frame front",
+      "ok": true,
+      "detail": "panel front z=7.25 < frame front 8 mm"
+    },
+    {
+      "check": "DisplayPanel closed single shell",
+      "ok": true,
+      "detail": "closed=True faces=10"
+    },
+    {
+      "check": "HACKATHON text clears mounting recesses",
+      "ok": true,
+      "detail": "text x-extent -125.62..125.62 vs limit \u00b1140.0"
+    },
+    {
+      "check": "HACKATHON text raised by 2.5 mm",
+      "ok": true,
+      "detail": "z 8.00..10.50"
+    },
+    {
+      "check": "HeaderText closed multi-shell body",
+      "ok": true,
+      "detail": "shells=9 volume=7543.4"
+    },
+    {
+      "check": "Decor blue geometry present and closed",
+      "ok": true,
+      "detail": "volume=4811.5 shells=14"
+    },
+    {
+      "check": "Decor sits above front face without exceeding thickness envelope",
+      "ok": true,
+      "detail": "z 8.00..9.20"
+    },
+    {
+      "check": "Full build has no failed timeline features",
+      "ok": true,
+      "detail": "136 steps"
+    },
+    {
+      "check": "Modular build has no failed timeline features",
+      "ok": true,
+      "detail": "164 steps"
+    },
+    {
+      "check": "Only intentional multi-shell combine warnings present",
+      "ok": true,
+      "detail": "JoinHeaderLetters: Combine Join keeps the 9 separate pieces of `HeaderText` in one body; CombineDecorations: Combine Join keeps the 14 separate pieces of `Decor` in one body"
+    },
+    {
+      "check": "All modular parts fit 256x256 bed with 2 mm margin",
+      "ok": true,
+      "detail": "largest width 251.25, height 196.75"
+    },
+    {
+      "check": "All modular bodies closed",
+      "ok": true,
+      "detail": "15 bodies"
+    },
+    {
+      "check": "Modular body set includes 4 frame quadrants, panel, text, 2 decor, 7 pins",
+      "ok": true,
+      "detail": "missing=[] extra=[]"
+    },
+    {
+      "check": "Modular volume reconciles with full minus 7 seam holes",
+      "ok": true,
+      "detail": "removed seam-hole volume 774.5 mm3 (pin volume 494.8 mm3)"
+    },
+    {
+      "check": "STL watertight: output/stl/hackathon-medal-rack.stl",
+      "ok": true,
+      "detail": "tris=24780 bad_edges=0 volume=601482.0"
+    },
+    {
+      "check": "Full assembly STL is ~320 x 290 x 30 mm",
+      "ok": true,
+      "detail": "bbox=[-160.0, -145.0, -0.0]..[160.0, 145.0, 30.0]"
+    },
+    {
+      "check": "STL watertight: output/stl/hook-test-coupon.stl",
+      "ok": true,
+      "detail": "tris=18054 bad_edges=0 volume=12874.05"
+    },
+    {
+      "check": "STL watertight: output/stl/parts/full/Frame.stl",
+      "ok": true,
+      "detail": "tris=5716 bad_edges=0 volume=524221.18"
+    },
+    {
+      "check": "STL watertight: output/stl/parts/full/DisplayPanel.stl",
+      "ok": true,
+      "detail": "tris=1340 bad_edges=0 volume=64912.22"
+    },
+    {
+      "check": "STL watertight: output/stl/parts/full/HeaderText.stl",
+      "ok": true,
+      "detail": "tris=2930 bad_edges=0 volume=7541.85"
+    },
+    {
+      "check": "STL watertight: output/stl/parts/full/Decor.stl",
+      "ok": true,
+      "detail": "tris=14794 bad_edges=0 volume=4806.76"
+    },
+    {
+      "check": "STL watertight: output/stl/parts/Decor_Left.stl",
+      "ok": true,
+      "detail": "tris=5976 bad_edges=0 volume=1463.39"
+    },
+    {
+      "check": "STL watertight: output/stl/parts/Decor_Right.stl",
+      "ok": true,
+      "detail": "tris=7826 bad_edges=0 volume=3344.8"
+    },
+    {
+      "check": "STL watertight: output/stl/parts/DisplayPanel.stl",
+      "ok": true,
+      "detail": "tris=1340 bad_edges=0 volume=64912.22"
+    },
+    {
+      "check": "STL watertight: output/stl/parts/Frame_BL.stl",
+      "ok": true,
+      "detail": "tris=4626 bad_edges=0 volume=86081.42"
+    },
+    {
+      "check": "STL watertight: output/stl/parts/Frame_BR.stl",
+      "ok": true,
+      "detail": "tris=4508 bad_edges=0 volume=111442.12"
+    },
+    {
+      "check": "STL watertight: output/stl/parts/Frame_TL.stl",
+      "ok": true,
+      "detail": "tris=4686 bad_edges=0 volume=142034.32"
+    },
+    {
+      "check": "STL watertight: output/stl/parts/Frame_TR.stl",
+      "ok": true,
+      "detail": "tris=4836 bad_edges=0 volume=183897.45"
+    },
+    {
+      "check": "STL watertight: output/stl/parts/HeaderText.stl",
+      "ok": true,
+      "detail": "tris=2930 bad_edges=0 volume=7541.85"
+    },
+    {
+      "check": "STL watertight: output/stl/parts/JointPin1.stl",
+      "ok": true,
+      "detail": "tris=15264 bad_edges=0 volume=70.64"
+    },
+    {
+      "check": "STL watertight: output/stl/parts/JointPin2.stl",
+      "ok": true,
+      "detail": "tris=15280 bad_edges=0 volume=70.64"
+    },
+    {
+      "check": "STL watertight: output/stl/parts/JointPin3.stl",
+      "ok": true,
+      "detail": "tris=15264 bad_edges=0 volume=70.64"
+    },
+    {
+      "check": "STL watertight: output/stl/parts/JointPin4.stl",
+      "ok": true,
+      "detail": "tris=15284 bad_edges=0 volume=70.64"
+    },
+    {
+      "check": "STL watertight: output/stl/parts/JointPin5.stl",
+      "ok": true,
+      "detail": "tris=15270 bad_edges=0 volume=70.64"
+    },
+    {
+      "check": "STL watertight: output/stl/parts/JointPin6.stl",
+      "ok": true,
+      "detail": "tris=15272 bad_edges=0 volume=70.64"
+    },
+    {
+      "check": "STL watertight: output/stl/parts/JointPin7.stl",
+      "ok": true,
+      "detail": "tris=15240 bad_edges=0 volume=70.64"
+    },
+    {
+      "check": "3MF multicolor materials: output/3mf/hackathon-medal-rack.3mf",
+      "ok": true,
+      "detail": "objects=4 triangles=24780 colors_ok=True"
+    },
+    {
+      "check": "3MF multicolor materials: output/3mf/hackathon-medal-rack-modular.3mf",
+      "ok": true,
+      "detail": "objects=15 triangles=143602 colors_ok=True"
+    },
+    {
+      "check": "Live parameter change hooks_per_rail=5 rebuild succeeds",
+      "ok": true,
+      "detail": "ok"
+    },
+    {
+      "check": "hooks_per_rail=5 removes exactly 6 hooks by volume",
+      "ok": true,
+      "detail": "measured 504293.66 vs expected 504293.66"
+    },
+    {
+      "check": "Live parameter change hook_spacing=40 rebuild succeeds",
+      "ok": true,
+      "detail": "ok"
+    }
+  ],
+  "printability": {
+    "all_modular_parts_fit": true,
+    "overhang_fraction_flat": 0.3837
+  },
+  "failed_checks": []
+}

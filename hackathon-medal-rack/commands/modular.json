@@ -1,0 +1,2328 @@
+{
+  "commands": [
+    {
+      "command": "parameters.add",
+      "params": {
+        "name": "rack_width",
+        "expression": "320 mm",
+        "unit": "mm"
+      }
+    },
+    {
+      "command": "parameters.add",
+      "params": {
+        "name": "rack_height",
+        "expression": "290 mm",
+        "unit": "mm"
+      }
+    },
+    {
+      "command": "parameters.add",
+      "params": {
+        "name": "frame_thickness",
+        "expression": "8 mm",
+        "unit": "mm"
+      }
+    },
+    {
+      "command": "parameters.add",
+      "params": {
+        "name": "frame_side_width",
+        "expression": "20 mm",
+        "unit": "mm"
+      }
+    },
+    {
+      "command": "parameters.add",
+      "params": {
+        "name": "corner_chamfer",
+        "expression": "15 mm",
+        "unit": "mm"
+      }
+    },
+    {
+      "command": "parameters.add",
+      "params": {
+        "name": "bottom_clearance",
+        "expression": "4 mm",
+        "unit": "mm"
+      }
+    },
+    {
+      "command": "parameters.add",
+      "params": {
+        "name": "header_height",
+        "expression": "60 mm",
+        "unit": "mm"
+      }
+    },
+    {
+      "command": "parameters.add",
+      "params": {
+        "name": "text_height",
+        "expression": "27 mm",
+        "unit": "mm"
+      }
+    },
+    {
+      "command": "parameters.add",
+      "params": {
+        "name": "text_extrusion",
+        "expression": "2.5 mm",
+        "unit": "mm"
+      }
+    },
+    {
+      "command": "parameters.add",
+      "params": {
+        "name": "text_letter_spacing",
+        "expression": "2 mm",
+        "unit": "mm"
+      }
+    },
+    {
+      "command": "parameters.add",
+      "params": {
+        "name": "panel_top_gap",
+        "expression": "3 mm",
+        "unit": "mm"
+      }
+    },
+    {
+      "command": "parameters.add",
+      "params": {
+        "name": "panel_width",
+        "expression": "250 mm",
+        "unit": "mm"
+      }
+    },
+    {
+      "command": "parameters.add",
+      "params": {
+        "name": "panel_height",
+        "expression": "65 mm",
+        "unit": "mm"
+      }
+    },
+    {
+      "command": "parameters.add",
+      "params": {
+        "name": "panel_thickness",
+        "expression": "4 mm",
+        "unit": "mm"
+      }
+    },
+    {
+      "command": "parameters.add",
+      "params": {
+        "name": "panel_corner_radius",
+        "expression": "5 mm",
+        "unit": "mm"
+      }
+    },
+    {
+      "command": "parameters.add",
+      "params": {
+        "name": "panel_recess_depth",
+        "expression": "5 mm",
+        "unit": "mm"
+      }
+    },
+    {
+      "command": "parameters.add",
+      "params": {
+        "name": "panel_fit_clearance",
+        "expression": "0.25 mm",
+        "unit": "mm"
+      }
+    },
+    {
+      "command": "parameters.add",
+      "params": {
+        "name": "panel_band_margin",
+        "expression": "8 mm",
+        "unit": "mm"
+      }
+    },
+    {
+      "command": "parameters.add",
+      "params": {
+        "name": "rail_count",
+        "expression": "3",
+        "unit": ""
+      }
+    },
+    {
+      "command": "parameters.add",
+      "params": {
+        "name": "rail_height",
+        "expression": "16 mm",
+        "unit": "mm"
+      }
+    },
+    {
+      "command": "parameters.add",
+      "params": {
+        "name": "rail_thickness",
+        "expression": "8 mm",
+        "unit": "mm"
+      }
+    },
+    {
+      "command": "parameters.add",
+      "params": {
+        "name": "rail_spacing",
+        "expression": "48 mm",
+        "unit": "mm"
+      }
+    },
+    {
+      "command": "parameters.add",
+      "params": {
+        "name": "hooks_per_rail",
+        "expression": "7",
+        "unit": ""
+      }
+    },
+    {
+      "command": "parameters.add",
+      "params": {
+        "name": "hook_width",
+        "expression": "10 mm",
+        "unit": "mm"
+      }
+    },
+    {
+      "command": "parameters.add",
+      "params": {
+        "name": "hook_thickness",
+        "expression": "6 mm",
+        "unit": "mm"
+      }
+    },
+    {
+      "command": "parameters.add",
+      "params": {
+        "name": "hook_projection",
+        "expression": "22 mm",
+        "unit": "mm"
+      }
+    },
+    {
+      "command": "parameters.add",
+      "params": {
+        "name": "hook_drop",
+        "expression": "22 mm",
+        "unit": "mm"
+      }
+    },
+    {
+      "command": "parameters.add",
+      "params": {
+        "name": "hook_tip_height",
+        "expression": "10 mm",
+        "unit": "mm"
+      }
+    },
+    {
+      "command": "parameters.add",
+      "params": {
+        "name": "hook_spacing",
+        "expression": "45 mm",
+        "unit": "mm"
+      }
+    },
+    {
+      "command": "parameters.add",
+      "params": {
+        "name": "hook_root_radius",
+        "expression": "4 mm",
+        "unit": "mm"
+      }
+    },
+    {
+      "command": "parameters.add",
+      "params": {
+        "name": "hook_tip_radius",
+        "expression": "2 mm",
+        "unit": "mm"
+      }
+    },
+    {
+      "command": "parameters.add",
+      "params": {
+        "name": "mounting_hole_diameter",
+        "expression": "5 mm",
+        "unit": "mm"
+      }
+    },
+    {
+      "command": "parameters.add",
+      "params": {
+        "name": "screw_head_recess_diameter",
+        "expression": "10 mm",
+        "unit": "mm"
+      }
+    },
+    {
+      "command": "parameters.add",
+      "params": {
+        "name": "screw_head_recess_depth",
+        "expression": "3 mm",
+        "unit": "mm"
+      }
+    },
+    {
+      "command": "parameters.add",
+      "params": {
+        "name": "mounting_edge_distance",
+        "expression": "15 mm",
+        "unit": "mm"
+      }
+    },
+    {
+      "command": "parameters.add",
+      "params": {
+        "name": "circuit_trace_width",
+        "expression": "1.5 mm",
+        "unit": "mm"
+      }
+    },
+    {
+      "command": "parameters.add",
+      "params": {
+        "name": "circuit_trace_height",
+        "expression": "0.8 mm",
+        "unit": "mm"
+      }
+    },
+    {
+      "command": "parameters.add",
+      "params": {
+        "name": "circuit_terminal_diameter",
+        "expression": "3.5 mm",
+        "unit": "mm"
+      }
+    },
+    {
+      "command": "parameters.add",
+      "params": {
+        "name": "accent_height",
+        "expression": "1.2 mm",
+        "unit": "mm"
+      }
+    },
+    {
+      "command": "parameters.add",
+      "params": {
+        "name": "joint_clearance",
+        "expression": "0.25 mm",
+        "unit": "mm"
+      }
+    },
+    {
+      "command": "parameters.add",
+      "params": {
+        "name": "printer_bed_width",
+        "expression": "256 mm",
+        "unit": "mm"
+      }
+    },
+    {
+      "command": "parameters.add",
+      "params": {
+        "name": "printer_bed_depth",
+        "expression": "256 mm",
+        "unit": "mm"
+      }
+    },
+    {
+      "command": "parameters.add",
+      "params": {
+        "name": "rail_y_bottom",
+        "expression": "-rack_height/2 + frame_side_width + bottom_clearance + hook_drop + rail_height/2",
+        "unit": "mm"
+      }
+    },
+    {
+      "command": "parameters.add",
+      "params": {
+        "name": "rail_y_top",
+        "expression": "rail_y_bottom + (rail_count - 1) * rail_spacing",
+        "unit": "mm"
+      }
+    },
+    {
+      "command": "parameters.add",
+      "params": {
+        "name": "panel_bottom",
+        "expression": "rail_y_top + rail_height/2 + 4",
+        "unit": "mm"
+      }
+    },
+    {
+      "command": "parameters.add",
+      "params": {
+        "name": "panel_center_y",
+        "expression": "panel_bottom + panel_height/2",
+        "unit": "mm"
+      }
+    },
+    {
+      "command": "parameters.add",
+      "params": {
+        "name": "panel_band_bottom",
+        "expression": "panel_center_y - panel_height/2 - panel_band_margin",
+        "unit": "mm"
+      }
+    },
+    {
+      "command": "parameters.add",
+      "params": {
+        "name": "panel_band_top",
+        "expression": "panel_center_y + panel_height/2 + panel_band_margin",
+        "unit": "mm"
+      }
+    },
+    {
+      "command": "parameters.add",
+      "params": {
+        "name": "hook_x0",
+        "expression": "-(hooks_per_rail - 1) * hook_spacing / 2",
+        "unit": "mm"
+      }
+    },
+    {
+      "command": "parameters.add",
+      "params": {
+        "name": "hook_top_y_bottom",
+        "expression": "rail_y_top - rail_height/2 - hook_drop",
+        "unit": "mm"
+      }
+    },
+    {
+      "command": "parameters.add",
+      "params": {
+        "name": "hook_bottom_y_bottom",
+        "expression": "rail_y_bottom - rail_height/2 - hook_drop",
+        "unit": "mm"
+      }
+    },
+    {
+      "command": "parameters.add",
+      "params": {
+        "name": "mount_hole_x",
+        "expression": "rack_width/2 - mounting_edge_distance",
+        "unit": "mm"
+      }
+    },
+    {
+      "command": "parameters.add",
+      "params": {
+        "name": "mount_hole_y",
+        "expression": "rack_height/2 - mounting_edge_distance",
+        "unit": "mm"
+      }
+    },
+    {
+      "command": "solid.box",
+      "params": {
+        "length": "rack_width",
+        "width": "rack_height",
+        "height": "frame_thickness",
+        "center": [
+          0,
+          0,
+          "frame_thickness/2"
+        ],
+        "operation": "new",
+        "name": "FramePlate",
+        "body_name": "Frame"
+      }
+    },
+    {
+      "command": "solid.chamfer",
+      "params": {
+        "edges": [
+          [
+            -160,
+            145,
+            4
+          ],
+          [
+            160,
+            145,
+            4
+          ],
+          [
+            -160,
+            -145,
+            4
+          ],
+          [
+            160,
+            -145,
+            4
+          ]
+        ],
+        "distance": "corner_chamfer",
+        "name": "FrameCornerChamfers"
+      }
+    },
+    {
+      "command": "solid.box",
+      "params": {
+        "length": "rack_width - 2*frame_side_width",
+        "width": "rail_y_bottom - rail_height/2 + rack_height/2 - frame_side_width",
+        "height": "frame_thickness + 2",
+        "center": [
+          0,
+          "(-rack_height/2 + frame_side_width + rail_y_bottom - rail_height/2)/2",
+          "frame_thickness/2"
+        ],
+        "operation": "cut",
+        "targets": [
+          "Frame"
+        ],
+        "name": "OpeningBelowBottomRail"
+      }
+    },
+    {
+      "command": "solid.box",
+      "params": {
+        "length": "rack_width - 2*frame_side_width",
+        "width": "rail_spacing - rail_height",
+        "height": "frame_thickness + 2",
+        "center": [
+          0,
+          "rail_y_bottom + 0.5*rail_spacing",
+          "frame_thickness/2"
+        ],
+        "operation": "cut",
+        "targets": [
+          "Frame"
+        ],
+        "name": "OpeningBetweenRails1"
+      }
+    },
+    {
+      "command": "solid.box",
+      "params": {
+        "length": "rack_width - 2*frame_side_width",
+        "width": "rail_spacing - rail_height",
+        "height": "frame_thickness + 2",
+        "center": [
+          0,
+          "rail_y_bottom + 1.5*rail_spacing",
+          "frame_thickness/2"
+        ],
+        "operation": "cut",
+        "targets": [
+          "Frame"
+        ],
+        "name": "OpeningBetweenRails2"
+      }
+    },
+    {
+      "command": "solid.hole",
+      "params": {
+        "position": [
+          "-mount_hole_x",
+          "mount_hole_y",
+          "frame_thickness"
+        ],
+        "diameter": "mounting_hole_diameter",
+        "type": "counterbore",
+        "cb_diameter": "screw_head_recess_diameter",
+        "cb_depth": "screw_head_recess_depth",
+        "name": "MountHoleLeft"
+      }
+    },
+    {
+      "command": "solid.hole",
+      "params": {
+        "position": [
+          "mount_hole_x",
+          "mount_hole_y",
+          "frame_thickness"
+        ],
+        "diameter": "mounting_hole_diameter",
+        "type": "counterbore",
+        "cb_diameter": "screw_head_recess_diameter",
+        "cb_depth": "screw_head_recess_depth",
+        "name": "MountHoleRight"
+      }
+    },
+    {
+      "command": "solid.box",
+      "params": {
+        "length": "panel_width + 2*panel_fit_clearance",
+        "width": "panel_height + 2*panel_fit_clearance",
+        "height": "panel_recess_depth + 1",
+        "center": [
+          0,
+          "panel_center_y",
+          "frame_thickness - panel_recess_depth/2 + 0.5"
+        ],
+        "operation": "cut",
+        "targets": [
+          "Frame"
+        ],
+        "name": "DisplayPanelPocket"
+      }
+    },
+    {
+      "command": "solid.box",
+      "params": {
+        "length": "panel_width",
+        "width": "panel_height",
+        "height": "panel_thickness",
+        "center": [
+          0,
+          "panel_center_y",
+          "frame_thickness - panel_recess_depth + panel_fit_clearance + panel_thickness/2"
+        ],
+        "operation": "new",
+        "name": "DisplayPanelInsert",
+        "body_name": "DisplayPanel"
+      }
+    },
+    {
+      "command": "solid.fillet",
+      "params": {
+        "edges": [
+          [
+            -125,
+            17,
+            5.25
+          ],
+          [
+            125,
+            17,
+            5.25
+          ],
+          [
+            -125,
+            82,
+            5.25
+          ],
+          [
+            125,
+            82,
+            5.25
+          ]
+        ],
+        "radius": "panel_corner_radius",
+        "body": "DisplayPanel",
+        "name": "DisplayPanelCornerFillets"
+      }
+    },
+    {
+      "command": "sketch.create",
+      "params": {
+        "plane": "XY",
+        "offset": "frame_thickness",
+        "name": "HeaderTextSketch"
+      }
+    },
+    {
+      "command": "sketch.text",
+      "params": {
+        "text": "HACKATHON",
+        "at": [
+          0,
+          "rack_height/2 - header_height/2"
+        ],
+        "height": "text_height",
+        "font": "Noto Sans",
+        "bold": true,
+        "align": "center",
+        "vertical_align": "middle",
+        "letter_spacing": "text_letter_spacing"
+      }
+    },
+    {
+      "command": "sketch.solve",
+      "params": {}
+    },
+    {
+      "command": "sketch.finish",
+      "params": {}
+    },
+    {
+      "command": "solid.extrude",
+      "params": {
+        "distance": "text_extrusion",
+        "operation": "new",
+        "name": "HeaderTextExtrusion",
+        "body_name": "HeaderText"
+      }
+    },
+    {
+      "command": "solid.combine",
+      "params": {
+        "target": "HeaderText",
+        "tools": [
+          "HeaderText (2)",
+          "HeaderText (3)",
+          "HeaderText (4)",
+          "HeaderText (5)",
+          "HeaderText (6)",
+          "HeaderText (7)",
+          "HeaderText (8)",
+          "HeaderText (9)"
+        ],
+        "operation": "join",
+        "touching": "one_body",
+        "name": "JoinHeaderLetters"
+      }
+    },
+    {
+      "command": "solid.box",
+      "params": {
+        "length": "hook_width",
+        "width": "rail_y_top - hook_top_y_bottom",
+        "height": "hook_thickness",
+        "center": [
+          "hook_x0",
+          "(rail_y_top + hook_top_y_bottom)/2",
+          "frame_thickness - 2 + hook_thickness/2"
+        ],
+        "operation": "join",
+        "targets": [
+          "Frame"
+        ],
+        "name": "HookStem"
+      }
+    },
+    {
+      "command": "solid.box",
+      "params": {
+        "length": "hook_width",
+        "width": "hook_thickness",
+        "height": "hook_projection + 2",
+        "center": [
+          "hook_x0",
+          "hook_top_y_bottom + hook_thickness/2",
+          "frame_thickness - 2 + (hook_projection + 2)/2"
+        ],
+        "operation": "join",
+        "targets": [
+          "Frame"
+        ],
+        "name": "HookShelf"
+      }
+    },
+    {
+      "command": "solid.box",
+      "params": {
+        "length": "hook_width",
+        "width": "hook_thickness + hook_tip_height",
+        "height": "hook_thickness",
+        "center": [
+          "hook_x0",
+          "hook_top_y_bottom + (hook_thickness + hook_tip_height)/2",
+          "frame_thickness + hook_projection - hook_thickness/2"
+        ],
+        "operation": "join",
+        "targets": [
+          "Frame"
+        ],
+        "name": "HookRetentionLip"
+      }
+    },
+    {
+      "command": "solid.pattern.rectangular",
+      "params": {
+        "features": [
+          "HookStem",
+          "HookShelf",
+          "HookRetentionLip"
+        ],
+        "dir1": [
+          1,
+          0,
+          0
+        ],
+        "count1": "hooks_per_rail",
+        "spacing1": "hook_spacing",
+        "dir2": [
+          0,
+          -1,
+          0
+        ],
+        "count2": "rail_count",
+        "spacing2": "rail_spacing",
+        "name": "MedalHookPattern"
+      }
+    },
+    {
+      "command": "solid.box",
+      "params": {
+        "length": 5,
+        "width": 80,
+        "height": "accent_height",
+        "center": [
+          -153,
+          5,
+          "frame_thickness + accent_height/2"
+        ],
+        "operation": "new",
+        "body_name": "Decor",
+        "name": "SideAccentLeftMain"
+      }
+    },
+    {
+      "command": "solid.box",
+      "params": {
+        "length": 12,
+        "width": 10,
+        "height": "accent_height",
+        "center": [
+          -150,
+          40,
+          "frame_thickness + accent_height/2"
+        ],
+        "operation": "join",
+        "targets": [
+          "Decor"
+        ],
+        "name": "SideAccentLeftUpper"
+      }
+    },
+    {
+      "command": "solid.box",
+      "params": {
+        "length": 12,
+        "width": 10,
+        "height": "accent_height",
+        "center": [
+          -150,
+          -30,
+          "frame_thickness + accent_height/2"
+        ],
+        "operation": "join",
+        "targets": [
+          "Decor"
+        ],
+        "name": "SideAccentLeftLower"
+      }
+    },
+    {
+      "command": "solid.box",
+      "params": {
+        "length": 5,
+        "width": 80,
+        "height": "accent_height",
+        "center": [
+          153,
+          5,
+          "frame_thickness + accent_height/2"
+        ],
+        "operation": "new",
+        "body_name": "DecorSideRight",
+        "name": "SideAccentRightMain"
+      }
+    },
+    {
+      "command": "solid.box",
+      "params": {
+        "length": 12,
+        "width": 10,
+        "height": "accent_height",
+        "center": [
+          150,
+          40,
+          "frame_thickness + accent_height/2"
+        ],
+        "operation": "join",
+        "targets": [
+          "DecorSideRight"
+        ],
+        "name": "SideAccentRightUpper"
+      }
+    },
+    {
+      "command": "solid.box",
+      "params": {
+        "length": 12,
+        "width": 10,
+        "height": "accent_height",
+        "center": [
+          150,
+          -30,
+          "frame_thickness + accent_height/2"
+        ],
+        "operation": "join",
+        "targets": [
+          "DecorSideRight"
+        ],
+        "name": "SideAccentRightLower"
+      }
+    },
+    {
+      "command": "solid.box",
+      "params": {
+        "length": 56,
+        "width": 1.5,
+        "height": "circuit_trace_height",
+        "center": [
+          -100,
+          94.5,
+          "frame_thickness + circuit_trace_height/2"
+        ],
+        "operation": "new",
+        "body_name": "DecorHeaderTraceLeft",
+        "name": "HeaderTraceLeftHorizontal"
+      }
+    },
+    {
+      "command": "solid.box",
+      "params": {
+        "length": 1.5,
+        "width": 6,
+        "height": "circuit_trace_height",
+        "center": [
+          -128,
+          97.5,
+          "frame_thickness + circuit_trace_height/2"
+        ],
+        "operation": "join",
+        "targets": [
+          "DecorHeaderTraceLeft"
+        ],
+        "name": "HeaderTraceLeftOuterRiser"
+      }
+    },
+    {
+      "command": "solid.box",
+      "params": {
+        "length": 1.5,
+        "width": 6,
+        "height": "circuit_trace_height",
+        "center": [
+          -72,
+          97.5,
+          "frame_thickness + circuit_trace_height/2"
+        ],
+        "operation": "join",
+        "targets": [
+          "DecorHeaderTraceLeft"
+        ],
+        "name": "HeaderTraceLeftInnerRiser"
+      }
+    },
+    {
+      "command": "solid.cylinder",
+      "params": {
+        "diameter": "circuit_terminal_diameter",
+        "height": "circuit_trace_height",
+        "base": [
+          -128,
+          100.5,
+          "frame_thickness"
+        ],
+        "operation": "join",
+        "targets": [
+          "DecorHeaderTraceLeft"
+        ],
+        "name": "HeaderTraceLeftNodeOuter"
+      }
+    },
+    {
+      "command": "solid.cylinder",
+      "params": {
+        "diameter": "circuit_terminal_diameter",
+        "height": "circuit_trace_height",
+        "base": [
+          -72,
+          100.5,
+          "frame_thickness"
+        ],
+        "operation": "join",
+        "targets": [
+          "DecorHeaderTraceLeft"
+        ],
+        "name": "HeaderTraceLeftNodeInner"
+      }
+    },
+    {
+      "command": "solid.cylinder",
+      "params": {
+        "diameter": "circuit_terminal_diameter",
+        "height": "circuit_trace_height",
+        "base": [
+          -100,
+          94.5,
+          "frame_thickness"
+        ],
+        "operation": "join",
+        "targets": [
+          "DecorHeaderTraceLeft"
+        ],
+        "name": "HeaderTraceLeftNodeCentre"
+      }
+    },
+    {
+      "command": "solid.box",
+      "params": {
+        "length": 56,
+        "width": 1.5,
+        "height": "circuit_trace_height",
+        "center": [
+          100,
+          94.5,
+          "frame_thickness + circuit_trace_height/2"
+        ],
+        "operation": "new",
+        "body_name": "DecorHeaderTraceRight",
+        "name": "HeaderTraceRightHorizontal"
+      }
+    },
+    {
+      "command": "solid.box",
+      "params": {
+        "length": 1.5,
+        "width": 6,
+        "height": "circuit_trace_height",
+        "center": [
+          128,
+          97.5,
+          "frame_thickness + circuit_trace_height/2"
+        ],
+        "operation": "join",
+        "targets": [
+          "DecorHeaderTraceRight"
+        ],
+        "name": "HeaderTraceRightOuterRiser"
+      }
+    },
+    {
+      "command": "solid.box",
+      "params": {
+        "length": 1.5,
+        "width": 6,
+        "height": "circuit_trace_height",
+        "center": [
+          72,
+          97.5,
+          "frame_thickness + circuit_trace_height/2"
+        ],
+        "operation": "join",
+        "targets": [
+          "DecorHeaderTraceRight"
+        ],
+        "name": "HeaderTraceRightInnerRiser"
+      }
+    },
+    {
+      "command": "solid.cylinder",
+      "params": {
+        "diameter": "circuit_terminal_diameter",
+        "height": "circuit_trace_height",
+        "base": [
+          128,
+          100.5,
+          "frame_thickness"
+        ],
+        "operation": "join",
+        "targets": [
+          "DecorHeaderTraceRight"
+        ],
+        "name": "HeaderTraceRightNodeOuter"
+      }
+    },
+    {
+      "command": "solid.cylinder",
+      "params": {
+        "diameter": "circuit_terminal_diameter",
+        "height": "circuit_trace_height",
+        "base": [
+          72,
+          100.5,
+          "frame_thickness"
+        ],
+        "operation": "join",
+        "targets": [
+          "DecorHeaderTraceRight"
+        ],
+        "name": "HeaderTraceRightNodeInner"
+      }
+    },
+    {
+      "command": "solid.cylinder",
+      "params": {
+        "diameter": "circuit_terminal_diameter",
+        "height": "circuit_trace_height",
+        "base": [
+          100,
+          94.5,
+          "frame_thickness"
+        ],
+        "operation": "join",
+        "targets": [
+          "DecorHeaderTraceRight"
+        ],
+        "name": "HeaderTraceRightNodeCentre"
+      }
+    },
+    {
+      "command": "solid.box",
+      "params": {
+        "length": 1.5,
+        "width": 65,
+        "height": "circuit_trace_height",
+        "center": [
+          -146,
+          47.5,
+          "frame_thickness + circuit_trace_height/2"
+        ],
+        "operation": "new",
+        "body_name": "DecorPillarTraceLeft",
+        "name": "PillarTraceLeftVertical"
+      }
+    },
+    {
+      "command": "solid.box",
+      "params": {
+        "length": 12,
+        "width": 1.5,
+        "height": "circuit_trace_height",
+        "center": [
+          -140,
+          34.5,
+          "frame_thickness + circuit_trace_height/2"
+        ],
+        "operation": "join",
+        "targets": [
+          "DecorPillarTraceLeft"
+        ],
+        "name": "PillarTraceLeftBranch1"
+      }
+    },
+    {
+      "command": "solid.cylinder",
+      "params": {
+        "diameter": "circuit_terminal_diameter",
+        "height": "circuit_trace_height",
+        "base": [
+          -134,
+          34.5,
+          "frame_thickness"
+        ],
+        "operation": "join",
+        "targets": [
+          "DecorPillarTraceLeft"
+        ],
+        "name": "PillarTraceLeftNode1"
+      }
+    },
+    {
+      "command": "solid.box",
+      "params": {
+        "length": 12,
+        "width": 1.5,
+        "height": "circuit_trace_height",
+        "center": [
+          -140,
+          64.5,
+          "frame_thickness + circuit_trace_height/2"
+        ],
+        "operation": "join",
+        "targets": [
+          "DecorPillarTraceLeft"
+        ],
+        "name": "PillarTraceLeftBranch2"
+      }
+    },
+    {
+      "command": "solid.cylinder",
+      "params": {
+        "diameter": "circuit_terminal_diameter",
+        "height": "circuit_trace_height",
+        "base": [
+          -134,
+          64.5,
+          "frame_thickness"
+        ],
+        "operation": "join",
+        "targets": [
+          "DecorPillarTraceLeft"
+        ],
+        "name": "PillarTraceLeftNode2"
+      }
+    },
+    {
+      "command": "solid.box",
+      "params": {
+        "length": 1.5,
+        "width": 65,
+        "height": "circuit_trace_height",
+        "center": [
+          146,
+          47.5,
+          "frame_thickness + circuit_trace_height/2"
+        ],
+        "operation": "new",
+        "body_name": "DecorPillarTraceRight",
+        "name": "PillarTraceRightVertical"
+      }
+    },
+    {
+      "command": "solid.box",
+      "params": {
+        "length": 12,
+        "width": 1.5,
+        "height": "circuit_trace_height",
+        "center": [
+          140,
+          34.5,
+          "frame_thickness + circuit_trace_height/2"
+        ],
+        "operation": "join",
+        "targets": [
+          "DecorPillarTraceRight"
+        ],
+        "name": "PillarTraceRightBranch1"
+      }
+    },
+    {
+      "command": "solid.cylinder",
+      "params": {
+        "diameter": "circuit_terminal_diameter",
+        "height": "circuit_trace_height",
+        "base": [
+          134,
+          34.5,
+          "frame_thickness"
+        ],
+        "operation": "join",
+        "targets": [
+          "DecorPillarTraceRight"
+        ],
+        "name": "PillarTraceRightNode1"
+      }
+    },
+    {
+      "command": "solid.box",
+      "params": {
+        "length": 12,
+        "width": 1.5,
+        "height": "circuit_trace_height",
+        "center": [
+          140,
+          64.5,
+          "frame_thickness + circuit_trace_height/2"
+        ],
+        "operation": "join",
+        "targets": [
+          "DecorPillarTraceRight"
+        ],
+        "name": "PillarTraceRightBranch2"
+      }
+    },
+    {
+      "command": "solid.cylinder",
+      "params": {
+        "diameter": "circuit_terminal_diameter",
+        "height": "circuit_trace_height",
+        "base": [
+          134,
+          64.5,
+          "frame_thickness"
+        ],
+        "operation": "join",
+        "targets": [
+          "DecorPillarTraceRight"
+        ],
+        "name": "PillarTraceRightNode2"
+      }
+    },
+    {
+      "command": "solid.box",
+      "params": {
+        "length": 256,
+        "width": 1.5,
+        "height": "circuit_trace_height",
+        "center": [
+          0,
+          14,
+          "frame_thickness + circuit_trace_height/2"
+        ],
+        "operation": "new",
+        "body_name": "DecorPanelBorder",
+        "name": "PanelBorderBottom"
+      }
+    },
+    {
+      "command": "solid.box",
+      "params": {
+        "length": 1.5,
+        "width": 72,
+        "height": "circuit_trace_height",
+        "center": [
+          -128,
+          50,
+          "frame_thickness + circuit_trace_height/2"
+        ],
+        "operation": "join",
+        "targets": [
+          "DecorPanelBorder"
+        ],
+        "name": "PanelBorderVerticalLeft"
+      }
+    },
+    {
+      "command": "solid.box",
+      "params": {
+        "length": 1.5,
+        "width": 72,
+        "height": "circuit_trace_height",
+        "center": [
+          128,
+          50,
+          "frame_thickness + circuit_trace_height/2"
+        ],
+        "operation": "join",
+        "targets": [
+          "DecorPanelBorder"
+        ],
+        "name": "PanelBorderVerticalRight"
+      }
+    },
+    {
+      "command": "solid.box",
+      "params": {
+        "length": 256,
+        "width": 1.5,
+        "height": "circuit_trace_height",
+        "center": [
+          0,
+          86,
+          "frame_thickness + circuit_trace_height/2"
+        ],
+        "operation": "join",
+        "targets": [
+          "DecorPanelBorder"
+        ],
+        "name": "PanelBorderTop"
+      }
+    },
+    {
+      "command": "solid.cylinder",
+      "params": {
+        "diameter": "circuit_terminal_diameter",
+        "height": "circuit_trace_height",
+        "base": [
+          -128,
+          14,
+          "frame_thickness"
+        ],
+        "operation": "join",
+        "targets": [
+          "DecorPanelBorder"
+        ],
+        "name": "PanelBorderNodeBottomLeft"
+      }
+    },
+    {
+      "command": "solid.cylinder",
+      "params": {
+        "diameter": "circuit_terminal_diameter",
+        "height": "circuit_trace_height",
+        "base": [
+          -128,
+          86,
+          "frame_thickness"
+        ],
+        "operation": "join",
+        "targets": [
+          "DecorPanelBorder"
+        ],
+        "name": "PanelBorderNodeTopLeft"
+      }
+    },
+    {
+      "command": "solid.cylinder",
+      "params": {
+        "diameter": "circuit_terminal_diameter",
+        "height": "circuit_trace_height",
+        "base": [
+          128,
+          14,
+          "frame_thickness"
+        ],
+        "operation": "join",
+        "targets": [
+          "DecorPanelBorder"
+        ],
+        "name": "PanelBorderNodeBottomRight"
+      }
+    },
+    {
+      "command": "solid.cylinder",
+      "params": {
+        "diameter": "circuit_terminal_diameter",
+        "height": "circuit_trace_height",
+        "base": [
+          128,
+          86,
+          "frame_thickness"
+        ],
+        "operation": "join",
+        "targets": [
+          "DecorPanelBorder"
+        ],
+        "name": "PanelBorderNodeTopRight"
+      }
+    },
+    {
+      "command": "solid.box",
+      "params": {
+        "length": 70,
+        "width": 7,
+        "height": "accent_height",
+        "center": [
+          0,
+          -91,
+          "frame_thickness + accent_height/2"
+        ],
+        "operation": "new",
+        "name": "RailHex1Box",
+        "body_name": "DecorRailHex1"
+      }
+    },
+    {
+      "command": "solid.chamfer",
+      "params": {
+        "edges": [
+          [
+            -35,
+            -94.5,
+            8.6
+          ],
+          [
+            35,
+            -94.5,
+            8.6
+          ],
+          [
+            -35,
+            -87.5,
+            8.6
+          ],
+          [
+            35,
+            -87.5,
+            8.6
+          ]
+        ],
+        "distance": 3,
+        "body": "DecorRailHex1",
+        "name": "RailHex1Chamfer"
+      }
+    },
+    {
+      "command": "solid.box",
+      "params": {
+        "length": 70,
+        "width": 7,
+        "height": "accent_height",
+        "center": [
+          0,
+          -43,
+          "frame_thickness + accent_height/2"
+        ],
+        "operation": "new",
+        "name": "RailHex2Box",
+        "body_name": "DecorRailHex2"
+      }
+    },
+    {
+      "command": "solid.chamfer",
+      "params": {
+        "edges": [
+          [
+            -35,
+            -46.5,
+            8.6
+          ],
+          [
+            35,
+            -46.5,
+            8.6
+          ],
+          [
+            -35,
+            -39.5,
+            8.6
+          ],
+          [
+            35,
+            -39.5,
+            8.6
+          ]
+        ],
+        "distance": 3,
+        "body": "DecorRailHex2",
+        "name": "RailHex2Chamfer"
+      }
+    },
+    {
+      "command": "solid.box",
+      "params": {
+        "length": 70,
+        "width": 7,
+        "height": "accent_height",
+        "center": [
+          0,
+          5,
+          "frame_thickness + accent_height/2"
+        ],
+        "operation": "new",
+        "name": "RailHex3Box",
+        "body_name": "DecorRailHex3"
+      }
+    },
+    {
+      "command": "solid.chamfer",
+      "params": {
+        "edges": [
+          [
+            -35,
+            1.5,
+            8.6
+          ],
+          [
+            35,
+            1.5,
+            8.6
+          ],
+          [
+            -35,
+            8.5,
+            8.6
+          ],
+          [
+            35,
+            8.5,
+            8.6
+          ]
+        ],
+        "distance": 3,
+        "body": "DecorRailHex3",
+        "name": "RailHex3Chamfer"
+      }
+    },
+    {
+      "command": "solid.box",
+      "params": {
+        "length": 76,
+        "width": 1.5,
+        "height": "circuit_trace_height",
+        "center": [
+          -80,
+          -91,
+          "frame_thickness + circuit_trace_height/2"
+        ],
+        "operation": "new",
+        "body_name": "DecorRailTrace1L",
+        "name": "RailTrace1LLine"
+      }
+    },
+    {
+      "command": "solid.cylinder",
+      "params": {
+        "diameter": "circuit_terminal_diameter",
+        "height": "circuit_trace_height",
+        "base": [
+          -118,
+          -91,
+          "frame_thickness"
+        ],
+        "operation": "join",
+        "targets": [
+          "DecorRailTrace1L"
+        ],
+        "name": "RailTrace1LNodeOuter"
+      }
+    },
+    {
+      "command": "solid.cylinder",
+      "params": {
+        "diameter": "circuit_terminal_diameter",
+        "height": "circuit_trace_height",
+        "base": [
+          -42,
+          -91,
+          "frame_thickness"
+        ],
+        "operation": "join",
+        "targets": [
+          "DecorRailTrace1L"
+        ],
+        "name": "RailTrace1LNodeInner"
+      }
+    },
+    {
+      "command": "solid.box",
+      "params": {
+        "length": 76,
+        "width": 1.5,
+        "height": "circuit_trace_height",
+        "center": [
+          80,
+          -91,
+          "frame_thickness + circuit_trace_height/2"
+        ],
+        "operation": "new",
+        "body_name": "DecorRailTrace1R",
+        "name": "RailTrace1RLine"
+      }
+    },
+    {
+      "command": "solid.cylinder",
+      "params": {
+        "diameter": "circuit_terminal_diameter",
+        "height": "circuit_trace_height",
+        "base": [
+          118,
+          -91,
+          "frame_thickness"
+        ],
+        "operation": "join",
+        "targets": [
+          "DecorRailTrace1R"
+        ],
+        "name": "RailTrace1RNodeOuter"
+      }
+    },
+    {
+      "command": "solid.cylinder",
+      "params": {
+        "diameter": "circuit_terminal_diameter",
+        "height": "circuit_trace_height",
+        "base": [
+          42,
+          -91,
+          "frame_thickness"
+        ],
+        "operation": "join",
+        "targets": [
+          "DecorRailTrace1R"
+        ],
+        "name": "RailTrace1RNodeInner"
+      }
+    },
+    {
+      "command": "solid.box",
+      "params": {
+        "length": 76,
+        "width": 1.5,
+        "height": "circuit_trace_height",
+        "center": [
+          -80,
+          -43,
+          "frame_thickness + circuit_trace_height/2"
+        ],
+        "operation": "new",
+        "body_name": "DecorRailTrace2L",
+        "name": "RailTrace2LLine"
+      }
+    },
+    {
+      "command": "solid.cylinder",
+      "params": {
+        "diameter": "circuit_terminal_diameter",
+        "height": "circuit_trace_height",
+        "base": [
+          -118,
+          -43,
+          "frame_thickness"
+        ],
+        "operation": "join",
+        "targets": [
+          "DecorRailTrace2L"
+        ],
+        "name": "RailTrace2LNodeOuter"
+      }
+    },
+    {
+      "command": "solid.cylinder",
+      "params": {
+        "diameter": "circuit_terminal_diameter",
+        "height": "circuit_trace_height",
+        "base": [
+          -42,
+          -43,
+          "frame_thickness"
+        ],
+        "operation": "join",
+        "targets": [
+          "DecorRailTrace2L"
+        ],
+        "name": "RailTrace2LNodeInner"
+      }
+    },
+    {
+      "command": "solid.box",
+      "params": {
+        "length": 76,
+        "width": 1.5,
+        "height": "circuit_trace_height",
+        "center": [
+          80,
+          -43,
+          "frame_thickness + circuit_trace_height/2"
+        ],
+        "operation": "new",
+        "body_name": "DecorRailTrace2R",
+        "name": "RailTrace2RLine"
+      }
+    },
+    {
+      "command": "solid.cylinder",
+      "params": {
+        "diameter": "circuit_terminal_diameter",
+        "height": "circuit_trace_height",
+        "base": [
+          118,
+          -43,
+          "frame_thickness"
+        ],
+        "operation": "join",
+        "targets": [
+          "DecorRailTrace2R"
+        ],
+        "name": "RailTrace2RNodeOuter"
+      }
+    },
+    {
+      "command": "solid.cylinder",
+      "params": {
+        "diameter": "circuit_terminal_diameter",
+        "height": "circuit_trace_height",
+        "base": [
+          42,
+          -43,
+          "frame_thickness"
+        ],
+        "operation": "join",
+        "targets": [
+          "DecorRailTrace2R"
+        ],
+        "name": "RailTrace2RNodeInner"
+      }
+    },
+    {
+      "command": "solid.box",
+      "params": {
+        "length": 76,
+        "width": 1.5,
+        "height": "circuit_trace_height",
+        "center": [
+          -80,
+          5,
+          "frame_thickness + circuit_trace_height/2"
+        ],
+        "operation": "new",
+        "body_name": "DecorRailTrace3L",
+        "name": "RailTrace3LLine"
+      }
+    },
+    {
+      "command": "solid.cylinder",
+      "params": {
+        "diameter": "circuit_terminal_diameter",
+        "height": "circuit_trace_height",
+        "base": [
+          -118,
+          5,
+          "frame_thickness"
+        ],
+        "operation": "join",
+        "targets": [
+          "DecorRailTrace3L"
+        ],
+        "name": "RailTrace3LNodeOuter"
+      }
+    },
+    {
+      "command": "solid.cylinder",
+      "params": {
+        "diameter": "circuit_terminal_diameter",
+        "height": "circuit_trace_height",
+        "base": [
+          -42,
+          5,
+          "frame_thickness"
+        ],
+        "operation": "join",
+        "targets": [
+          "DecorRailTrace3L"
+        ],
+        "name": "RailTrace3LNodeInner"
+      }
+    },
+    {
+      "command": "solid.box",
+      "params": {
+        "length": 76,
+        "width": 1.5,
+        "height": "circuit_trace_height",
+        "center": [
+          80,
+          5,
+          "frame_thickness + circuit_trace_height/2"
+        ],
+        "operation": "new",
+        "body_name": "DecorRailTrace3R",
+        "name": "RailTrace3RLine"
+      }
+    },
+    {
+      "command": "solid.cylinder",
+      "params": {
+        "diameter": "circuit_terminal_diameter",
+        "height": "circuit_trace_height",
+        "base": [
+          118,
+          5,
+          "frame_thickness"
+        ],
+        "operation": "join",
+        "targets": [
+          "DecorRailTrace3R"
+        ],
+        "name": "RailTrace3RNodeOuter"
+      }
+    },
+    {
+      "command": "solid.cylinder",
+      "params": {
+        "diameter": "circuit_terminal_diameter",
+        "height": "circuit_trace_height",
+        "base": [
+          42,
+          5,
+          "frame_thickness"
+        ],
+        "operation": "join",
+        "targets": [
+          "DecorRailTrace3R"
+        ],
+        "name": "RailTrace3RNodeInner"
+      }
+    },
+    {
+      "command": "solid.combine",
+      "params": {
+        "target": "Decor",
+        "tools": [
+          "DecorSideRight",
+          "DecorHeaderTraceLeft",
+          "DecorHeaderTraceRight",
+          "DecorPillarTraceLeft",
+          "DecorPillarTraceRight",
+          "DecorPanelBorder",
+          "DecorRailHex1",
+          "DecorRailHex2",
+          "DecorRailHex3",
+          "DecorRailTrace1L",
+          "DecorRailTrace1R",
+          "DecorRailTrace2L",
+          "DecorRailTrace2R",
+          "DecorRailTrace3L",
+          "DecorRailTrace3R"
+        ],
+        "operation": "join",
+        "touching": "one_body",
+        "name": "CombineDecorations"
+      }
+    },
+    {
+      "command": "appearance.assign",
+      "params": {
+        "bodies": [
+          "Frame",
+          "DisplayPanel"
+        ],
+        "color": "#30343A"
+      }
+    },
+    {
+      "command": "appearance.assign",
+      "params": {
+        "bodies": [
+          "HeaderText",
+          "Decor"
+        ],
+        "color": "#168BE5"
+      }
+    },
+    {
+      "command": "solid.split_body",
+      "params": {
+        "body": "Frame",
+        "plane": {
+          "origin": [
+            -22.5,
+            0,
+            0
+          ],
+          "normal": [
+            1,
+            0,
+            0
+          ]
+        },
+        "name": "SplitFrameVertical"
+      }
+    },
+    {
+      "command": "body.rename",
+      "params": {
+        "body": "Frame",
+        "name": "Frame_Right"
+      }
+    },
+    {
+      "command": "body.rename",
+      "params": {
+        "body": "Frame (1)",
+        "name": "Frame_Left"
+      }
+    },
+    {
+      "command": "solid.split_body",
+      "params": {
+        "body": "Frame_Right",
+        "plane": {
+          "origin": [
+            0,
+            -30,
+            0
+          ],
+          "normal": [
+            0,
+            1,
+            0
+          ]
+        },
+        "name": "SplitFrameRightHoriz"
+      }
+    },
+    {
+      "command": "body.rename",
+      "params": {
+        "body": "Frame_Right",
+        "name": "Frame_TR"
+      }
+    },
+    {
+      "command": "body.rename",
+      "params": {
+        "body": "Frame_Right (1)",
+        "name": "Frame_BR"
+      }
+    },
+    {
+      "command": "solid.split_body",
+      "params": {
+        "body": "Frame_Left",
+        "plane": {
+          "origin": [
+            0,
+            -30,
+            0
+          ],
+          "normal": [
+            0,
+            1,
+            0
+          ]
+        },
+        "name": "SplitFrameLeftHoriz"
+      }
+    },
+    {
+      "command": "body.rename",
+      "params": {
+        "body": "Frame_Left",
+        "name": "Frame_TL"
+      }
+    },
+    {
+      "command": "body.rename",
+      "params": {
+        "body": "Frame_Left (1)",
+        "name": "Frame_BL"
+      }
+    },
+    {
+      "command": "solid.split_body",
+      "params": {
+        "body": "Decor",
+        "plane": {
+          "origin": [
+            -38,
+            0,
+            0
+          ],
+          "normal": [
+            1,
+            0,
+            0
+          ]
+        },
+        "name": "SplitDecorPrinterBed"
+      }
+    },
+    {
+      "command": "body.rename",
+      "params": {
+        "body": "Decor",
+        "name": "Decor_Right"
+      }
+    },
+    {
+      "command": "body.rename",
+      "params": {
+        "body": "Decor (1)",
+        "name": "Decor_Left"
+      }
+    },
+    {
+      "command": "solid.cylinder",
+      "params": {
+        "diameter": 3.5,
+        "height": 11.5,
+        "base": [
+          -28.25,
+          130,
+          4
+        ],
+        "axis": [
+          1,
+          0,
+          0
+        ],
+        "operation": "cut",
+        "targets": [
+          "Frame_TL",
+          "Frame_TR"
+        ],
+        "name": "JointSeamHole1"
+      }
+    },
+    {
+      "command": "solid.cylinder",
+      "params": {
+        "diameter": 3.5,
+        "height": 11.5,
+        "base": [
+          -28.25,
+          -135,
+          4
+        ],
+        "axis": [
+          1,
+          0,
+          0
+        ],
+        "operation": "cut",
+        "targets": [
+          "Frame_BL",
+          "Frame_BR"
+        ],
+        "name": "JointSeamHole2"
+      }
+    },
+    {
+      "command": "solid.cylinder",
+      "params": {
+        "diameter": 3.5,
+        "height": 11.5,
+        "base": [
+          -28.25,
+          -91,
+          4
+        ],
+        "axis": [
+          1,
+          0,
+          0
+        ],
+        "operation": "cut",
+        "targets": [
+          "Frame_BL",
+          "Frame_BR"
+        ],
+        "name": "JointSeamHole3"
+      }
+    },
+    {
+      "command": "solid.cylinder",
+      "params": {
+        "diameter": 3.5,
+        "height": 11.5,
+        "base": [
+          -28.25,
+          -43,
+          4
+        ],
+        "axis": [
+          1,
+          0,
+          0
+        ],
+        "operation": "cut",
+        "targets": [
+          "Frame_BL",
+          "Frame_BR"
+        ],
+        "name": "JointSeamHole4"
+      }
+    },
+    {
+      "command": "solid.cylinder",
+      "params": {
+        "diameter": 3.5,
+        "height": 11.5,
+        "base": [
+          -28.25,
+          5,
+          4
+        ],
+        "axis": [
+          1,
+          0,
+          0
+        ],
+        "operation": "cut",
+        "targets": [
+          "Frame_TL",
+          "Frame_TR"
+        ],
+        "name": "JointSeamHole5"
+      }
+    },
+    {
+      "command": "solid.cylinder",
+      "params": {
+        "diameter": 3.5,
+        "height": 11.5,
+        "base": [
+          -150,
+          -35.75,
+          4
+        ],
+        "axis": [
+          0,
+          1,
+          0
+        ],
+        "operation": "cut",
+        "targets": [
+          "Frame_TL",
+          "Frame_BL"
+        ],
+        "name": "JointSeamHole6"
+      }
+    },
+    {
+      "command": "solid.cylinder",
+      "params": {
+        "diameter": 3.5,
+        "height": 11.5,
+        "base": [
+          150,
+          -35.75,
+          4
+        ],
+        "axis": [
+          0,
+          1,
+          0
+        ],
+        "operation": "cut",
+        "targets": [
+          "Frame_TR",
+          "Frame_BR"
+        ],
+        "name": "JointSeamHole7"
+      }
+    },
+    {
+      "command": "solid.cylinder",
+      "params": {
+        "diameter": 3,
+        "height": 10,
+        "base": [
+          -27.5,
+          130,
+          4
+        ],
+        "axis": [
+          1,
+          0,
+          0
+        ],
+        "operation": "new",
+        "body_name": "JointPin1",
+        "name": "JointPin1Body"
+      }
+    },
+    {
+      "command": "solid.cylinder",
+      "params": {
+        "diameter": 3,
+        "height": 10,
+        "base": [
+          -27.5,
+          -135,
+          4
+        ],
+        "axis": [
+          1,
+          0,
+          0
+        ],
+        "operation": "new",
+        "body_name": "JointPin2",
+        "name": "JointPin2Body"
+      }
+    },
+    {
+      "command": "solid.cylinder",
+      "params": {
+        "diameter": 3,
+        "height": 10,
+        "base": [
+          -27.5,
+          -91,
+          4
+        ],
+        "axis": [
+          1,
+          0,
+          0
+        ],
+        "operation": "new",
+        "body_name": "JointPin3",
+        "name": "JointPin3Body"
+      }
+    },
+    {
+      "command": "solid.cylinder",
+      "params": {
+        "diameter": 3,
+        "height": 10,
+        "base": [
+          -27.5,
+          -43,
+          4
+        ],
+        "axis": [
+          1,
+          0,
+          0
+        ],
+        "operation": "new",
+        "body_name": "JointPin4",
+        "name": "JointPin4Body"
+      }
+    },
+    {
+      "command": "solid.cylinder",
+      "params": {
+        "diameter": 3,
+        "height": 10,
+        "base": [
+          -27.5,
+          5,
+          4
+        ],
+        "axis": [
+          1,
+          0,
+          0
+        ],
+        "operation": "new",
+        "body_name": "JointPin5",
+        "name": "JointPin5Body"
+      }
+    },
+    {
+      "command": "solid.cylinder",
+      "params": {
+        "diameter": 3,
+        "height": 10,
+        "base": [
+          -150,
+          -35,
+          4
+        ],
+        "axis": [
+          0,
+          1,
+          0
+        ],
+        "operation": "new",
+        "body_name": "JointPin6",
+        "name": "JointPin6Body"
+      }
+    },
+    {
+      "command": "solid.cylinder",
+      "params": {
+        "diameter": 3,
+        "height": 10,
+        "base": [
+          150,
+          -35,
+          4
+        ],
+        "axis": [
+          0,
+          1,
+          0
+        ],
+        "operation": "new",
+        "body_name": "JointPin7",
+        "name": "JointPin7Body"
+      }
+    },
+    {
+      "command": "appearance.assign",
+      "params": {
+        "bodies": [
+          "DisplayPanel",
+          "Frame_TL",
+          "Frame_TR",
+          "Frame_BL",
+          "Frame_BR",
+          "JointPin1",
+          "JointPin2",
+          "JointPin3",
+          "JointPin4",
+          "JointPin5",
+          "JointPin6",
+          "JointPin7"
+        ],
+        "color": "#30343A"
+      }
+    },
+    {
+      "command": "appearance.assign",
+      "params": {
+        "bodies": [
+          "HeaderText",
+          "Decor_Left",
+          "Decor_Right"
+        ],
+        "color": "#168BE5"
+      }
+    }
+  ]
+}

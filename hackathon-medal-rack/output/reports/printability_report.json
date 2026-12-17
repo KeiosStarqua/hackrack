@@ -1,0 +1,215 @@
+{
+  "bed_mm": [
+    256,
+    256
+  ],
+  "full_assembly_fits_bed": false,
+  "full_assembly_bbox_mm": [
+    320,
+    290,
+    30
+  ],
+  "recommended_mode": "modular",
+  "parts": [
+    {
+      "name": "Frame_TR",
+      "size_mm": [
+        182.5,
+        175.0,
+        30.0
+      ],
+      "volume_mm3": 183892.12,
+      "closed": true,
+      "shells": 1,
+      "fits_bed_256_with_2mm_margin": true
+    },
+    {
+      "name": "DisplayPanel",
+      "size_mm": [
+        250.0,
+        65.0,
+        4.0
+      ],
+      "volume_mm3": 64914.16,
+      "closed": true,
+      "shells": 1,
+      "fits_bed_256_with_2mm_margin": true
+    },
+    {
+      "name": "HeaderText",
+      "size_mm": [
+        251.25,
+        27.79,
+        2.5
+      ],
+      "volume_mm3": 7543.42,
+      "closed": true,
+      "shells": 9,
+      "fits_bed_256_with_2mm_margin": true
+    },
+    {
+      "name": "Decor_Right",
+      "size_mm": [
+        194.0,
+        196.75,
+        1.2
+      ],
+      "volume_mm3": 3346.57,
+      "closed": true,
+      "shells": 9,
+      "fits_bed_256_with_2mm_margin": true
+    },
+    {
+      "name": "Frame_TL",
+      "size_mm": [
+        137.5,
+        175.0,
+        30.0
+      ],
+      "volume_mm3": 142029.62,
+      "closed": true,
+      "shells": 1,
+      "fits_bed_256_with_2mm_margin": true
+    },
+    {
+      "name": "Frame_BR",
+      "size_mm": [
+        182.5,
+        115.0,
+        30.0
+      ],
+      "volume_mm3": 111438.71,
+      "closed": true,
+      "shells": 1,
+      "fits_bed_256_with_2mm_margin": true
+    },
+    {
+      "name": "Frame_BL",
+      "size_mm": [
+        137.5,
+        115.0,
+        30.0
+      ],
+      "volume_mm3": 86078.71,
+      "closed": true,
+      "shells": 1,
+      "fits_bed_256_with_2mm_margin": true
+    },
+    {
+      "name": "Decor_Left",
+      "size_mm": [
+        118.0,
+        195.0,
+        1.2
+      ],
+      "volume_mm3": 1464.97,
+      "closed": true,
+      "shells": 6,
+      "fits_bed_256_with_2mm_margin": true
+    },
+    {
+      "name": "JointPin1",
+      "size_mm": [
+        10.0,
+        3.0,
+        3.0
+      ],
+      "volume_mm3": 70.69,
+      "closed": true,
+      "shells": 1,
+      "fits_bed_256_with_2mm_margin": true
+    },
+    {
+      "name": "JointPin2",
+      "size_mm": [
+        10.0,
+        3.0,
+        3.0
+      ],
+      "volume_mm3": 70.69,
+      "closed": true,
+      "shells": 1,
+      "fits_bed_256_with_2mm_margin": true
+    },
+    {
+      "name": "JointPin3",
+      "size_mm": [
+        10.0,
+        3.0,
+        3.0
+      ],
+      "volume_mm3": 70.69,
+      "closed": true,
+      "shells": 1,
+      "fits_bed_256_with_2mm_margin": true
+    },
+    {
+      "name": "JointPin4",
+      "size_mm": [
+        10.0,
+        3.0,
+        3.0
+      ],
+      "volume_mm3": 70.69,
+      "closed": true,
+      "shells": 1,
+      "fits_bed_256_with_2mm_margin": true
+    },
+    {
+      "name": "JointPin5",
+      "size_mm": [
+        10.0,
+        3.0,
+        3.0
+      ],
+      "volume_mm3": 70.69,
+      "closed": true,
+      "shells": 1,
+      "fits_bed_256_with_2mm_margin": true
+    },
+    {
+      "name": "JointPin6",
+      "size_mm": [
+        3.0,
+        10.0,
+        3.0
+      ],
+      "volume_mm3": 70.69,
+      "closed": true,
+      "shells": 1,
+      "fits_bed_256_with_2mm_margin": true
+    },
+    {
+      "name": "JointPin7",
+      "size_mm": [
+        3.0,
+        10.0,
+        3.0
+      ],
+      "volume_mm3": 70.69,
+      "closed": true,
+      "shells": 1,
+      "fits_bed_256_with_2mm_margin": true
+    }
+  ],
+  "orientation_notes": {
+    "Frame_*": "Print rear mounting face down (Z minimum on bed); use tree supports beneath hook shelves/lips and openings.",
+    "DisplayPanel": "Print flat on its rear face; no supports required.",
+    "HeaderText": "Print flat on rear face; 2.5 mm tall letters, no supports required.",
+    "Decor_Left/Right": "Print flat on rear face (1.2 mm tall raised traces and accents); enclosure/brim may help thin islands.",
+    "JointPin*": "Print one pin and replicate; standing upright on the circular end gives best hoop strength, or lay flat with light supports."
+  },
+  "overhang_heuristic_full_flat": {
+    "threshold": "downward-facing triangles n_z < -0.5 when frame rear is on the bed",
+    "area_fraction": 0.3837
+  },
+  "slicer": {
+    "material": "PETG",
+    "nozzle_mm": 0.4,
+    "layer_height_mm": 0.2,
+    "wall_loops": "4-6",
+    "infill": "30-40% gyroid",
+    "supports": "tree supports under hooks on frame quadrants",
+    "colors": "matte black #30343A primary, electric blue #168BE5 accent"
+  }
+}

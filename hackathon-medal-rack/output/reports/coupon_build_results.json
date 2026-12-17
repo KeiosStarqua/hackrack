@@ -1,0 +1,429 @@
+[
+  {
+    "display_value": 320.0,
+    "name": "rack_width",
+    "unit": "mm",
+    "value": 320.0
+  },
+  {
+    "display_value": 290.0,
+    "name": "rack_height",
+    "unit": "mm",
+    "value": 290.0
+  },
+  {
+    "display_value": 8.0,
+    "name": "frame_thickness",
+    "unit": "mm",
+    "value": 8.0
+  },
+  {
+    "display_value": 20.0,
+    "name": "frame_side_width",
+    "unit": "mm",
+    "value": 20.0
+  },
+  {
+    "display_value": 15.0,
+    "name": "corner_chamfer",
+    "unit": "mm",
+    "value": 15.0
+  },
+  {
+    "display_value": 4.0,
+    "name": "bottom_clearance",
+    "unit": "mm",
+    "value": 4.0
+  },
+  {
+    "display_value": 60.0,
+    "name": "header_height",
+    "unit": "mm",
+    "value": 60.0
+  },
+  {
+    "display_value": 27.0,
+    "name": "text_height",
+    "unit": "mm",
+    "value": 27.0
+  },
+  {
+    "display_value": 2.5,
+    "name": "text_extrusion",
+    "unit": "mm",
+    "value": 2.5
+  },
+  {
+    "display_value": 2.0,
+    "name": "text_letter_spacing",
+    "unit": "mm",
+    "value": 2.0
+  },
+  {
+    "display_value": 3.0,
+    "name": "panel_top_gap",
+    "unit": "mm",
+    "value": 3.0
+  },
+  {
+    "display_value": 250.0,
+    "name": "panel_width",
+    "unit": "mm",
+    "value": 250.0
+  },
+  {
+    "display_value": 65.0,
+    "name": "panel_height",
+    "unit": "mm",
+    "value": 65.0
+  },
+  {
+    "display_value": 4.0,
+    "name": "panel_thickness",
+    "unit": "mm",
+    "value": 4.0
+  },
+  {
+    "display_value": 5.0,
+    "name": "panel_corner_radius",
+    "unit": "mm",
+    "value": 5.0
+  },
+  {
+    "display_value": 5.0,
+    "name": "panel_recess_depth",
+    "unit": "mm",
+    "value": 5.0
+  },
+  {
+    "display_value": 0.25,
+    "name": "panel_fit_clearance",
+    "unit": "mm",
+    "value": 0.25
+  },
+  {
+    "display_value": 8.0,
+    "name": "panel_band_margin",
+    "unit": "mm",
+    "value": 8.0
+  },
+  {
+    "display_value": 3.0,
+    "name": "rail_count",
+    "unit": "",
+    "value": 3.0
+  },
+  {
+    "display_value": 16.0,
+    "name": "rail_height",
+    "unit": "mm",
+    "value": 16.0
+  },
+  {
+    "display_value": 8.0,
+    "name": "rail_thickness",
+    "unit": "mm",
+    "value": 8.0
+  },
+  {
+    "display_value": 48.0,
+    "name": "rail_spacing",
+    "unit": "mm",
+    "value": 48.0
+  },
+  {
+    "display_value": 7.0,
+    "name": "hooks_per_rail",
+    "unit": "",
+    "value": 7.0
+  },
+  {
+    "display_value": 10.0,
+    "name": "hook_width",
+    "unit": "mm",
+    "value": 10.0
+  },
+  {
+    "display_value": 6.0,
+    "name": "hook_thickness",
+    "unit": "mm",
+    "value": 6.0
+  },
+  {
+    "display_value": 22.0,
+    "name": "hook_projection",
+    "unit": "mm",
+    "value": 22.0
+  },
+  {
+    "display_value": 22.0,
+    "name": "hook_drop",
+    "unit": "mm",
+    "value": 22.0
+  },
+  {
+    "display_value": 10.0,
+    "name": "hook_tip_height",
+    "unit": "mm",
+    "value": 10.0
+  },
+  {
+    "display_value": 45.0,
+    "name": "hook_spacing",
+    "unit": "mm",
+    "value": 45.0
+  },
+  {
+    "display_value": 4.0,
+    "name": "hook_root_radius",
+    "unit": "mm",
+    "value": 4.0
+  },
+  {
+    "display_value": 2.0,
+    "name": "hook_tip_radius",
+    "unit": "mm",
+    "value": 2.0
+  },
+  {
+    "display_value": 5.0,
+    "name": "mounting_hole_diameter",
+    "unit": "mm",
+    "value": 5.0
+  },
+  {
+    "display_value": 10.0,
+    "name": "screw_head_recess_diameter",
+    "unit": "mm",
+    "value": 10.0
+  },
+  {
+    "display_value": 3.0,
+    "name": "screw_head_recess_depth",
+    "unit": "mm",
+    "value": 3.0
+  },
+  {
+    "display_value": 15.0,
+    "name": "mounting_edge_distance",
+    "unit": "mm",
+    "value": 15.0
+  },
+  {
+    "display_value": 1.5,
+    "name": "circuit_trace_width",
+    "unit": "mm",
+    "value": 1.5
+  },
+  {
+    "display_value": 0.8,
+    "name": "circuit_trace_height",
+    "unit": "mm",
+    "value": 0.8
+  },
+  {
+    "display_value": 3.5,
+    "name": "circuit_terminal_diameter",
+    "unit": "mm",
+    "value": 3.5
+  },
+  {
+    "display_value": 1.2,
+    "name": "accent_height",
+    "unit": "mm",
+    "value": 1.2
+  },
+  {
+    "display_value": 0.25,
+    "name": "joint_clearance",
+    "unit": "mm",
+    "value": 0.25
+  },
+  {
+    "display_value": 256.0,
+    "name": "printer_bed_width",
+    "unit": "mm",
+    "value": 256.0
+  },
+  {
+    "display_value": 256.0,
+    "name": "printer_bed_depth",
+    "unit": "mm",
+    "value": 256.0
+  },
+  {
+    "display_value": -91.0,
+    "name": "rail_y_bottom",
+    "unit": "mm",
+    "value": -91.0
+  },
+  {
+    "display_value": 5.0,
+    "name": "rail_y_top",
+    "unit": "mm",
+    "value": 5.0
+  },
+  {
+    "display_value": 17.0,
+    "name": "panel_bottom",
+    "unit": "mm",
+    "value": 17.0
+  },
+  {
+    "display_value": 49.5,
+    "name": "panel_center_y",
+    "unit": "mm",
+    "value": 49.5
+  },
+  {
+    "display_value": 9.0,
+    "name": "panel_band_bottom",
+    "unit": "mm",
+    "value": 9.0
+  },
+  {
+    "display_value": 90.0,
+    "name": "panel_band_top",
+    "unit": "mm",
+    "value": 90.0
+  },
+  {
+    "display_value": -135.0,
+    "name": "hook_x0",
+    "unit": "mm",
+    "value": -135.0
+  },
+  {
+    "display_value": -25.0,
+    "name": "hook_top_y_bottom",
+    "unit": "mm",
+    "value": -25.0
+  },
+  {
+    "display_value": -121.0,
+    "name": "hook_bottom_y_bottom",
+    "unit": "mm",
+    "value": -121.0
+  },
+  {
+    "display_value": 145.0,
+    "name": "mount_hole_x",
+    "unit": "mm",
+    "value": 145.0
+  },
+  {
+    "display_value": 130.0,
+    "name": "mount_hole_y",
+    "unit": "mm",
+    "value": 130.0
+  },
+  {
+    "bodies": [
+      "CouponBase"
+    ],
+    "changed_bodies": [],
+    "created_bodies": [
+      "CouponBase"
+    ],
+    "feature": 1,
+    "ms": 3.881241,
+    "name": "CouponBase",
+    "removed_bodies": [],
+    "warning": null
+  },
+  {
+    "bodies": [
+      "CouponBase"
+    ],
+    "changed_bodies": [
+      "CouponBase"
+    ],
+    "created_bodies": [],
+    "feature": 2,
+    "ms": 7.187493,
+    "name": "CouponHookStem",
+    "removed_bodies": [],
+    "warning": null
+  },
+  {
+    "bodies": [
+      "CouponBase"
+    ],
+    "changed_bodies": [
+      "CouponBase"
+    ],
+    "created_bodies": [],
+    "feature": 3,
+    "ms": 8.91232,
+    "name": "CouponHookShelf",
+    "removed_bodies": [],
+    "warning": null
+  },
+  {
+    "bodies": [
+      "CouponBase"
+    ],
+    "changed_bodies": [
+      "CouponBase"
+    ],
+    "created_bodies": [],
+    "feature": 4,
+    "ms": 9.808677999999999,
+    "name": "CouponHookLip",
+    "removed_bodies": [],
+    "warning": null
+  },
+  {
+    "bodies": [
+      "CouponBase"
+    ],
+    "changed_bodies": [
+      "CouponBase"
+    ],
+    "created_bodies": [],
+    "feature": 5,
+    "ms": 13.217855,
+    "name": "CouponJointHole",
+    "removed_bodies": [],
+    "warning": null
+  },
+  {
+    "bodies": [
+      "CouponBase",
+      "CouponPin"
+    ],
+    "changed_bodies": [],
+    "created_bodies": [
+      "CouponPin"
+    ],
+    "feature": 6,
+    "ms": 3.531428,
+    "name": "CouponPin",
+    "removed_bodies": [],
+    "warning": null
+  },
+  {
+    "appearance": {
+      "color": "#30343a",
+      "name": "Custom",
+      "opacity": 1.0
+    },
+    "bodies": [
+      "CouponBase"
+    ],
+    "components": [],
+    "faces": []
+  },
+  {
+    "appearance": {
+      "color": "#168be5",
+      "name": "Custom",
+      "opacity": 1.0
+    },
+    "bodies": [
+      "CouponPin"
+    ],
+    "components": [],
+    "faces": []
+  }
+]

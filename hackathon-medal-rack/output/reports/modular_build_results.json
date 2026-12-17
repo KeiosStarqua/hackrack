@@ -1,0 +1,3323 @@
+[
+  {
+    "display_value": 320.0,
+    "name": "rack_width",
+    "unit": "mm",
+    "value": 320.0
+  },
+  {
+    "display_value": 290.0,
+    "name": "rack_height",
+    "unit": "mm",
+    "value": 290.0
+  },
+  {
+    "display_value": 8.0,
+    "name": "frame_thickness",
+    "unit": "mm",
+    "value": 8.0
+  },
+  {
+    "display_value": 20.0,
+    "name": "frame_side_width",
+    "unit": "mm",
+    "value": 20.0
+  },
+  {
+    "display_value": 15.0,
+    "name": "corner_chamfer",
+    "unit": "mm",
+    "value": 15.0
+  },
+  {
+    "display_value": 4.0,
+    "name": "bottom_clearance",
+    "unit": "mm",
+    "value": 4.0
+  },
+  {
+    "display_value": 60.0,
+    "name": "header_height",
+    "unit": "mm",
+    "value": 60.0
+  },
+  {
+    "display_value": 27.0,
+    "name": "text_height",
+    "unit": "mm",
+    "value": 27.0
+  },
+  {
+    "display_value": 2.5,
+    "name": "text_extrusion",
+    "unit": "mm",
+    "value": 2.5
+  },
+  {
+    "display_value": 2.0,
+    "name": "text_letter_spacing",
+    "unit": "mm",
+    "value": 2.0
+  },
+  {
+    "display_value": 3.0,
+    "name": "panel_top_gap",
+    "unit": "mm",
+    "value": 3.0
+  },
+  {
+    "display_value": 250.0,
+    "name": "panel_width",
+    "unit": "mm",
+    "value": 250.0
+  },
+  {
+    "display_value": 65.0,
+    "name": "panel_height",
+    "unit": "mm",
+    "value": 65.0
+  },
+  {
+    "display_value": 4.0,
+    "name": "panel_thickness",
+    "unit": "mm",
+    "value": 4.0
+  },
+  {
+    "display_value": 5.0,
+    "name": "panel_corner_radius",
+    "unit": "mm",
+    "value": 5.0
+  },
+  {
+    "display_value": 5.0,
+    "name": "panel_recess_depth",
+    "unit": "mm",
+    "value": 5.0
+  },
+  {
+    "display_value": 0.25,
+    "name": "panel_fit_clearance",
+    "unit": "mm",
+    "value": 0.25
+  },
+  {
+    "display_value": 8.0,
+    "name": "panel_band_margin",
+    "unit": "mm",
+    "value": 8.0
+  },
+  {
+    "display_value": 3.0,
+    "name": "rail_count",
+    "unit": "",
+    "value": 3.0
+  },
+  {
+    "display_value": 16.0,
+    "name": "rail_height",
+    "unit": "mm",
+    "value": 16.0
+  },
+  {
+    "display_value": 8.0,
+    "name": "rail_thickness",
+    "unit": "mm",
+    "value": 8.0
+  },
+  {
+    "display_value": 48.0,
+    "name": "rail_spacing",
+    "unit": "mm",
+    "value": 48.0
+  },
+  {
+    "display_value": 7.0,
+    "name": "hooks_per_rail",
+    "unit": "",
+    "value": 7.0
+  },
+  {
+    "display_value": 10.0,
+    "name": "hook_width",
+    "unit": "mm",
+    "value": 10.0
+  },
+  {
+    "display_value": 6.0,
+    "name": "hook_thickness",
+    "unit": "mm",
+    "value": 6.0
+  },
+  {
+    "display_value": 22.0,
+    "name": "hook_projection",
+    "unit": "mm",
+    "value": 22.0
+  },
+  {
+    "display_value": 22.0,
+    "name": "hook_drop",
+    "unit": "mm",
+    "value": 22.0
+  },
+  {
+    "display_value": 10.0,
+    "name": "hook_tip_height",
+    "unit": "mm",
+    "value": 10.0
+  },
+  {
+    "display_value": 45.0,
+    "name": "hook_spacing",
+    "unit": "mm",
+    "value": 45.0
+  },
+  {
+    "display_value": 4.0,
+    "name": "hook_root_radius",
+    "unit": "mm",
+    "value": 4.0
+  },
+  {
+    "display_value": 2.0,
+    "name": "hook_tip_radius",
+    "unit": "mm",
+    "value": 2.0
+  },
+  {
+    "display_value": 5.0,
+    "name": "mounting_hole_diameter",
+    "unit": "mm",
+    "value": 5.0
+  },
+  {
+    "display_value": 10.0,
+    "name": "screw_head_recess_diameter",
+    "unit": "mm",
+    "value": 10.0
+  },
+  {
+    "display_value": 3.0,
+    "name": "screw_head_recess_depth",
+    "unit": "mm",
+    "value": 3.0
+  },
+  {
+    "display_value": 15.0,
+    "name": "mounting_edge_distance",
+    "unit": "mm",
+    "value": 15.0
+  },
+  {
+    "display_value": 1.5,
+    "name": "circuit_trace_width",
+    "unit": "mm",
+    "value": 1.5
+  },
+  {
+    "display_value": 0.8,
+    "name": "circuit_trace_height",
+    "unit": "mm",
+    "value": 0.8
+  },
+  {
+    "display_value": 3.5,
+    "name": "circuit_terminal_diameter",
+    "unit": "mm",
+    "value": 3.5
+  },
+  {
+    "display_value": 1.2,
+    "name": "accent_height",
+    "unit": "mm",
+    "value": 1.2
+  },
+  {
+    "display_value": 0.25,
+    "name": "joint_clearance",
+    "unit": "mm",
+    "value": 0.25
+  },
+  {
+    "display_value": 256.0,
+    "name": "printer_bed_width",
+    "unit": "mm",
+    "value": 256.0
+  },
+  {
+    "display_value": 256.0,
+    "name": "printer_bed_depth",
+    "unit": "mm",
+    "value": 256.0
+  },
+  {
+    "display_value": -91.0,
+    "name": "rail_y_bottom",
+    "unit": "mm",
+    "value": -91.0
+  },
+  {
+    "display_value": 5.0,
+    "name": "rail_y_top",
+    "unit": "mm",
+    "value": 5.0
+  },
+  {
+    "display_value": 17.0,
+    "name": "panel_bottom",
+    "unit": "mm",
+    "value": 17.0
+  },
+  {
+    "display_value": 49.5,
+    "name": "panel_center_y",
+    "unit": "mm",
+    "value": 49.5
+  },
+  {
+    "display_value": 9.0,
+    "name": "panel_band_bottom",
+    "unit": "mm",
+    "value": 9.0
+  },
+  {
+    "display_value": 90.0,
+    "name": "panel_band_top",
+    "unit": "mm",
+    "value": 90.0
+  },
+  {
+    "display_value": -135.0,
+    "name": "hook_x0",
+    "unit": "mm",
+    "value": -135.0
+  },
+  {
+    "display_value": -25.0,
+    "name": "hook_top_y_bottom",
+    "unit": "mm",
+    "value": -25.0
+  },
+  {
+    "display_value": -121.0,
+    "name": "hook_bottom_y_bottom",
+    "unit": "mm",
+    "value": -121.0
+  },
+  {
+    "display_value": 145.0,
+    "name": "mount_hole_x",
+    "unit": "mm",
+    "value": 145.0
+  },
+  {
+    "display_value": 130.0,
+    "name": "mount_hole_y",
+    "unit": "mm",
+    "value": 130.0
+  },
+  {
+    "bodies": [
+      "Frame"
+    ],
+    "changed_bodies": [],
+    "created_bodies": [
+      "Frame"
+    ],
+    "feature": 1,
+    "ms": 5.387424,
+    "name": "FramePlate",
+    "removed_bodies": [],
+    "warning": null
+  },
+  {
+    "bodies": [
+      "Frame"
+    ],
+    "changed_bodies": [
+      "Frame"
+    ],
+    "created_bodies": [],
+    "feature": 2,
+    "ms": 40.724954000000004,
+    "name": "FrameCornerChamfers",
+    "picks": [
+      {
+        "body": "Frame",
+        "distance": 0.0,
+        "edge": "F1:+y|F1:-x",
+        "index": 6,
+        "pick": [
+          -160.0,
+          145.0,
+          4.0
+        ]
+      },
+      {
+        "body": "Frame",
+        "distance": 0.0,
+        "edge": "F1:+x|F1:+y",
+        "index": 4,
+        "pick": [
+          160.0,
+          145.0,
+          4.0
+        ]
+      },
+      {
+        "body": "Frame",
+        "distance": 0.0,
+        "edge": "F1:-x|F1:-y",
+        "index": 8,
+        "pick": [
+          -160.0,
+          -145.0,
+          4.0
+        ]
+      },
+      {
+        "body": "Frame",
+        "distance": 0.0,
+        "edge": "F1:+x|F1:-y",
+        "index": 10,
+        "pick": [
+          160.0,
+          -145.0,
+          4.0
+        ]
+      }
+    ],
+    "removed_bodies": [],
+    "warning": null
+  },
+  {
+    "bodies": [
+      "Frame"
+    ],
+    "changed_bodies": [
+      "Frame"
+    ],
+    "created_bodies": [],
+    "feature": 3,
+    "ms": 9.461621,
+    "name": "OpeningBelowBottomRail",
+    "removed_bodies": [],
+    "warning": null
+  },
+  {
+    "bodies": [
+      "Frame"
+    ],
+    "changed_bodies": [
+      "Frame"
+    ],
+    "created_bodies": [],
+    "feature": 4,
+    "ms": 9.554637,
+    "name": "OpeningBetweenRails1",
+    "removed_bodies": [],
+    "warning": null
+  },
+  {
+    "bodies": [
+      "Frame"
+    ],
+    "changed_bodies": [
+      "Frame"
+    ],
+    "created_bodies": [],
+    "feature": 5,
+    "ms": 10.932706,
+    "name": "OpeningBetweenRails2",
+    "removed_bodies": [],
+    "warning": null
+  },
+  {
+    "bodies": [
+      "Frame"
+    ],
+    "changed_bodies": [
+      "Frame"
+    ],
+    "created_bodies": [],
+    "feature": 6,
+    "ms": 44.37124,
+    "name": "MountHoleLeft",
+    "removed_bodies": [],
+    "warning": null
+  },
+  {
+    "bodies": [
+      "Frame"
+    ],
+    "changed_bodies": [
+      "Frame"
+    ],
+    "created_bodies": [],
+    "feature": 7,
+    "ms": 45.903211,
+    "name": "MountHoleRight",
+    "removed_bodies": [],
+    "warning": null
+  },
+  {
+    "bodies": [
+      "Frame"
+    ],
+    "changed_bodies": [
+      "Frame"
+    ],
+    "created_bodies": [],
+    "feature": 8,
+    "ms": 10.927417,
+    "name": "DisplayPanelPocket",
+    "removed_bodies": [],
+    "warning": null
+  },
+  {
+    "bodies": [
+      "Frame",
+      "DisplayPanel"
+    ],
+    "changed_bodies": [],
+    "created_bodies": [
+      "DisplayPanel"
+    ],
+    "feature": 9,
+    "ms": 2.271513,
+    "name": "DisplayPanelInsert",
+    "removed_bodies": [],
+    "warning": null
+  },
+  {
+    "bodies": [
+      "Frame",
+      "DisplayPanel"
+    ],
+    "changed_bodies": [
+      "DisplayPanel"
+    ],
+    "created_bodies": [],
+    "feature": 10,
+    "ms": 15.809273,
+    "name": "DisplayPanelCornerFillets",
+    "picks": [
+      {
+        "body": "DisplayPanel",
+        "distance": 0.0,
+        "edge": "F9:-x|F9:-y",
+        "index": 8,
+        "pick": [
+          -125.0,
+          17.0,
+          5.25
+        ]
+      },
+      {
+        "body": "DisplayPanel",
+        "distance": 0.0,
+        "edge": "F9:+x|F9:-y",
+        "index": 10,
+        "pick": [
+          125.0,
+          17.0,
+          5.25
+        ]
+      },
+      {
+        "body": "DisplayPanel",
+        "distance": 0.0,
+        "edge": "F9:+y|F9:-x",
+        "index": 6,
+        "pick": [
+          -125.0,
+          82.0,
+          5.25
+        ]
+      },
+      {
+        "body": "DisplayPanel",
+        "distance": 0.0,
+        "edge": "F9:+x|F9:+y",
+        "index": 4,
+        "pick": [
+          125.0,
+          82.0,
+          5.25
+        ]
+      }
+    ],
+    "removed_bodies": [],
+    "warning": null
+  },
+  {
+    "attachment": "fixed",
+    "created": {
+      "constraints": [],
+      "curves": [],
+      "dimensions": [],
+      "points": []
+    },
+    "name": "HeaderTextSketch",
+    "projected": null,
+    "sketch": 11,
+    "sketching_view": 1
+  },
+  {
+    "created": {
+      "constraints": [],
+      "curves": [
+        "l1",
+        "l2",
+        "l3",
+        "l4",
+        "l5",
+        "l6",
+        "l7",
+        "l8",
+        "l9",
+        "l10",
+        "l11",
+        "l12",
+        "l13",
+        "l14",
+        "l15",
+        "l16",
+        "l17",
+        "l18",
+        "l19",
+        "l20",
+        "n1",
+        "n2",
+        "n3",
+        "n4",
+        "n5",
+        "n6",
+        "l21",
+        "l22",
+        "l23",
+        "n7",
+        "n8",
+        "n9",
+        "n10",
+        "n11",
+        "n12",
+        "n13",
+        "n14",
+        "n15",
+        "l24",
+        "n16",
+        "n17",
+        "n18",
+        "n19",
+        "n20",
+        "n21",
+        "n22",
+        "n23",
+        "n24",
+        "n25",
+        "n26",
+        "l25",
+        "n27",
+        "n28",
+        "l26",
+        "l27",
+        "l28",
+        "l29",
+        "l30",
+        "l31",
+        "l32",
+        "l33",
+        "l34",
+        "l35",
+        "l36",
+        "l37",
+        "l38",
+        "l39",
+        "l40",
+        "l41",
+        "l42",
+        "l43",
+        "l44",
+        "l45",
+        "l46",
+        "l47",
+        "n29",
+        "n30",
+        "n31",
+        "n32",
+        "n33",
+        "n34",
+        "l48",
+        "l49",
+        "l50",
+        "l51",
+        "l52",
+        "l53",
+        "l54",
+        "l55",
+        "l56",
+        "l57",
+        "l58",
+        "l59",
+        "l60",
+        "l61",
+        "l62",
+        "l63",
+        "l64",
+        "l65",
+        "l66",
+        "l67",
+        "l68",
+        "l69",
+        "l70",
+        "n35",
+        "n36",
+        "n37",
+        "n38",
+        "n39",
+        "n40",
+        "n41",
+        "n42",
+        "n43",
+        "n44",
+        "n45",
+        "n46",
+        "n47",
+        "n48",
+        "n49",
+        "n50",
+        "n51",
+        "n52",
+        "n53",
+        "n54",
+        "n55",
+        "n56",
+        "n57",
+        "n58",
+        "n59",
+        "l71",
+        "l72",
+        "l73",
+        "n60",
+        "l74",
+        "n61",
+        "l75",
+        "l76",
+        "l77",
+        "l78",
+        "l79",
+        "l80",
+        "l81",
+        "n62",
+        "n63",
+        "l82",
+        "l83",
+        "l84"
+      ],
+      "dimensions": [],
+      "points": [
+        "p1",
+        "p2",
+        "p3",
+        "p4",
+        "p5",
+        "p6",
+        "p7",
+        "p8",
+        "p9",
+        "p10",
+        "p11",
+        "p12",
+        "p13",
+        "p14",
+        "p15",
+        "p16",
+        "p17",
+        "p18",
+        "p19",
+        "p20",
+        "p21",
+        "p22",
+        "p23",
+        "p24",
+        "p25",
+        "p26",
+        "p27",
+        "p28",
+        "p29",
+        "p30",
+        "p31",
+        "p32",
+        "p33",
+        "p34",
+        "p35",
+        "p36",
+        "p37",
+        "p38",
+        "p39",
+        "p40",
+        "p41",
+        "p42",
+        "p43",
+        "p44",
+        "p45",
+        "p46",
+        "p47",
+        "p48",
+        "p49",
+        "p50",
+        "p51",
+        "p52",
+        "p53",
+        "p54",
+        "p55",
+        "p56",
+        "p57",
+        "p58",
+        "p59",
+        "p60",
+        "p61",
+        "p62",
+        "p63",
+        "p64",
+        "p65",
+        "p66",
+        "p67",
+        "p68",
+        "p69",
+        "p70",
+        "p71",
+        "p72",
+        "p73",
+        "p74",
+        "p75",
+        "p76",
+        "p77",
+        "p78",
+        "p79",
+        "p80",
+        "p81",
+        "p82",
+        "p83",
+        "p84",
+        "p85",
+        "p86",
+        "p87",
+        "p88",
+        "p89",
+        "p90",
+        "p91",
+        "p92",
+        "p93",
+        "p94",
+        "p95",
+        "p96",
+        "p97",
+        "p98",
+        "p99",
+        "p100",
+        "p101",
+        "p102",
+        "p103",
+        "p104",
+        "p105",
+        "p106",
+        "p107",
+        "p108",
+        "p109",
+        "p110",
+        "p111",
+        "p112",
+        "p113",
+        "p114",
+        "p115",
+        "p116",
+        "p117",
+        "p118",
+        "p119",
+        "p120",
+        "p121",
+        "p122",
+        "p123",
+        "p124",
+        "p125",
+        "p126",
+        "p127",
+        "p128",
+        "p129",
+        "p130",
+        "p131",
+        "p132",
+        "p133",
+        "p134",
+        "p135",
+        "p136",
+        "p137",
+        "p138",
+        "p139",
+        "p140",
+        "p141",
+        "p142",
+        "p143",
+        "p144",
+        "p145",
+        "p146",
+        "p147",
+        "p148",
+        "p149",
+        "p150",
+        "p151",
+        "p152",
+        "p153",
+        "p154",
+        "p155",
+        "p156",
+        "p157",
+        "p158",
+        "p159",
+        "p160",
+        "p161",
+        "p162",
+        "p163",
+        "p164",
+        "p165",
+        "p166",
+        "p167",
+        "p168",
+        "p169",
+        "p170",
+        "p171",
+        "p172",
+        "p173",
+        "p174",
+        "p175",
+        "p176",
+        "p177",
+        "p178",
+        "p179",
+        "p180",
+        "p181",
+        "p182",
+        "p183",
+        "p184",
+        "p185",
+        "p186",
+        "p187",
+        "p188",
+        "p189",
+        "p190",
+        "p191",
+        "p192",
+        "p193",
+        "p194",
+        "p195",
+        "p196",
+        "p197",
+        "p198",
+        "p199",
+        "p200",
+        "p201",
+        "p202",
+        "p203",
+        "p204",
+        "p205",
+        "p206",
+        "p207",
+        "p208",
+        "p209",
+        "p210"
+      ]
+    },
+    "curves": [
+      "l1",
+      "l2",
+      "l3",
+      "l4",
+      "l5",
+      "l6",
+      "l7",
+      "l8",
+      "l9",
+      "l10",
+      "l11",
+      "l12",
+      "l13",
+      "l14",
+      "l15",
+      "l16",
+      "l17",
+      "l18",
+      "l19",
+      "l20",
+      "n1",
+      "n2",
+      "n3",
+      "n4",
+      "n5",
+      "n6",
+      "l21",
+      "l22",
+      "l23",
+      "n7",
+      "n8",
+      "n9",
+      "n10",
+      "n11",
+      "n12",
+      "n13",
+      "n14",
+      "n15",
+      "l24",
+      "n16",
+      "n17",
+      "n18",
+      "n19",
+      "n20",
+      "n21",
+      "n22",
+      "n23",
+      "n24",
+      "n25",
+      "n26",
+      "l25",
+      "n27",
+      "n28",
+      "l26",
+      "l27",
+      "l28",
+      "l29",
+      "l30",
+      "l31",
+      "l32",
+      "l33",
+      "l34",
+      "l35",
+      "l36",
+      "l37",
+      "l38",
+      "l39",
+      "l40",
+      "l41",
+      "l42",
+      "l43",
+      "l44",
+      "l45",
+      "l46",
+      "l47",
+      "n29",
+      "n30",
+      "n31",
+      "n32",
+      "n33",
+      "n34",
+      "l48",
+      "l49",
+      "l50",
+      "l51",
+      "l52",
+      "l53",
+      "l54",
+      "l55",
+      "l56",
+      "l57",
+      "l58",
+      "l59",
+      "l60",
+      "l61",
+      "l62",
+      "l63",
+      "l64",
+      "l65",
+      "l66",
+      "l67",
+      "l68",
+      "l69",
+      "l70",
+      "n35",
+      "n36",
+      "n37",
+      "n38",
+      "n39",
+      "n40",
+      "n41",
+      "n42",
+      "n43",
+      "n44",
+      "n45",
+      "n46",
+      "n47",
+      "n48",
+      "n49",
+      "n50",
+      "n51",
+      "n52",
+      "n53",
+      "n54",
+      "n55",
+      "n56",
+      "n57",
+      "n58",
+      "n59",
+      "l71",
+      "l72",
+      "l73",
+      "n60",
+      "l74",
+      "n61",
+      "l75",
+      "l76",
+      "l77",
+      "l78",
+      "l79",
+      "l80",
+      "l81",
+      "n62",
+      "n63",
+      "l82",
+      "l83",
+      "l84"
+    ],
+    "exprs": {
+      "height": "text_height",
+      "letter_spacing": "text_letter_spacing",
+      "y": "rack_height/2 - header_height/2"
+    },
+    "guide": null,
+    "link": "j1"
+  },
+  {
+    "dof": 0,
+    "failing": [],
+    "planar_dof": 0,
+    "profiles": 12,
+    "status": "solved",
+    "wires_solve": null
+  },
+  {
+    "profiles": 12,
+    "sketch": 11
+  },
+  {
+    "bodies": [
+      "Frame",
+      "DisplayPanel",
+      "HeaderText",
+      "HeaderText (2)",
+      "HeaderText (3)",
+      "HeaderText (4)",
+      "HeaderText (5)",
+      "HeaderText (6)",
+      "HeaderText (7)",
+      "HeaderText (8)",
+      "HeaderText (9)"
+    ],
+    "changed_bodies": [],
+    "created_bodies": [
+      "HeaderText",
+      "HeaderText (2)",
+      "HeaderText (3)",
+      "HeaderText (4)",
+      "HeaderText (5)",
+      "HeaderText (6)",
+      "HeaderText (7)",
+      "HeaderText (8)",
+      "HeaderText (9)"
+    ],
+    "feature": 12,
+    "ms": 140.254645,
+    "name": "HeaderTextExtrusion",
+    "removed_bodies": [],
+    "warning": null
+  },
+  {
+    "bodies": [
+      "Frame",
+      "DisplayPanel",
+      "HeaderText"
+    ],
+    "changed_bodies": [
+      "HeaderText"
+    ],
+    "created_bodies": [],
+    "feature": 13,
+    "ms": 10.870318000000001,
+    "name": "JoinHeaderLetters",
+    "removed_bodies": [
+      "HeaderText (2)",
+      "HeaderText (3)",
+      "HeaderText (4)",
+      "HeaderText (5)",
+      "HeaderText (6)",
+      "HeaderText (7)",
+      "HeaderText (8)",
+      "HeaderText (9)"
+    ],
+    "warning": "Combine Join keeps the 9 separate pieces of `HeaderText` in one body"
+  },
+  {
+    "bodies": [
+      "Frame",
+      "DisplayPanel",
+      "HeaderText"
+    ],
+    "changed_bodies": [
+      "Frame"
+    ],
+    "created_bodies": [],
+    "feature": 14,
+    "ms": 22.847744,
+    "name": "HookStem",
+    "removed_bodies": [],
+    "warning": null
+  },
+  {
+    "bodies": [
+      "Frame",
+      "DisplayPanel",
+      "HeaderText"
+    ],
+    "changed_bodies": [
+      "Frame"
+    ],
+    "created_bodies": [],
+    "feature": 15,
+    "ms": 20.634903,
+    "name": "HookShelf",
+    "removed_bodies": [],
+    "warning": null
+  },
+  {
+    "bodies": [
+      "Frame",
+      "DisplayPanel",
+      "HeaderText"
+    ],
+    "changed_bodies": [
+      "Frame"
+    ],
+    "created_bodies": [],
+    "feature": 16,
+    "ms": 14.865385,
+    "name": "HookRetentionLip",
+    "removed_bodies": [],
+    "warning": null
+  },
+  {
+    "bodies": [
+      "Frame",
+      "DisplayPanel",
+      "HeaderText"
+    ],
+    "changed_bodies": [
+      "Frame"
+    ],
+    "created_bodies": [],
+    "feature": 17,
+    "ms": 1020.4065600000001,
+    "name": "MedalHookPattern",
+    "removed_bodies": [],
+    "warning": null
+  },
+  {
+    "bodies": [
+      "Frame",
+      "DisplayPanel",
+      "HeaderText",
+      "Decor"
+    ],
+    "changed_bodies": [],
+    "created_bodies": [
+      "Decor"
+    ],
+    "feature": 18,
+    "ms": 2.511126,
+    "name": "SideAccentLeftMain",
+    "removed_bodies": [],
+    "warning": null
+  },
+  {
+    "bodies": [
+      "Frame",
+      "DisplayPanel",
+      "HeaderText",
+      "Decor"
+    ],
+    "changed_bodies": [
+      "Decor"
+    ],
+    "created_bodies": [],
+    "feature": 19,
+    "ms": 9.459125,
+    "name": "SideAccentLeftUpper",
+    "removed_bodies": [],
+    "warning": null
+  },
+  {
+    "bodies": [
+      "Frame",
+      "DisplayPanel",
+      "HeaderText",
+      "Decor"
+    ],
+    "changed_bodies": [
+      "Decor"
+    ],
+    "created_bodies": [],
+    "feature": 20,
+    "ms": 10.172577,
+    "name": "SideAccentLeftLower",
+    "removed_bodies": [],
+    "warning": null
+  },
+  {
+    "bodies": [
+      "Frame",
+      "DisplayPanel",
+      "HeaderText",
+      "Decor",
+      "DecorSideRight"
+    ],
+    "changed_bodies": [],
+    "created_bodies": [
+      "DecorSideRight"
+    ],
+    "feature": 21,
+    "ms": 2.177744,
+    "name": "SideAccentRightMain",
+    "removed_bodies": [],
+    "warning": null
+  },
+  {
+    "bodies": [
+      "Frame",
+      "DisplayPanel",
+      "HeaderText",
+      "Decor",
+      "DecorSideRight"
+    ],
+    "changed_bodies": [
+      "DecorSideRight"
+    ],
+    "created_bodies": [],
+    "feature": 22,
+    "ms": 9.840428,
+    "name": "SideAccentRightUpper",
+    "removed_bodies": [],
+    "warning": null
+  },
+  {
+    "bodies": [
+      "Frame",
+      "DisplayPanel",
+      "HeaderText",
+      "Decor",
+      "DecorSideRight"
+    ],
+    "changed_bodies": [
+      "DecorSideRight"
+    ],
+    "created_bodies": [],
+    "feature": 23,
+    "ms": 11.815619,
+    "name": "SideAccentRightLower",
+    "removed_bodies": [],
+    "warning": null
+  },
+  {
+    "bodies": [
+      "Frame",
+      "DisplayPanel",
+      "HeaderText",
+      "Decor",
+      "DecorSideRight",
+      "DecorHeaderTraceLeft"
+    ],
+    "changed_bodies": [],
+    "created_bodies": [
+      "DecorHeaderTraceLeft"
+    ],
+    "feature": 24,
+    "ms": 2.588833,
+    "name": "HeaderTraceLeftHorizontal",
+    "removed_bodies": [],
+    "warning": null
+  },
+  {
+    "bodies": [
+      "Frame",
+      "DisplayPanel",
+      "HeaderText",
+      "Decor",
+      "DecorSideRight",
+      "DecorHeaderTraceLeft"
+    ],
+    "changed_bodies": [
+      "DecorHeaderTraceLeft"
+    ],
+    "created_bodies": [],
+    "feature": 25,
+    "ms": 7.659207,
+    "name": "HeaderTraceLeftOuterRiser",
+    "removed_bodies": [],
+    "warning": null
+  },
+  {
+    "bodies": [
+      "Frame",
+      "DisplayPanel",
+      "HeaderText",
+      "Decor",
+      "DecorSideRight",
+      "DecorHeaderTraceLeft"
+    ],
+    "changed_bodies": [
+      "DecorHeaderTraceLeft"
+    ],
+    "created_bodies": [],
+    "feature": 26,
+    "ms": 9.214813000000001,
+    "name": "HeaderTraceLeftInnerRiser",
+    "removed_bodies": [],
+    "warning": null
+  },
+  {
+    "bodies": [
+      "Frame",
+      "DisplayPanel",
+      "HeaderText",
+      "Decor",
+      "DecorSideRight",
+      "DecorHeaderTraceLeft"
+    ],
+    "changed_bodies": [
+      "DecorHeaderTraceLeft"
+    ],
+    "created_bodies": [],
+    "feature": 27,
+    "ms": 15.790788,
+    "name": "HeaderTraceLeftNodeOuter",
+    "removed_bodies": [],
+    "warning": null
+  },
+  {
+    "bodies": [
+      "Frame",
+      "DisplayPanel",
+      "HeaderText",
+      "Decor",
+      "DecorSideRight",
+      "DecorHeaderTraceLeft"
+    ],
+    "changed_bodies": [
+      "DecorHeaderTraceLeft"
+    ],
+    "created_bodies": [],
+    "feature": 28,
+    "ms": 16.870803,
+    "name": "HeaderTraceLeftNodeInner",
+    "removed_bodies": [],
+    "warning": null
+  },
+  {
+    "bodies": [
+      "Frame",
+      "DisplayPanel",
+      "HeaderText",
+      "Decor",
+      "DecorSideRight",
+      "DecorHeaderTraceLeft"
+    ],
+    "changed_bodies": [
+      "DecorHeaderTraceLeft"
+    ],
+    "created_bodies": [],
+    "feature": 29,
+    "ms": 28.287416999999998,
+    "name": "HeaderTraceLeftNodeCentre",
+    "removed_bodies": [],
+    "warning": null
+  },
+  {
+    "bodies": [
+      "Frame",
+      "DisplayPanel",
+      "HeaderText",
+      "Decor",
+      "DecorSideRight",
+      "DecorHeaderTraceLeft",
+      "DecorHeaderTraceRight"
+    ],
+    "changed_bodies": [],
+    "created_bodies": [
+      "DecorHeaderTraceRight"
+    ],
+    "feature": 30,
+    "ms": 2.531555,
+    "name": "HeaderTraceRightHorizontal",
+    "removed_bodies": [],
+    "warning": null
+  },
+  {
+    "bodies": [
+      "Frame",
+      "DisplayPanel",
+      "HeaderText",
+      "Decor",
+      "DecorSideRight",
+      "DecorHeaderTraceLeft",
+      "DecorHeaderTraceRight"
+    ],
+    "changed_bodies": [
+      "DecorHeaderTraceRight"
+    ],
+    "created_bodies": [],
+    "feature": 31,
+    "ms": 9.652482000000001,
+    "name": "HeaderTraceRightOuterRiser",
+    "removed_bodies": [],
+    "warning": null
+  },
+  {
+    "bodies": [
+      "Frame",
+      "DisplayPanel",
+      "HeaderText",
+      "Decor",
+      "DecorSideRight",
+      "DecorHeaderTraceLeft",
+      "DecorHeaderTraceRight"
+    ],
+    "changed_bodies": [
+      "DecorHeaderTraceRight"
+    ],
+    "created_bodies": [],
+    "feature": 32,
+    "ms": 10.605427,
+    "name": "HeaderTraceRightInnerRiser",
+    "removed_bodies": [],
+    "warning": null
+  },
+  {
+    "bodies": [
+      "Frame",
+      "DisplayPanel",
+      "HeaderText",
+      "Decor",
+      "DecorSideRight",
+      "DecorHeaderTraceLeft",
+      "DecorHeaderTraceRight"
+    ],
+    "changed_bodies": [
+      "DecorHeaderTraceRight"
+    ],
+    "created_bodies": [],
+    "feature": 33,
+    "ms": 17.683663,
+    "name": "HeaderTraceRightNodeOuter",
+    "removed_bodies": [],
+    "warning": null
+  },
+  {
+    "bodies": [
+      "Frame",
+      "DisplayPanel",
+      "HeaderText",
+      "Decor",
+      "DecorSideRight",
+      "DecorHeaderTraceLeft",
+      "DecorHeaderTraceRight"
+    ],
+    "changed_bodies": [
+      "DecorHeaderTraceRight"
+    ],
+    "created_bodies": [],
+    "feature": 34,
+    "ms": 16.798667,
+    "name": "HeaderTraceRightNodeInner",
+    "removed_bodies": [],
+    "warning": null
+  },
+  {
+    "bodies": [
+      "Frame",
+      "DisplayPanel",
+      "HeaderText",
+      "Decor",
+      "DecorSideRight",
+      "DecorHeaderTraceLeft",
+      "DecorHeaderTraceRight"
+    ],
+    "changed_bodies": [
+      "DecorHeaderTraceRight"
+    ],
+    "created_bodies": [],
+    "feature": 35,
+    "ms": 25.458659,
+    "name": "HeaderTraceRightNodeCentre",
+    "removed_bodies": [],
+    "warning": null
+  },
+  {
+    "bodies": [
+      "Frame",
+      "DisplayPanel",
+      "HeaderText",
+      "Decor",
+      "DecorSideRight",
+      "DecorHeaderTraceLeft",
+      "DecorHeaderTraceRight",
+      "DecorPillarTraceLeft"
+    ],
+    "changed_bodies": [],
+    "created_bodies": [
+      "DecorPillarTraceLeft"
+    ],
+    "feature": 36,
+    "ms": 2.0112799999999997,
+    "name": "PillarTraceLeftVertical",
+    "removed_bodies": [],
+    "warning": null
+  },
+  {
+    "bodies": [
+      "Frame",
+      "DisplayPanel",
+      "HeaderText",
+      "Decor",
+      "DecorSideRight",
+      "DecorHeaderTraceLeft",
+      "DecorHeaderTraceRight",
+      "DecorPillarTraceLeft"
+    ],
+    "changed_bodies": [
+      "DecorPillarTraceLeft"
+    ],
+    "created_bodies": [],
+    "feature": 37,
+    "ms": 7.554899000000001,
+    "name": "PillarTraceLeftBranch1",
+    "removed_bodies": [],
+    "warning": null
+  },
+  {
+    "bodies": [
+      "Frame",
+      "DisplayPanel",
+      "HeaderText",
+      "Decor",
+      "DecorSideRight",
+      "DecorHeaderTraceLeft",
+      "DecorHeaderTraceRight",
+      "DecorPillarTraceLeft"
+    ],
+    "changed_bodies": [
+      "DecorPillarTraceLeft"
+    ],
+    "created_bodies": [],
+    "feature": 38,
+    "ms": 16.185015,
+    "name": "PillarTraceLeftNode1",
+    "removed_bodies": [],
+    "warning": null
+  },
+  {
+    "bodies": [
+      "Frame",
+      "DisplayPanel",
+      "HeaderText",
+      "Decor",
+      "DecorSideRight",
+      "DecorHeaderTraceLeft",
+      "DecorHeaderTraceRight",
+      "DecorPillarTraceLeft"
+    ],
+    "changed_bodies": [
+      "DecorPillarTraceLeft"
+    ],
+    "created_bodies": [],
+    "feature": 39,
+    "ms": 10.444001,
+    "name": "PillarTraceLeftBranch2",
+    "removed_bodies": [],
+    "warning": null
+  },
+  {
+    "bodies": [
+      "Frame",
+      "DisplayPanel",
+      "HeaderText",
+      "Decor",
+      "DecorSideRight",
+      "DecorHeaderTraceLeft",
+      "DecorHeaderTraceRight",
+      "DecorPillarTraceLeft"
+    ],
+    "changed_bodies": [
+      "DecorPillarTraceLeft"
+    ],
+    "created_bodies": [],
+    "feature": 40,
+    "ms": 25.027272,
+    "name": "PillarTraceLeftNode2",
+    "removed_bodies": [],
+    "warning": null
+  },
+  {
+    "bodies": [
+      "Frame",
+      "DisplayPanel",
+      "HeaderText",
+      "Decor",
+      "DecorSideRight",
+      "DecorHeaderTraceLeft",
+      "DecorHeaderTraceRight",
+      "DecorPillarTraceLeft",
+      "DecorPillarTraceRight"
+    ],
+    "changed_bodies": [],
+    "created_bodies": [
+      "DecorPillarTraceRight"
+    ],
+    "feature": 41,
+    "ms": 2.003615,
+    "name": "PillarTraceRightVertical",
+    "removed_bodies": [],
+    "warning": null
+  },
+  {
+    "bodies": [
+      "Frame",
+      "DisplayPanel",
+      "HeaderText",
+      "Decor",
+      "DecorSideRight",
+      "DecorHeaderTraceLeft",
+      "DecorHeaderTraceRight",
+      "DecorPillarTraceLeft",
+      "DecorPillarTraceRight"
+    ],
+    "changed_bodies": [
+      "DecorPillarTraceRight"
+    ],
+    "created_bodies": [],
+    "feature": 42,
+    "ms": 7.398623,
+    "name": "PillarTraceRightBranch1",
+    "removed_bodies": [],
+    "warning": null
+  },
+  {
+    "bodies": [
+      "Frame",
+      "DisplayPanel",
+      "HeaderText",
+      "Decor",
+      "DecorSideRight",
+      "DecorHeaderTraceLeft",
+      "DecorHeaderTraceRight",
+      "DecorPillarTraceLeft",
+      "DecorPillarTraceRight"
+    ],
+    "changed_bodies": [
+      "DecorPillarTraceRight"
+    ],
+    "created_bodies": [],
+    "feature": 43,
+    "ms": 17.763354,
+    "name": "PillarTraceRightNode1",
+    "removed_bodies": [],
+    "warning": null
+  },
+  {
+    "bodies": [
+      "Frame",
+      "DisplayPanel",
+      "HeaderText",
+      "Decor",
+      "DecorSideRight",
+      "DecorHeaderTraceLeft",
+      "DecorHeaderTraceRight",
+      "DecorPillarTraceLeft",
+      "DecorPillarTraceRight"
+    ],
+    "changed_bodies": [
+      "DecorPillarTraceRight"
+    ],
+    "created_bodies": [],
+    "feature": 44,
+    "ms": 15.709865,
+    "name": "PillarTraceRightBranch2",
+    "removed_bodies": [],
+    "warning": null
+  },
+  {
+    "bodies": [
+      "Frame",
+      "DisplayPanel",
+      "HeaderText",
+      "Decor",
+      "DecorSideRight",
+      "DecorHeaderTraceLeft",
+      "DecorHeaderTraceRight",
+      "DecorPillarTraceLeft",
+      "DecorPillarTraceRight"
+    ],
+    "changed_bodies": [
+      "DecorPillarTraceRight"
+    ],
+    "created_bodies": [],
+    "feature": 45,
+    "ms": 29.020255,
+    "name": "PillarTraceRightNode2",
+    "removed_bodies": [],
+    "warning": null
+  },
+  {
+    "bodies": [
+      "Frame",
+      "DisplayPanel",
+      "HeaderText",
+      "Decor",
+      "DecorSideRight",
+      "DecorHeaderTraceLeft",
+      "DecorHeaderTraceRight",
+      "DecorPillarTraceLeft",
+      "DecorPillarTraceRight",
+      "DecorPanelBorder"
+    ],
+    "changed_bodies": [],
+    "created_bodies": [
+      "DecorPanelBorder"
+    ],
+    "feature": 46,
+    "ms": 2.014124,
+    "name": "PanelBorderBottom",
+    "removed_bodies": [],
+    "warning": null
+  },
+  {
+    "bodies": [
+      "Frame",
+      "DisplayPanel",
+      "HeaderText",
+      "Decor",
+      "DecorSideRight",
+      "DecorHeaderTraceLeft",
+      "DecorHeaderTraceRight",
+      "DecorPillarTraceLeft",
+      "DecorPillarTraceRight",
+      "DecorPanelBorder"
+    ],
+    "changed_bodies": [
+      "DecorPanelBorder"
+    ],
+    "created_bodies": [],
+    "feature": 47,
+    "ms": 7.27034,
+    "name": "PanelBorderVerticalLeft",
+    "removed_bodies": [],
+    "warning": null
+  },
+  {
+    "bodies": [
+      "Frame",
+      "DisplayPanel",
+      "HeaderText",
+      "Decor",
+      "DecorSideRight",
+      "DecorHeaderTraceLeft",
+      "DecorHeaderTraceRight",
+      "DecorPillarTraceLeft",
+      "DecorPillarTraceRight",
+      "DecorPanelBorder"
+    ],
+    "changed_bodies": [
+      "DecorPanelBorder"
+    ],
+    "created_bodies": [],
+    "feature": 48,
+    "ms": 9.018882000000001,
+    "name": "PanelBorderVerticalRight",
+    "removed_bodies": [],
+    "warning": null
+  },
+  {
+    "bodies": [
+      "Frame",
+      "DisplayPanel",
+      "HeaderText",
+      "Decor",
+      "DecorSideRight",
+      "DecorHeaderTraceLeft",
+      "DecorHeaderTraceRight",
+      "DecorPillarTraceLeft",
+      "DecorPillarTraceRight",
+      "DecorPanelBorder"
+    ],
+    "changed_bodies": [
+      "DecorPanelBorder"
+    ],
+    "created_bodies": [],
+    "feature": 49,
+    "ms": 14.485466,
+    "name": "PanelBorderTop",
+    "removed_bodies": [],
+    "warning": null
+  },
+  {
+    "bodies": [
+      "Frame",
+      "DisplayPanel",
+      "HeaderText",
+      "Decor",
+      "DecorSideRight",
+      "DecorHeaderTraceLeft",
+      "DecorHeaderTraceRight",
+      "DecorPillarTraceLeft",
+      "DecorPillarTraceRight",
+      "DecorPanelBorder"
+    ],
+    "changed_bodies": [
+      "DecorPanelBorder"
+    ],
+    "created_bodies": [],
+    "feature": 50,
+    "ms": 45.380932,
+    "name": "PanelBorderNodeBottomLeft",
+    "removed_bodies": [],
+    "warning": null
+  },
+  {
+    "bodies": [
+      "Frame",
+      "DisplayPanel",
+      "HeaderText",
+      "Decor",
+      "DecorSideRight",
+      "DecorHeaderTraceLeft",
+      "DecorHeaderTraceRight",
+      "DecorPillarTraceLeft",
+      "DecorPillarTraceRight",
+      "DecorPanelBorder"
+    ],
+    "changed_bodies": [
+      "DecorPanelBorder"
+    ],
+    "created_bodies": [],
+    "feature": 51,
+    "ms": 24.849225,
+    "name": "PanelBorderNodeTopLeft",
+    "removed_bodies": [],
+    "warning": null
+  },
+  {
+    "bodies": [
+      "Frame",
+      "DisplayPanel",
+      "HeaderText",
+      "Decor",
+      "DecorSideRight",
+      "DecorHeaderTraceLeft",
+      "DecorHeaderTraceRight",
+      "DecorPillarTraceLeft",
+      "DecorPillarTraceRight",
+      "DecorPanelBorder"
+    ],
+    "changed_bodies": [
+      "DecorPanelBorder"
+    ],
+    "created_bodies": [],
+    "feature": 52,
+    "ms": 53.476616,
+    "name": "PanelBorderNodeBottomRight",
+    "removed_bodies": [],
+    "warning": null
+  },
+  {
+    "bodies": [
+      "Frame",
+      "DisplayPanel",
+      "HeaderText",
+      "Decor",
+      "DecorSideRight",
+      "DecorHeaderTraceLeft",
+      "DecorHeaderTraceRight",
+      "DecorPillarTraceLeft",
+      "DecorPillarTraceRight",
+      "DecorPanelBorder"
+    ],
+    "changed_bodies": [
+      "DecorPanelBorder"
+    ],
+    "created_bodies": [],
+    "feature": 53,
+    "ms": 47.066995,
+    "name": "PanelBorderNodeTopRight",
+    "removed_bodies": [],
+    "warning": null
+  },
+  {
+    "bodies": [
+      "Frame",
+      "DisplayPanel",
+      "HeaderText",
+      "Decor",
+      "DecorSideRight",
+      "DecorHeaderTraceLeft",
+      "DecorHeaderTraceRight",
+      "DecorPillarTraceLeft",
+      "DecorPillarTraceRight",
+      "DecorPanelBorder",
+      "DecorRailHex1"
+    ],
+    "changed_bodies": [],
+    "created_bodies": [
+      "DecorRailHex1"
+    ],
+    "feature": 54,
+    "ms": 1.995419,
+    "name": "RailHex1Box",
+    "removed_bodies": [],
+    "warning": null
+  },
+  {
+    "bodies": [
+      "Frame",
+      "DisplayPanel",
+      "HeaderText",
+      "Decor",
+      "DecorSideRight",
+      "DecorHeaderTraceLeft",
+      "DecorHeaderTraceRight",
+      "DecorPillarTraceLeft",
+      "DecorPillarTraceRight",
+      "DecorPanelBorder",
+      "DecorRailHex1"
+    ],
+    "changed_bodies": [
+      "DecorRailHex1"
+    ],
+    "created_bodies": [],
+    "feature": 55,
+    "ms": 22.969295000000002,
+    "name": "RailHex1Chamfer",
+    "picks": [
+      {
+        "body": "DecorRailHex1",
+        "distance": 0.0,
+        "edge": "F54:-x|F54:-y",
+        "index": 8,
+        "pick": [
+          -35.0,
+          -94.5,
+          8.6
+        ]
+      },
+      {
+        "body": "DecorRailHex1",
+        "distance": 0.0,
+        "edge": "F54:+x|F54:-y",
+        "index": 10,
+        "pick": [
+          35.0,
+          -94.5,
+          8.6
+        ]
+      },
+      {
+        "body": "DecorRailHex1",
+        "distance": 0.0,
+        "edge": "F54:+y|F54:-x",
+        "index": 6,
+        "pick": [
+          -35.0,
+          -87.5,
+          8.6
+        ]
+      },
+      {
+        "body": "DecorRailHex1",
+        "distance": 0.0,
+        "edge": "F54:+x|F54:+y",
+        "index": 4,
+        "pick": [
+          35.0,
+          -87.5,
+          8.6
+        ]
+      }
+    ],
+    "removed_bodies": [],
+    "warning": null
+  },
+  {
+    "bodies": [
+      "Frame",
+      "DisplayPanel",
+      "HeaderText",
+      "Decor",
+      "DecorSideRight",
+      "DecorHeaderTraceLeft",
+      "DecorHeaderTraceRight",
+      "DecorPillarTraceLeft",
+      "DecorPillarTraceRight",
+      "DecorPanelBorder",
+      "DecorRailHex1",
+      "DecorRailHex2"
+    ],
+    "changed_bodies": [],
+    "created_bodies": [
+      "DecorRailHex2"
+    ],
+    "feature": 56,
+    "ms": 2.340913,
+    "name": "RailHex2Box",
+    "removed_bodies": [],
+    "warning": null
+  },
+  {
+    "bodies": [
+      "Frame",
+      "DisplayPanel",
+      "HeaderText",
+      "Decor",
+      "DecorSideRight",
+      "DecorHeaderTraceLeft",
+      "DecorHeaderTraceRight",
+      "DecorPillarTraceLeft",
+      "DecorPillarTraceRight",
+      "DecorPanelBorder",
+      "DecorRailHex1",
+      "DecorRailHex2"
+    ],
+    "changed_bodies": [
+      "DecorRailHex2"
+    ],
+    "created_bodies": [],
+    "feature": 57,
+    "ms": 22.790034000000002,
+    "name": "RailHex2Chamfer",
+    "picks": [
+      {
+        "body": "DecorRailHex2",
+        "distance": 0.0,
+        "edge": "F56:-x|F56:-y",
+        "index": 8,
+        "pick": [
+          -35.0,
+          -46.5,
+          8.6
+        ]
+      },
+      {
+        "body": "DecorRailHex2",
+        "distance": 0.0,
+        "edge": "F56:+x|F56:-y",
+        "index": 10,
+        "pick": [
+          35.0,
+          -46.5,
+          8.6
+        ]
+      },
+      {
+        "body": "DecorRailHex2",
+        "distance": 0.0,
+        "edge": "F56:+y|F56:-x",
+        "index": 6,
+        "pick": [
+          -35.0,
+          -39.5,
+          8.6
+        ]
+      },
+      {
+        "body": "DecorRailHex2",
+        "distance": 0.0,
+        "edge": "F56:+x|F56:+y",
+        "index": 4,
+        "pick": [
+          35.0,
+          -39.5,
+          8.6
+        ]
+      }
+    ],
+    "removed_bodies": [],
+    "warning": null
+  },
+  {
+    "bodies": [
+      "Frame",
+      "DisplayPanel",
+      "HeaderText",
+      "Decor",
+      "DecorSideRight",
+      "DecorHeaderTraceLeft",
+      "DecorHeaderTraceRight",
+      "DecorPillarTraceLeft",
+      "DecorPillarTraceRight",
+      "DecorPanelBorder",
+      "DecorRailHex1",
+      "DecorRailHex2",
+      "DecorRailHex3"
+    ],
+    "changed_bodies": [],
+    "created_bodies": [
+      "DecorRailHex3"
+    ],
+    "feature": 58,
+    "ms": 3.489439,
+    "name": "RailHex3Box",
+    "removed_bodies": [],
+    "warning": null
+  },
+  {
+    "bodies": [
+      "Frame",
+      "DisplayPanel",
+      "HeaderText",
+      "Decor",
+      "DecorSideRight",
+      "DecorHeaderTraceLeft",
+      "DecorHeaderTraceRight",
+      "DecorPillarTraceLeft",
+      "DecorPillarTraceRight",
+      "DecorPanelBorder",
+      "DecorRailHex1",
+      "DecorRailHex2",
+      "DecorRailHex3"
+    ],
+    "changed_bodies": [
+      "DecorRailHex3"
+    ],
+    "created_bodies": [],
+    "feature": 59,
+    "ms": 38.014860999999996,
+    "name": "RailHex3Chamfer",
+    "picks": [
+      {
+        "body": "DecorRailHex3",
+        "distance": 0.0,
+        "edge": "F58:-x|F58:-y",
+        "index": 8,
+        "pick": [
+          -35.0,
+          1.5,
+          8.6
+        ]
+      },
+      {
+        "body": "DecorRailHex3",
+        "distance": 0.0,
+        "edge": "F58:+x|F58:-y",
+        "index": 10,
+        "pick": [
+          35.0,
+          1.5,
+          8.6
+        ]
+      },
+      {
+        "body": "DecorRailHex3",
+        "distance": 0.0,
+        "edge": "F58:+y|F58:-x",
+        "index": 6,
+        "pick": [
+          -35.0,
+          8.5,
+          8.6
+        ]
+      },
+      {
+        "body": "DecorRailHex3",
+        "distance": 0.0,
+        "edge": "F58:+x|F58:+y",
+        "index": 4,
+        "pick": [
+          35.0,
+          8.5,
+          8.6
+        ]
+      }
+    ],
+    "removed_bodies": [],
+    "warning": null
+  },
+  {
+    "bodies": [
+      "Frame",
+      "DisplayPanel",
+      "HeaderText",
+      "Decor",
+      "DecorSideRight",
+      "DecorHeaderTraceLeft",
+      "DecorHeaderTraceRight",
+      "DecorPillarTraceLeft",
+      "DecorPillarTraceRight",
+      "DecorPanelBorder",
+      "DecorRailHex1",
+      "DecorRailHex2",
+      "DecorRailHex3",
+      "DecorRailTrace1L"
+    ],
+    "changed_bodies": [],
+    "created_bodies": [
+      "DecorRailTrace1L"
+    ],
+    "feature": 60,
+    "ms": 3.832258,
+    "name": "RailTrace1LLine",
+    "removed_bodies": [],
+    "warning": null
+  },
+  {
+    "bodies": [
+      "Frame",
+      "DisplayPanel",
+      "HeaderText",
+      "Decor",
+      "DecorSideRight",
+      "DecorHeaderTraceLeft",
+      "DecorHeaderTraceRight",
+      "DecorPillarTraceLeft",
+      "DecorPillarTraceRight",
+      "DecorPanelBorder",
+      "DecorRailHex1",
+      "DecorRailHex2",
+      "DecorRailHex3",
+      "DecorRailTrace1L"
+    ],
+    "changed_bodies": [
+      "DecorRailTrace1L"
+    ],
+    "created_bodies": [],
+    "feature": 61,
+    "ms": 17.145042999999998,
+    "name": "RailTrace1LNodeOuter",
+    "removed_bodies": [],
+    "warning": null
+  },
+  {
+    "bodies": [
+      "Frame",
+      "DisplayPanel",
+      "HeaderText",
+      "Decor",
+      "DecorSideRight",
+      "DecorHeaderTraceLeft",
+      "DecorHeaderTraceRight",
+      "DecorPillarTraceLeft",
+      "DecorPillarTraceRight",
+      "DecorPanelBorder",
+      "DecorRailHex1",
+      "DecorRailHex2",
+      "DecorRailHex3",
+      "DecorRailTrace1L"
+    ],
+    "changed_bodies": [
+      "DecorRailTrace1L"
+    ],
+    "created_bodies": [],
+    "feature": 62,
+    "ms": 15.389057,
+    "name": "RailTrace1LNodeInner",
+    "removed_bodies": [],
+    "warning": null
+  },
+  {
+    "bodies": [
+      "Frame",
+      "DisplayPanel",
+      "HeaderText",
+      "Decor",
+      "DecorSideRight",
+      "DecorHeaderTraceLeft",
+      "DecorHeaderTraceRight",
+      "DecorPillarTraceLeft",
+      "DecorPillarTraceRight",
+      "DecorPanelBorder",
+      "DecorRailHex1",
+      "DecorRailHex2",
+      "DecorRailHex3",
+      "DecorRailTrace1L",
+      "DecorRailTrace1R"
+    ],
+    "changed_bodies": [],
+    "created_bodies": [
+      "DecorRailTrace1R"
+    ],
+    "feature": 63,
+    "ms": 1.966565,
+    "name": "RailTrace1RLine",
+    "removed_bodies": [],
+    "warning": null
+  },
+  {
+    "bodies": [
+      "Frame",
+      "DisplayPanel",
+      "HeaderText",
+      "Decor",
+      "DecorSideRight",
+      "DecorHeaderTraceLeft",
+      "DecorHeaderTraceRight",
+      "DecorPillarTraceLeft",
+      "DecorPillarTraceRight",
+      "DecorPanelBorder",
+      "DecorRailHex1",
+      "DecorRailHex2",
+      "DecorRailHex3",
+      "DecorRailTrace1L",
+      "DecorRailTrace1R"
+    ],
+    "changed_bodies": [
+      "DecorRailTrace1R"
+    ],
+    "created_bodies": [],
+    "feature": 64,
+    "ms": 14.211597,
+    "name": "RailTrace1RNodeOuter",
+    "removed_bodies": [],
+    "warning": null
+  },
+  {
+    "bodies": [
+      "Frame",
+      "DisplayPanel",
+      "HeaderText",
+      "Decor",
+      "DecorSideRight",
+      "DecorHeaderTraceLeft",
+      "DecorHeaderTraceRight",
+      "DecorPillarTraceLeft",
+      "DecorPillarTraceRight",
+      "DecorPanelBorder",
+      "DecorRailHex1",
+      "DecorRailHex2",
+      "DecorRailHex3",
+      "DecorRailTrace1L",
+      "DecorRailTrace1R"
+    ],
+    "changed_bodies": [
+      "DecorRailTrace1R"
+    ],
+    "created_bodies": [],
+    "feature": 65,
+    "ms": 14.080368,
+    "name": "RailTrace1RNodeInner",
+    "removed_bodies": [],
+    "warning": null
+  },
+  {
+    "bodies": [
+      "Frame",
+      "DisplayPanel",
+      "HeaderText",
+      "Decor",
+      "DecorSideRight",
+      "DecorHeaderTraceLeft",
+      "DecorHeaderTraceRight",
+      "DecorPillarTraceLeft",
+      "DecorPillarTraceRight",
+      "DecorPanelBorder",
+      "DecorRailHex1",
+      "DecorRailHex2",
+      "DecorRailHex3",
+      "DecorRailTrace1L",
+      "DecorRailTrace1R",
+      "DecorRailTrace2L"
+    ],
+    "changed_bodies": [],
+    "created_bodies": [
+      "DecorRailTrace2L"
+    ],
+    "feature": 66,
+    "ms": 2.073277,
+    "name": "RailTrace2LLine",
+    "removed_bodies": [],
+    "warning": null
+  },
+  {
+    "bodies": [
+      "Frame",
+      "DisplayPanel",
+      "HeaderText",
+      "Decor",
+      "DecorSideRight",
+      "DecorHeaderTraceLeft",
+      "DecorHeaderTraceRight",
+      "DecorPillarTraceLeft",
+      "DecorPillarTraceRight",
+      "DecorPanelBorder",
+      "DecorRailHex1",
+      "DecorRailHex2",
+      "DecorRailHex3",
+      "DecorRailTrace1L",
+      "DecorRailTrace1R",
+      "DecorRailTrace2L"
+    ],
+    "changed_bodies": [
+      "DecorRailTrace2L"
+    ],
+    "created_bodies": [],
+    "feature": 67,
+    "ms": 14.072945,
+    "name": "RailTrace2LNodeOuter",
+    "removed_bodies": [],
+    "warning": null
+  },
+  {
+    "bodies": [
+      "Frame",
+      "DisplayPanel",
+      "HeaderText",
+      "Decor",
+      "DecorSideRight",
+      "DecorHeaderTraceLeft",
+      "DecorHeaderTraceRight",
+      "DecorPillarTraceLeft",
+      "DecorPillarTraceRight",
+      "DecorPanelBorder",
+      "DecorRailHex1",
+      "DecorRailHex2",
+      "DecorRailHex3",
+      "DecorRailTrace1L",
+      "DecorRailTrace1R",
+      "DecorRailTrace2L"
+    ],
+    "changed_bodies": [
+      "DecorRailTrace2L"
+    ],
+    "created_bodies": [],
+    "feature": 68,
+    "ms": 14.839025000000001,
+    "name": "RailTrace2LNodeInner",
+    "removed_bodies": [],
+    "warning": null
+  },
+  {
+    "bodies": [
+      "Frame",
+      "DisplayPanel",
+      "HeaderText",
+      "Decor",
+      "DecorSideRight",
+      "DecorHeaderTraceLeft",
+      "DecorHeaderTraceRight",
+      "DecorPillarTraceLeft",
+      "DecorPillarTraceRight",
+      "DecorPanelBorder",
+      "DecorRailHex1",
+      "DecorRailHex2",
+      "DecorRailHex3",
+      "DecorRailTrace1L",
+      "DecorRailTrace1R",
+      "DecorRailTrace2L",
+      "DecorRailTrace2R"
+    ],
+    "changed_bodies": [],
+    "created_bodies": [
+      "DecorRailTrace2R"
+    ],
+    "feature": 69,
+    "ms": 1.9294939999999998,
+    "name": "RailTrace2RLine",
+    "removed_bodies": [],
+    "warning": null
+  },
+  {
+    "bodies": [
+      "Frame",
+      "DisplayPanel",
+      "HeaderText",
+      "Decor",
+      "DecorSideRight",
+      "DecorHeaderTraceLeft",
+      "DecorHeaderTraceRight",
+      "DecorPillarTraceLeft",
+      "DecorPillarTraceRight",
+      "DecorPanelBorder",
+      "DecorRailHex1",
+      "DecorRailHex2",
+      "DecorRailHex3",
+      "DecorRailTrace1L",
+      "DecorRailTrace1R",
+      "DecorRailTrace2L",
+      "DecorRailTrace2R"
+    ],
+    "changed_bodies": [
+      "DecorRailTrace2R"
+    ],
+    "created_bodies": [],
+    "feature": 70,
+    "ms": 13.687374,
+    "name": "RailTrace2RNodeOuter",
+    "removed_bodies": [],
+    "warning": null
+  },
+  {
+    "bodies": [
+      "Frame",
+      "DisplayPanel",
+      "HeaderText",
+      "Decor",
+      "DecorSideRight",
+      "DecorHeaderTraceLeft",
+      "DecorHeaderTraceRight",
+      "DecorPillarTraceLeft",
+      "DecorPillarTraceRight",
+      "DecorPanelBorder",
+      "DecorRailHex1",
+      "DecorRailHex2",
+      "DecorRailHex3",
+      "DecorRailTrace1L",
+      "DecorRailTrace1R",
+      "DecorRailTrace2L",
+      "DecorRailTrace2R"
+    ],
+    "changed_bodies": [
+      "DecorRailTrace2R"
+    ],
+    "created_bodies": [],
+    "feature": 71,
+    "ms": 14.753313,
+    "name": "RailTrace2RNodeInner",
+    "removed_bodies": [],
+    "warning": null
+  },
+  {
+    "bodies": [
+      "Frame",
+      "DisplayPanel",
+      "HeaderText",
+      "Decor",
+      "DecorSideRight",
+      "DecorHeaderTraceLeft",
+      "DecorHeaderTraceRight",
+      "DecorPillarTraceLeft",
+      "DecorPillarTraceRight",
+      "DecorPanelBorder",
+      "DecorRailHex1",
+      "DecorRailHex2",
+      "DecorRailHex3",
+      "DecorRailTrace1L",
+      "DecorRailTrace1R",
+      "DecorRailTrace2L",
+      "DecorRailTrace2R",
+      "DecorRailTrace3L"
+    ],
+    "changed_bodies": [],
+    "created_bodies": [
+      "DecorRailTrace3L"
+    ],
+    "feature": 72,
+    "ms": 2.163738,
+    "name": "RailTrace3LLine",
+    "removed_bodies": [],
+    "warning": null
+  },
+  {
+    "bodies": [
+      "Frame",
+      "DisplayPanel",
+      "HeaderText",
+      "Decor",
+      "DecorSideRight",
+      "DecorHeaderTraceLeft",
+      "DecorHeaderTraceRight",
+      "DecorPillarTraceLeft",
+      "DecorPillarTraceRight",
+      "DecorPanelBorder",
+      "DecorRailHex1",
+      "DecorRailHex2",
+      "DecorRailHex3",
+      "DecorRailTrace1L",
+      "DecorRailTrace1R",
+      "DecorRailTrace2L",
+      "DecorRailTrace2R",
+      "DecorRailTrace3L"
+    ],
+    "changed_bodies": [
+      "DecorRailTrace3L"
+    ],
+    "created_bodies": [],
+    "feature": 73,
+    "ms": 14.039181,
+    "name": "RailTrace3LNodeOuter",
+    "removed_bodies": [],
+    "warning": null
+  },
+  {
+    "bodies": [
+      "Frame",
+      "DisplayPanel",
+      "HeaderText",
+      "Decor",
+      "DecorSideRight",
+      "DecorHeaderTraceLeft",
+      "DecorHeaderTraceRight",
+      "DecorPillarTraceLeft",
+      "DecorPillarTraceRight",
+      "DecorPanelBorder",
+      "DecorRailHex1",
+      "DecorRailHex2",
+      "DecorRailHex3",
+      "DecorRailTrace1L",
+      "DecorRailTrace1R",
+      "DecorRailTrace2L",
+      "DecorRailTrace2R",
+      "DecorRailTrace3L"
+    ],
+    "changed_bodies": [
+      "DecorRailTrace3L"
+    ],
+    "created_bodies": [],
+    "feature": 74,
+    "ms": 14.974703,
+    "name": "RailTrace3LNodeInner",
+    "removed_bodies": [],
+    "warning": null
+  },
+  {
+    "bodies": [
+      "Frame",
+      "DisplayPanel",
+      "HeaderText",
+      "Decor",
+      "DecorSideRight",
+      "DecorHeaderTraceLeft",
+      "DecorHeaderTraceRight",
+      "DecorPillarTraceLeft",
+      "DecorPillarTraceRight",
+      "DecorPanelBorder",
+      "DecorRailHex1",
+      "DecorRailHex2",
+      "DecorRailHex3",
+      "DecorRailTrace1L",
+      "DecorRailTrace1R",
+      "DecorRailTrace2L",
+      "DecorRailTrace2R",
+      "DecorRailTrace3L",
+      "DecorRailTrace3R"
+    ],
+    "changed_bodies": [],
+    "created_bodies": [
+      "DecorRailTrace3R"
+    ],
+    "feature": 75,
+    "ms": 2.276662,
+    "name": "RailTrace3RLine",
+    "removed_bodies": [],
+    "warning": null
+  },
+  {
+    "bodies": [
+      "Frame",
+      "DisplayPanel",
+      "HeaderText",
+      "Decor",
+      "DecorSideRight",
+      "DecorHeaderTraceLeft",
+      "DecorHeaderTraceRight",
+      "DecorPillarTraceLeft",
+      "DecorPillarTraceRight",
+      "DecorPanelBorder",
+      "DecorRailHex1",
+      "DecorRailHex2",
+      "DecorRailHex3",
+      "DecorRailTrace1L",
+      "DecorRailTrace1R",
+      "DecorRailTrace2L",
+      "DecorRailTrace2R",
+      "DecorRailTrace3L",
+      "DecorRailTrace3R"
+    ],
+    "changed_bodies": [
+      "DecorRailTrace3R"
+    ],
+    "created_bodies": [],
+    "feature": 76,
+    "ms": 13.750734000000001,
+    "name": "RailTrace3RNodeOuter",
+    "removed_bodies": [],
+    "warning": null
+  },
+  {
+    "bodies": [
+      "Frame",
+      "DisplayPanel",
+      "HeaderText",
+      "Decor",
+      "DecorSideRight",
+      "DecorHeaderTraceLeft",
+      "DecorHeaderTraceRight",
+      "DecorPillarTraceLeft",
+      "DecorPillarTraceRight",
+      "DecorPanelBorder",
+      "DecorRailHex1",
+      "DecorRailHex2",
+      "DecorRailHex3",
+      "DecorRailTrace1L",
+      "DecorRailTrace1R",
+      "DecorRailTrace2L",
+      "DecorRailTrace2R",
+      "DecorRailTrace3L",
+      "DecorRailTrace3R"
+    ],
+    "changed_bodies": [
+      "DecorRailTrace3R"
+    ],
+    "created_bodies": [],
+    "feature": 77,
+    "ms": 14.509051,
+    "name": "RailTrace3RNodeInner",
+    "removed_bodies": [],
+    "warning": null
+  },
+  {
+    "bodies": [
+      "Frame",
+      "DisplayPanel",
+      "HeaderText",
+      "Decor"
+    ],
+    "changed_bodies": [
+      "Decor"
+    ],
+    "created_bodies": [],
+    "feature": 78,
+    "ms": 203.86303,
+    "name": "CombineDecorations",
+    "removed_bodies": [
+      "DecorSideRight",
+      "DecorHeaderTraceLeft",
+      "DecorHeaderTraceRight",
+      "DecorPillarTraceLeft",
+      "DecorPillarTraceRight",
+      "DecorPanelBorder",
+      "DecorRailHex1",
+      "DecorRailHex2",
+      "DecorRailHex3",
+      "DecorRailTrace1L",
+      "DecorRailTrace1R",
+      "DecorRailTrace2L",
+      "DecorRailTrace2R",
+      "DecorRailTrace3L",
+      "DecorRailTrace3R"
+    ],
+    "warning": "Combine Join keeps the 14 separate pieces of `Decor` in one body"
+  },
+  {
+    "appearance": {
+      "color": "#30343a",
+      "name": "Custom",
+      "opacity": 1.0
+    },
+    "bodies": [
+      "Frame",
+      "DisplayPanel"
+    ],
+    "components": [],
+    "faces": []
+  },
+  {
+    "appearance": {
+      "color": "#168be5",
+      "name": "Custom",
+      "opacity": 1.0
+    },
+    "bodies": [
+      "HeaderText",
+      "Decor"
+    ],
+    "components": [],
+    "faces": []
+  },
+  {
+    "bodies": [
+      "Frame",
+      "DisplayPanel",
+      "HeaderText",
+      "Decor",
+      "Frame (1)"
+    ],
+    "changed_bodies": [
+      "Frame"
+    ],
+    "created_bodies": [
+      "Frame (1)"
+    ],
+    "feature": 79,
+    "ms": 120.875912,
+    "name": "SplitFrameVertical",
+    "removed_bodies": [],
+    "warning": null
+  },
+  {
+    "body": "Frame",
+    "name": "Frame_Right"
+  },
+  {
+    "body": "Frame (1)",
+    "name": "Frame_Left"
+  },
+  {
+    "bodies": [
+      "Frame_Right",
+      "DisplayPanel",
+      "HeaderText",
+      "Decor",
+      "Frame_Left",
+      "Frame_Right (1)"
+    ],
+    "changed_bodies": [
+      "Frame_Right"
+    ],
+    "created_bodies": [
+      "Frame_Right (1)"
+    ],
+    "feature": 80,
+    "ms": 71.00260999999999,
+    "name": "SplitFrameRightHoriz",
+    "removed_bodies": [],
+    "warning": null
+  },
+  {
+    "body": "Frame_Right",
+    "name": "Frame_TR"
+  },
+  {
+    "body": "Frame_Right (1)",
+    "name": "Frame_BR"
+  },
+  {
+    "bodies": [
+      "Frame_TR",
+      "DisplayPanel",
+      "HeaderText",
+      "Decor",
+      "Frame_Left",
+      "Frame_BR",
+      "Frame_Left (1)"
+    ],
+    "changed_bodies": [
+      "Frame_Left"
+    ],
+    "created_bodies": [
+      "Frame_Left (1)"
+    ],
+    "feature": 81,
+    "ms": 55.476213,
+    "name": "SplitFrameLeftHoriz",
+    "removed_bodies": [],
+    "warning": null
+  },
+  {
+    "body": "Frame_Left",
+    "name": "Frame_TL"
+  },
+  {
+    "body": "Frame_Left (1)",
+    "name": "Frame_BL"
+  },
+  {
+    "bodies": [
+      "Frame_TR",
+      "DisplayPanel",
+      "HeaderText",
+      "Decor",
+      "Frame_TL",
+      "Frame_BR",
+      "Frame_BL",
+      "Decor (1)"
+    ],
+    "changed_bodies": [
+      "Decor"
+    ],
+    "created_bodies": [
+      "Decor (1)"
+    ],
+    "feature": 82,
+    "ms": 106.83921600000001,
+    "name": "SplitDecorPrinterBed",
+    "removed_bodies": [],
+    "warning": null
+  },
+  {
+    "body": "Decor",
+    "name": "Decor_Right"
+  },
+  {
+    "body": "Decor (1)",
+    "name": "Decor_Left"
+  },
+  {
+    "bodies": [
+      "Frame_TR",
+      "DisplayPanel",
+      "HeaderText",
+      "Decor_Right",
+      "Frame_TL",
+      "Frame_BR",
+      "Frame_BL",
+      "Decor_Left"
+    ],
+    "changed_bodies": [
+      "Frame_TR",
+      "Frame_TL"
+    ],
+    "created_bodies": [],
+    "feature": 83,
+    "ms": 30.858426,
+    "name": "JointSeamHole1",
+    "removed_bodies": [],
+    "warning": null
+  },
+  {
+    "bodies": [
+      "Frame_TR",
+      "DisplayPanel",
+      "HeaderText",
+      "Decor_Right",
+      "Frame_TL",
+      "Frame_BR",
+      "Frame_BL",
+      "Decor_Left"
+    ],
+    "changed_bodies": [
+      "Frame_BR",
+      "Frame_BL"
+    ],
+    "created_bodies": [],
+    "feature": 84,
+    "ms": 41.436150999999995,
+    "name": "JointSeamHole2",
+    "removed_bodies": [],
+    "warning": null
+  },
+  {
+    "bodies": [
+      "Frame_TR",
+      "DisplayPanel",
+      "HeaderText",
+      "Decor_Right",
+      "Frame_TL",
+      "Frame_BR",
+      "Frame_BL",
+      "Decor_Left"
+    ],
+    "changed_bodies": [
+      "Frame_BR",
+      "Frame_BL"
+    ],
+    "created_bodies": [],
+    "feature": 85,
+    "ms": 44.923796,
+    "name": "JointSeamHole3",
+    "removed_bodies": [],
+    "warning": null
+  },
+  {
+    "bodies": [
+      "Frame_TR",
+      "DisplayPanel",
+      "HeaderText",
+      "Decor_Right",
+      "Frame_TL",
+      "Frame_BR",
+      "Frame_BL",
+      "Decor_Left"
+    ],
+    "changed_bodies": [
+      "Frame_BR",
+      "Frame_BL"
+    ],
+    "created_bodies": [],
+    "feature": 86,
+    "ms": 36.148115000000004,
+    "name": "JointSeamHole4",
+    "removed_bodies": [],
+    "warning": null
+  },
+  {
+    "bodies": [
+      "Frame_TR",
+      "DisplayPanel",
+      "HeaderText",
+      "Decor_Right",
+      "Frame_TL",
+      "Frame_BR",
+      "Frame_BL",
+      "Decor_Left"
+    ],
+    "changed_bodies": [
+      "Frame_TR",
+      "Frame_TL"
+    ],
+    "created_bodies": [],
+    "feature": 87,
+    "ms": 23.726539000000002,
+    "name": "JointSeamHole5",
+    "removed_bodies": [],
+    "warning": null
+  },
+  {
+    "bodies": [
+      "Frame_TR",
+      "DisplayPanel",
+      "HeaderText",
+      "Decor_Right",
+      "Frame_TL",
+      "Frame_BR",
+      "Frame_BL",
+      "Decor_Left"
+    ],
+    "changed_bodies": [
+      "Frame_TL",
+      "Frame_BL"
+    ],
+    "created_bodies": [],
+    "feature": 88,
+    "ms": 27.852843,
+    "name": "JointSeamHole6",
+    "removed_bodies": [],
+    "warning": null
+  },
+  {
+    "bodies": [
+      "Frame_TR",
+      "DisplayPanel",
+      "HeaderText",
+      "Decor_Right",
+      "Frame_TL",
+      "Frame_BR",
+      "Frame_BL",
+      "Decor_Left"
+    ],
+    "changed_bodies": [
+      "Frame_TR",
+      "Frame_BR"
+    ],
+    "created_bodies": [],
+    "feature": 89,
+    "ms": 28.475513,
+    "name": "JointSeamHole7",
+    "removed_bodies": [],
+    "warning": null
+  },
+  {
+    "bodies": [
+      "Frame_TR",
+      "DisplayPanel",
+      "HeaderText",
+      "Decor_Right",
+      "Frame_TL",
+      "Frame_BR",
+      "Frame_BL",
+      "Decor_Left",
+      "JointPin1"
+    ],
+    "changed_bodies": [],
+    "created_bodies": [
+      "JointPin1"
+    ],
+    "feature": 90,
+    "ms": 3.258772,
+    "name": "JointPin1Body",
+    "removed_bodies": [],
+    "warning": null
+  },
+  {
+    "bodies": [
+      "Frame_TR",
+      "DisplayPanel",
+      "HeaderText",
+      "Decor_Right",
+      "Frame_TL",
+      "Frame_BR",
+      "Frame_BL",
+      "Decor_Left",
+      "JointPin1",
+      "JointPin2"
+    ],
+    "changed_bodies": [],
+    "created_bodies": [
+      "JointPin2"
+    ],
+    "feature": 91,
+    "ms": 3.4395939999999996,
+    "name": "JointPin2Body",
+    "removed_bodies": [],
+    "warning": null
+  },
+  {
+    "bodies": [
+      "Frame_TR",
+      "DisplayPanel",
+      "HeaderText",
+      "Decor_Right",
+      "Frame_TL",
+      "Frame_BR",
+      "Frame_BL",
+      "Decor_Left",
+      "JointPin1",
+      "JointPin2",
+      "JointPin3"
+    ],
+    "changed_bodies": [],
+    "created_bodies": [
+      "JointPin3"
+    ],
+    "feature": 92,
+    "ms": 3.737419,
+    "name": "JointPin3Body",
+    "removed_bodies": [],
+    "warning": null
+  },
+  {
+    "bodies": [
+      "Frame_TR",
+      "DisplayPanel",
+      "HeaderText",
+      "Decor_Right",
+      "Frame_TL",
+      "Frame_BR",
+      "Frame_BL",
+      "Decor_Left",
+      "JointPin1",
+      "JointPin2",
+      "JointPin3",
+      "JointPin4"
+    ],
+    "changed_bodies": [],
+    "created_bodies": [
+      "JointPin4"
+    ],
+    "feature": 93,
+    "ms": 4.009665,
+    "name": "JointPin4Body",
+    "removed_bodies": [],
+    "warning": null
+  },
+  {
+    "bodies": [
+      "Frame_TR",
+      "DisplayPanel",
+      "HeaderText",
+      "Decor_Right",
+      "Frame_TL",
+      "Frame_BR",
+      "Frame_BL",
+      "Decor_Left",
+      "JointPin1",
+      "JointPin2",
+      "JointPin3",
+      "JointPin4",
+      "JointPin5"
+    ],
+    "changed_bodies": [],
+    "created_bodies": [
+      "JointPin5"
+    ],
+    "feature": 94,
+    "ms": 4.460318,
+    "name": "JointPin5Body",
+    "removed_bodies": [],
+    "warning": null
+  },
+  {
+    "bodies": [
+      "Frame_TR",
+      "DisplayPanel",
+      "HeaderText",
+      "Decor_Right",
+      "Frame_TL",
+      "Frame_BR",
+      "Frame_BL",
+      "Decor_Left",
+      "JointPin1",
+      "JointPin2",
+      "JointPin3",
+      "JointPin4",
+      "JointPin5",
+      "JointPin6"
+    ],
+    "changed_bodies": [],
+    "created_bodies": [
+      "JointPin6"
+    ],
+    "feature": 95,
+    "ms": 3.409729,
+    "name": "JointPin6Body",
+    "removed_bodies": [],
+    "warning": null
+  },
+  {
+    "bodies": [
+      "Frame_TR",
+      "DisplayPanel",
+      "HeaderText",
+      "Decor_Right",
+      "Frame_TL",
+      "Frame_BR",
+      "Frame_BL",
+      "Decor_Left",
+      "JointPin1",
+      "JointPin2",
+      "JointPin3",
+      "JointPin4",
+      "JointPin5",
+      "JointPin6",
+      "JointPin7"
+    ],
+    "changed_bodies": [],
+    "created_bodies": [
+      "JointPin7"
+    ],
+    "feature": 96,
+    "ms": 3.4462569999999997,
+    "name": "JointPin7Body",
+    "removed_bodies": [],
+    "warning": null
+  },
+  {
+    "appearance": {
+      "color": "#30343a",
+      "name": "Custom",
+      "opacity": 1.0
+    },
+    "bodies": [
+      "DisplayPanel",
+      "Frame_TL",
+      "Frame_TR",
+      "Frame_BL",
+      "Frame_BR",
+      "JointPin1",
+      "JointPin2",
+      "JointPin3",
+      "JointPin4",
+      "JointPin5",
+      "JointPin6",
+      "JointPin7"
+    ],
+    "components": [],
+    "faces": []
+  },
+  {
+    "appearance": {
+      "color": "#168be5",
+      "name": "Custom",
+      "opacity": 1.0
+    },
+    "bodies": [
+      "HeaderText",
+      "Decor_Left",
+      "Decor_Right"
+    ],
+    "components": [],
+    "faces": []
+  }
+]

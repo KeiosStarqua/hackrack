@@ -1,0 +1,621 @@
+{
+  "commands": [
+    {
+      "command": "parameters.add",
+      "params": {
+        "name": "rack_width",
+        "expression": "320 mm",
+        "unit": "mm"
+      }
+    },
+    {
+      "command": "parameters.add",
+      "params": {
+        "name": "rack_height",
+        "expression": "290 mm",
+        "unit": "mm"
+      }
+    },
+    {
+      "command": "parameters.add",
+      "params": {
+        "name": "frame_thickness",
+        "expression": "8 mm",
+        "unit": "mm"
+      }
+    },
+    {
+      "command": "parameters.add",
+      "params": {
+        "name": "frame_side_width",
+        "expression": "20 mm",
+        "unit": "mm"
+      }
+    },
+    {
+      "command": "parameters.add",
+      "params": {
+        "name": "corner_chamfer",
+        "expression": "15 mm",
+        "unit": "mm"
+      }
+    },
+    {
+      "command": "parameters.add",
+      "params": {
+        "name": "bottom_clearance",
+        "expression": "4 mm",
+        "unit": "mm"
+      }
+    },
+    {
+      "command": "parameters.add",
+      "params": {
+        "name": "header_height",
+        "expression": "60 mm",
+        "unit": "mm"
+      }
+    },
+    {
+      "command": "parameters.add",
+      "params": {
+        "name": "text_height",
+        "expression": "27 mm",
+        "unit": "mm"
+      }
+    },
+    {
+      "command": "parameters.add",
+      "params": {
+        "name": "text_extrusion",
+        "expression": "2.5 mm",
+        "unit": "mm"
+      }
+    },
+    {
+      "command": "parameters.add",
+      "params": {
+        "name": "text_letter_spacing",
+        "expression": "2 mm",
+        "unit": "mm"
+      }
+    },
+    {
+      "command": "parameters.add",
+      "params": {
+        "name": "panel_top_gap",
+        "expression": "3 mm",
+        "unit": "mm"
+      }
+    },
+    {
+      "command": "parameters.add",
+      "params": {
+        "name": "panel_width",
+        "expression": "250 mm",
+        "unit": "mm"
+      }
+    },
+    {
+      "command": "parameters.add",
+      "params": {
+        "name": "panel_height",
+        "expression": "65 mm",
+        "unit": "mm"
+      }
+    },
+    {
+      "command": "parameters.add",
+      "params": {
+        "name": "panel_thickness",
+        "expression": "4 mm",
+        "unit": "mm"
+      }
+    },
+    {
+      "command": "parameters.add",
+      "params": {
+        "name": "panel_corner_radius",
+        "expression": "5 mm",
+        "unit": "mm"
+      }
+    },
+    {
+      "command": "parameters.add",
+      "params": {
+        "name": "panel_recess_depth",
+        "expression": "5 mm",
+        "unit": "mm"
+      }
+    },
+    {
+      "command": "parameters.add",
+      "params": {
+        "name": "panel_fit_clearance",
+        "expression": "0.25 mm",
+        "unit": "mm"
+      }
+    },
+    {
+      "command": "parameters.add",
+      "params": {
+        "name": "panel_band_margin",
+        "expression": "8 mm",
+        "unit": "mm"
+      }
+    },
+    {
+      "command": "parameters.add",
+      "params": {
+        "name": "rail_count",
+        "expression": "3",
+        "unit": ""
+      }
+    },
+    {
+      "command": "parameters.add",
+      "params": {
+        "name": "rail_height",
+        "expression": "16 mm",
+        "unit": "mm"
+      }
+    },
+    {
+      "command": "parameters.add",
+      "params": {
+        "name": "rail_thickness",
+        "expression": "8 mm",
+        "unit": "mm"
+      }
+    },
+    {
+      "command": "parameters.add",
+      "params": {
+        "name": "rail_spacing",
+        "expression": "48 mm",
+        "unit": "mm"
+      }
+    },
+    {
+      "command": "parameters.add",
+      "params": {
+        "name": "hooks_per_rail",
+        "expression": "7",
+        "unit": ""
+      }
+    },
+    {
+      "command": "parameters.add",
+      "params": {
+        "name": "hook_width",
+        "expression": "10 mm",
+        "unit": "mm"
+      }
+    },
+    {
+      "command": "parameters.add",
+      "params": {
+        "name": "hook_thickness",
+        "expression": "6 mm",
+        "unit": "mm"
+      }
+    },
+    {
+      "command": "parameters.add",
+      "params": {
+        "name": "hook_projection",
+        "expression": "22 mm",
+        "unit": "mm"
+      }
+    },
+    {
+      "command": "parameters.add",
+      "params": {
+        "name": "hook_drop",
+        "expression": "22 mm",
+        "unit": "mm"
+      }
+    },
+    {
+      "command": "parameters.add",
+      "params": {
+        "name": "hook_tip_height",
+        "expression": "10 mm",
+        "unit": "mm"
+      }
+    },
+    {
+      "command": "parameters.add",
+      "params": {
+        "name": "hook_spacing",
+        "expression": "45 mm",
+        "unit": "mm"
+      }
+    },
+    {
+      "command": "parameters.add",
+      "params": {
+        "name": "hook_root_radius",
+        "expression": "4 mm",
+        "unit": "mm"
+      }
+    },
+    {
+      "command": "parameters.add",
+      "params": {
+        "name": "hook_tip_radius",
+        "expression": "2 mm",
+        "unit": "mm"
+      }
+    },
+    {
+      "command": "parameters.add",
+      "params": {
+        "name": "mounting_hole_diameter",
+        "expression": "5 mm",
+        "unit": "mm"
+      }
+    },
+    {
+      "command": "parameters.add",
+      "params": {
+        "name": "screw_head_recess_diameter",
+        "expression": "10 mm",
+        "unit": "mm"
+      }
+    },
+    {
+      "command": "parameters.add",
+      "params": {
+        "name": "screw_head_recess_depth",
+        "expression": "3 mm",
+        "unit": "mm"
+      }
+    },
+    {
+      "command": "parameters.add",
+      "params": {
+        "name": "mounting_edge_distance",
+        "expression": "15 mm",
+        "unit": "mm"
+      }
+    },
+    {
+      "command": "parameters.add",
+      "params": {
+        "name": "circuit_trace_width",
+        "expression": "1.5 mm",
+        "unit": "mm"
+      }
+    },
+    {
+      "command": "parameters.add",
+      "params": {
+        "name": "circuit_trace_height",
+        "expression": "0.8 mm",
+        "unit": "mm"
+      }
+    },
+    {
+      "command": "parameters.add",
+      "params": {
+        "name": "circuit_terminal_diameter",
+        "expression": "3.5 mm",
+        "unit": "mm"
+      }
+    },
+    {
+      "command": "parameters.add",
+      "params": {
+        "name": "accent_height",
+        "expression": "1.2 mm",
+        "unit": "mm"
+      }
+    },
+    {
+      "command": "parameters.add",
+      "params": {
+        "name": "joint_clearance",
+        "expression": "0.25 mm",
+        "unit": "mm"
+      }
+    },
+    {
+      "command": "parameters.add",
+      "params": {
+        "name": "printer_bed_width",
+        "expression": "256 mm",
+        "unit": "mm"
+      }
+    },
+    {
+      "command": "parameters.add",
+      "params": {
+        "name": "printer_bed_depth",
+        "expression": "256 mm",
+        "unit": "mm"
+      }
+    },
+    {
+      "command": "parameters.add",
+      "params": {
+        "name": "rail_y_bottom",
+        "expression": "-rack_height/2 + frame_side_width + bottom_clearance + hook_drop + rail_height/2",
+        "unit": "mm"
+      }
+    },
+    {
+      "command": "parameters.add",
+      "params": {
+        "name": "rail_y_top",
+        "expression": "rail_y_bottom + (rail_count - 1) * rail_spacing",
+        "unit": "mm"
+      }
+    },
+    {
+      "command": "parameters.add",
+      "params": {
+        "name": "panel_bottom",
+        "expression": "rail_y_top + rail_height/2 + 4",
+        "unit": "mm"
+      }
+    },
+    {
+      "command": "parameters.add",
+      "params": {
+        "name": "panel_center_y",
+        "expression": "panel_bottom + panel_height/2",
+        "unit": "mm"
+      }
+    },
+    {
+      "command": "parameters.add",
+      "params": {
+        "name": "panel_band_bottom",
+        "expression": "panel_center_y - panel_height/2 - panel_band_margin",
+        "unit": "mm"
+      }
+    },
+    {
+      "command": "parameters.add",
+      "params": {
+        "name": "panel_band_top",
+        "expression": "panel_center_y + panel_height/2 + panel_band_margin",
+        "unit": "mm"
+      }
+    },
+    {
+      "command": "parameters.add",
+      "params": {
+        "name": "hook_x0",
+        "expression": "-(hooks_per_rail - 1) * hook_spacing / 2",
+        "unit": "mm"
+      }
+    },
+    {
+      "command": "parameters.add",
+      "params": {
+        "name": "hook_top_y_bottom",
+        "expression": "rail_y_top - rail_height/2 - hook_drop",
+        "unit": "mm"
+      }
+    },
+    {
+      "command": "parameters.add",
+      "params": {
+        "name": "hook_bottom_y_bottom",
+        "expression": "rail_y_bottom - rail_height/2 - hook_drop",
+        "unit": "mm"
+      }
+    },
+    {
+      "command": "parameters.add",
+      "params": {
+        "name": "mount_hole_x",
+        "expression": "rack_width/2 - mounting_edge_distance",
+        "unit": "mm"
+      }
+    },
+    {
+      "command": "parameters.add",
+      "params": {
+        "name": "mount_hole_y",
+        "expression": "rack_height/2 - mounting_edge_distance",
+        "unit": "mm"
+      }
+    },
+    {
+      "command": "solid.box",
+      "params": {
+        "length": "rack_width",
+        "width": "rack_height",
+        "height": "frame_thickness",
+        "center": [
+          0,
+          0,
+          "frame_thickness/2"
+        ],
+        "operation": "new",
+        "name": "FramePlate",
+        "body_name": "Frame"
+      }
+    },
+    {
+      "command": "solid.chamfer",
+      "params": {
+        "edges": [
+          [
+            -160,
+            145,
+            4
+          ],
+          [
+            160,
+            145,
+            4
+          ],
+          [
+            -160,
+            -145,
+            4
+          ],
+          [
+            160,
+            -145,
+            4
+          ]
+        ],
+        "distance": "corner_chamfer",
+        "name": "FrameCornerChamfers"
+      }
+    },
+    {
+      "command": "solid.box",
+      "params": {
+        "length": "rack_width - 2*frame_side_width",
+        "width": "rail_y_bottom - rail_height/2 + rack_height/2 - frame_side_width",
+        "height": "frame_thickness + 2",
+        "center": [
+          0,
+          "(-rack_height/2 + frame_side_width + rail_y_bottom - rail_height/2)/2",
+          "frame_thickness/2"
+        ],
+        "operation": "cut",
+        "targets": [
+          "Frame"
+        ],
+        "name": "OpeningBelowBottomRail"
+      }
+    },
+    {
+      "command": "solid.box",
+      "params": {
+        "length": "rack_width - 2*frame_side_width",
+        "width": "rail_spacing - rail_height",
+        "height": "frame_thickness + 2",
+        "center": [
+          0,
+          "rail_y_bottom + 0.5*rail_spacing",
+          "frame_thickness/2"
+        ],
+        "operation": "cut",
+        "targets": [
+          "Frame"
+        ],
+        "name": "OpeningBetweenRails1"
+      }
+    },
+    {
+      "command": "solid.box",
+      "params": {
+        "length": "rack_width - 2*frame_side_width",
+        "width": "rail_spacing - rail_height",
+        "height": "frame_thickness + 2",
+        "center": [
+          0,
+          "rail_y_bottom + 1.5*rail_spacing",
+          "frame_thickness/2"
+        ],
+        "operation": "cut",
+        "targets": [
+          "Frame"
+        ],
+        "name": "OpeningBetweenRails2"
+      }
+    },
+    {
+      "command": "solid.hole",
+      "params": {
+        "position": [
+          "-mount_hole_x",
+          "mount_hole_y",
+          "frame_thickness"
+        ],
+        "diameter": "mounting_hole_diameter",
+        "type": "counterbore",
+        "cb_diameter": "screw_head_recess_diameter",
+        "cb_depth": "screw_head_recess_depth",
+        "name": "MountHoleLeft"
+      }
+    },
+    {
+      "command": "solid.hole",
+      "params": {
+        "position": [
+          "mount_hole_x",
+          "mount_hole_y",
+          "frame_thickness"
+        ],
+        "diameter": "mounting_hole_diameter",
+        "type": "counterbore",
+        "cb_diameter": "screw_head_recess_diameter",
+        "cb_depth": "screw_head_recess_depth",
+        "name": "MountHoleRight"
+      }
+    },
+    {
+      "command": "solid.box",
+      "params": {
+        "length": "panel_width + 2*panel_fit_clearance",
+        "width": "panel_height + 2*panel_fit_clearance",
+        "height": "panel_recess_depth + 1",
+        "center": [
+          0,
+          "panel_center_y",
+          "frame_thickness - panel_recess_depth/2 + 0.5"
+        ],
+        "operation": "cut",
+        "targets": [
+          "Frame"
+        ],
+        "name": "DisplayPanelPocket"
+      }
+    },
+    {
+      "command": "solid.box",
+      "params": {
+        "length": "panel_width",
+        "width": "panel_height",
+        "height": "panel_thickness",
+        "center": [
+          0,
+          "panel_center_y",
+          "frame_thickness - panel_recess_depth + panel_fit_clearance + panel_thickness/2"
+        ],
+        "operation": "new",
+        "name": "DisplayPanelInsert",
+        "body_name": "DisplayPanel"
+      }
+    },
+    {
+      "command": "solid.fillet",
+      "params": {
+        "edges": [
+          [
+            -125,
+            17,
+            5.25
+          ],
+          [
+            125,
+            17,
+            5.25
+          ],
+          [
+            -125,
+            82,
+            5.25
+          ],
+          [
+            125,
+            82,
+            5.25
+          ]
+        ],
+        "radius": "panel_corner_radius",
+        "body": "DisplayPanel",
+        "name": "DisplayPanelCornerFillets"
+      }
+    }
+  ]
+}

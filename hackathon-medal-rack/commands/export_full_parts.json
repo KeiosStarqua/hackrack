@@ -1,0 +1,40 @@
+{
+  "commands": [
+    {
+      "command": "file.export_stl",
+      "params": {
+        "path": "output/stl/parts/full/Frame.stl",
+        "bodies": [
+          "Frame"
+        ]
+      }
+    },
+    {
+      "command": "file.export_stl",
+      "params": {
+        "path": "output/stl/parts/full/DisplayPanel.stl",
+        "bodies": [
+          "DisplayPanel"
+        ]
+      }
+    },
+    {
+      "command": "file.export_stl",
+      "params": {
+        "path": "output/stl/parts/full/HeaderText.stl",
+        "bodies": [
+          "HeaderText"
+        ]
+      }
+    },
+    {
+      "command": "file.export_stl",
+      "params": {
+        "path": "output/stl/parts/full/Decor.stl",
+        "bodies": [
+          "Decor"
+        ]
+      }
+    }
+  ]
+}

@@ -1,0 +1,139 @@
+{
+  "commands": [
+    {
+      "command": "file.export_stl",
+      "params": {
+        "path": "output/stl/parts/Frame_TL.stl",
+        "bodies": [
+          "Frame_TL"
+        ]
+      }
+    },
+    {
+      "command": "file.export_stl",
+      "params": {
+        "path": "output/stl/parts/Frame_TR.stl",
+        "bodies": [
+          "Frame_TR"
+        ]
+      }
+    },
+    {
+      "command": "file.export_stl",
+      "params": {
+        "path": "output/stl/parts/Frame_BL.stl",
+        "bodies": [
+          "Frame_BL"
+        ]
+      }
+    },
+    {
+      "command": "file.export_stl",
+      "params": {
+        "path": "output/stl/parts/Frame_BR.stl",
+        "bodies": [
+          "Frame_BR"
+        ]
+      }
+    },
+    {
+      "command": "file.export_stl",
+      "params": {
+        "path": "output/stl/parts/DisplayPanel.stl",
+        "bodies": [
+          "DisplayPanel"
+        ]
+      }
+    },
+    {
+      "command": "file.export_stl",
+      "params": {
+        "path": "output/stl/parts/HeaderText.stl",
+        "bodies": [
+          "HeaderText"
+        ]
+      }
+    },
+    {
+      "command": "file.export_stl",
+      "params": {
+        "path": "output/stl/parts/Decor_Left.stl",
+        "bodies": [
+          "Decor_Left"
+        ]
+      }
+    },
+    {
+      "command": "file.export_stl",
+      "params": {
+        "path": "output/stl/parts/Decor_Right.stl",
+        "bodies": [
+          "Decor_Right"
+        ]
+      }
+    },
+    {
+      "command": "file.export_stl",
+      "params": {
+        "path": "output/stl/parts/JointPin1.stl",
+        "bodies": [
+          "JointPin1"
+        ]
+      }
+    },
+    {
+      "command": "file.export_stl",
+      "params": {
+        "path": "output/stl/parts/JointPin2.stl",
+        "bodies": [
+          "JointPin2"
+        ]
+      }
+    },
+    {
+      "command": "file.export_stl",
+      "params": {
+        "path": "output/stl/parts/JointPin3.stl",
+        "bodies": [
+          "JointPin3"
+        ]
+      }
+    },
+    {
+      "command": "file.export_stl",
+      "params": {
+        "path": "output/stl/parts/JointPin4.stl",
+        "bodies": [
+          "JointPin4"
+        ]
+      }
+    },
+    {
+      "command": "file.export_stl",
+      "params": {
+        "path": "output/stl/parts/JointPin5.stl",
+        "bodies": [
+          "JointPin5"
+        ]
+      }
+    },
+    {
+      "command": "file.export_stl",
+      "params": {
+        "path": "output/stl/parts/JointPin6.stl",
+        "bodies": [
+          "JointPin6"
+        ]
+      }
+    },
+    {
+      "command": "file.export_stl",
+      "params": {
+        "path": "output/stl/parts/JointPin7.stl",
+        "bodies": [
+          "JointPin7"
+        ]
+      }
+    }
+  ]
+}
