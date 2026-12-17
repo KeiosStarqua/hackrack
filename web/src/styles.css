@@ -1,0 +1,67 @@
+@import url("https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600&family=Space+Grotesk:wght@400;500;600;700&display=swap");
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Space Grotesk", ui-sans-serif, system-ui, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, monospace;
+  --color-bg: #070b12;
+  --color-panel: #0d1420;
+  --color-panel-2: #111a28;
+  --color-line: #1e2b3d;
+  --color-ink: #e8eef7;
+  --color-muted: #8b9bb0;
+  --color-accent: #3b82f6;
+  --color-accent-2: #60a5fa;
+}
+
+@layer base {
+  html {
+    color-scheme: dark;
+  }
+
+  body {
+    margin: 0;
+    min-height: 100vh;
+    background-color: var(--color-bg);
+    color: var(--color-ink);
+    font-family: var(--font-sans);
+    background-image:
+      radial-gradient(900px 520px at 12% -8%, rgba(59, 130, 246, 0.16), transparent 60%),
+      radial-gradient(760px 480px at 92% 4%, rgba(37, 99, 235, 0.1), transparent 62%),
+      linear-gradient(rgba(255, 255, 255, 0.025) 1px, transparent 1px),
+      linear-gradient(90deg, rgba(255, 255, 255, 0.025) 1px, transparent 1px);
+    background-size: auto, auto, 32px 32px, 32px 32px;
+    background-attachment: fixed;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+
+  ::selection {
+    background: rgba(59, 130, 246, 0.35);
+  }
+}
+
+.viewer-canvas-wrap {
+  position: relative;
+  height: clamp(360px, 52vw, 560px);
+  background:
+    radial-gradient(circle at 50% 46%, rgba(59, 130, 246, 0.16), transparent 58%),
+    linear-gradient(180deg, #0b111b 0%, #080d15 100%);
+}
+
+.viewer-canvas-wrap canvas {
+  display: block;
+  touch-action: none;
+}
+
+.viewer-status {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: var(--color-muted);
+  font-family: var(--font-mono);
+  font-size: 12px;
+  letter-spacing: 0.08em;
+}
