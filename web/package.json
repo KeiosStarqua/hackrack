@@ -14,6 +14,7 @@
     "cf-typegen": "cf workers types"
   },
   "dependencies": {
+    "@fontsource-variable/inter": "^5.3.2",
     "@react-three/drei": "^10.7.9",
     "@react-three/fiber": "^9.8.2",
     "@tailwindcss/vite": "^4.1.18",
@@ -21,6 +22,7 @@
     "@tanstack/react-router": "1.171.0",
     "@tanstack/react-router-devtools": "1.167.5",
     "@tanstack/react-start": "1.170.1",
+    "lucide-react": "^1.94.0",
     "react": "^19.2.0",
     "react-dom": "^19.2.0",
     "tailwindcss": "^4.1.18",

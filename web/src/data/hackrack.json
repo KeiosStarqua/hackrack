@@ -1,0 +1,45 @@
+{
+  "units": "mm",
+  "parameters": {
+    "W": "240 mm",
+    "H": "240 mm",
+    "T": "8 mm",
+    "rail_w": "200 mm",
+    "rail_h": "14 mm",
+    "rail_d": "6 mm",
+    "rail_y_top": "0 mm",
+    "rail_spacing": "48 mm",
+    "hook_count": "7",
+    "hook_spacing": "26 mm",
+    "hook_w": "10 mm",
+    "hook_reach": "18 mm",
+    "shelf_t": "4 mm",
+    "lip_h": "14 mm",
+    "lip_t": "4 mm",
+    "emb": "2 mm",
+    "panel_w": "180 mm",
+    "panel_h": "52 mm",
+    "panel_y": "40 mm",
+    "panel_depth": "2.5 mm",
+    "mount_inset_x": "18 mm",
+    "mount_inset_y": "16 mm",
+    "mount_d": "5.5 mm"
+  },
+  "bodies": [
+    "Rack"
+  ],
+  "files": {
+    "stl": {
+      "url": "/hackrack.stl",
+      "bytes": 516884
+    },
+    "step": {
+      "url": "/hackrack.step",
+      "bytes": 301486
+    },
+    "sc": {
+      "url": "/hackrack.sc",
+      "bytes": 175659
+    }
+  }
+}

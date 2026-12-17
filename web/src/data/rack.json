@@ -1,0 +1,117 @@
+{
+  "units": "mm",
+  "parameters": {
+    "rack_width": "320 mm",
+    "rack_height": "290 mm",
+    "frame_thickness": "8 mm",
+    "frame_side_width": "20 mm",
+    "corner_chamfer": "15 mm",
+    "bottom_clearance": "4 mm",
+    "header_height": "60 mm",
+    "text_height": "27 mm",
+    "text_extrusion": "2.5 mm",
+    "text_letter_spacing": "2 mm",
+    "panel_top_gap": "3 mm",
+    "panel_width": "250 mm",
+    "panel_height": "65 mm",
+    "panel_thickness": "4 mm",
+    "panel_corner_radius": "5 mm",
+    "panel_recess_depth": "5 mm",
+    "panel_fit_clearance": "0.25 mm",
+    "panel_band_margin": "8 mm",
+    "rail_count": "3",
+    "rail_height": "16 mm",
+    "rail_thickness": "8 mm",
+    "rail_spacing": "48 mm",
+    "hooks_per_rail": "7",
+    "hook_width": "10 mm",
+    "hook_thickness": "6 mm",
+    "hook_projection": "22 mm",
+    "hook_drop": "22 mm",
+    "hook_tip_height": "10 mm",
+    "hook_spacing": "45 mm",
+    "hook_root_radius": "4 mm",
+    "hook_tip_radius": "2 mm",
+    "mounting_hole_diameter": "5 mm",
+    "screw_head_recess_diameter": "10 mm",
+    "screw_head_recess_depth": "3 mm",
+    "mounting_edge_distance": "15 mm",
+    "circuit_trace_width": "1.5 mm",
+    "circuit_trace_height": "0.8 mm",
+    "circuit_terminal_diameter": "3.5 mm",
+    "accent_height": "1.2 mm",
+    "joint_clearance": "0.25 mm",
+    "printer_bed_width": "256 mm",
+    "printer_bed_depth": "256 mm",
+    "rail_y_bottom": "-rack_height/2 + frame_side_width + bottom_clearance + hook_drop + rail_height/2",
+    "rail_y_top": "rail_y_bottom + (rail_count - 1) * rail_spacing",
+    "panel_bottom": "rail_y_top + rail_height/2 + 4",
+    "panel_center_y": "panel_bottom + panel_height/2",
+    "panel_band_bottom": "panel_center_y - panel_height/2 - panel_band_margin",
+    "panel_band_top": "panel_center_y + panel_height/2 + panel_band_margin",
+    "hook_x0": "-(hooks_per_rail - 1) * hook_spacing / 2",
+    "hook_top_y_bottom": "rail_y_top - rail_height/2 - hook_drop",
+    "hook_bottom_y_bottom": "rail_y_bottom - rail_height/2 - hook_drop",
+    "mount_hole_x": "rack_width/2 - mounting_edge_distance",
+    "mount_hole_y": "rack_height/2 - mounting_edge_distance"
+  },
+  "bodies": [
+    "Frame",
+    "DisplayPanel",
+    "HeaderText",
+    "Decor"
+  ],
+  "groups": [
+    {
+      "name": "Frame",
+      "triangles": 5716,
+      "closed": true,
+      "volume": 524213.6615611124,
+      "faces": 243,
+      "color": "#30343A"
+    },
+    {
+      "name": "DisplayPanel",
+      "triangles": 1340,
+      "closed": true,
+      "volume": 64914.15926535899,
+      "faces": 10,
+      "color": "#30343A"
+    },
+    {
+      "name": "HeaderText",
+      "triangles": 2930,
+      "closed": true,
+      "volume": 7543.419513230757,
+      "faces": 164,
+      "color": "#168BE5"
+    },
+    {
+      "name": "Decor",
+      "triangles": 14794,
+      "closed": true,
+      "volume": 4811.5373606406865,
+      "faces": 178,
+      "color": "#168BE5"
+    }
+  ],
+  "revision": "3c3fbcf1",
+  "files": {
+    "stl": {
+      "url": "/hackathon-medal-rack.stl",
+      "bytes": 1239084
+    },
+    "step": {
+      "url": "/hackathon-medal-rack.step",
+      "bytes": 1186109
+    },
+    "3mf": {
+      "url": "/hackathon-medal-rack.3mf",
+      "bytes": 277499
+    },
+    "sc": {
+      "url": "/hackathon-medal-rack.sc",
+      "bytes": 506044
+    }
+  }
+}
