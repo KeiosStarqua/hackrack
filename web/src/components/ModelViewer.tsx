@@ -3,7 +3,7 @@ import {
   ChevronDown, ChevronUp, Download, Info, LayoutGrid, Maximize, Minimize,
   Printer, Share2, SlidersHorizontal,
 } from 'lucide-react'
-import type { ShowcaseModel } from '../data/models'
+import type { CadMetadata, CatalogModel, ShowcaseModel } from '../data/models'
 import { defaults, type CameraAPI, type Hit, type ModelMesh, type Pose, type SceneOptions } from '../viewer/types'
 import { readView } from '../viewer/share'
 import { CameraMenu, FloatingToolbar, PanelFrame, Tool, ViewCube, type Panel, type Tools } from './Tools'
@@ -32,6 +32,31 @@ function Logo() {
       <path d="m10 17 7-4 7 4v4l-7 4-7-4Z"/>
     </svg>HackRack
   </div>
+}
+
+export function LoadReleaseModel({ model }: { model: CatalogModel }) {
+  const [loaded, setLoaded] = useState<ShowcaseModel | null>(() =>
+    model.cad ? model as ShowcaseModel : null)
+  const [error, setError] = useState('')
+  useEffect(() => {
+    if (model.cad) return
+    let cancelled = false
+    fetch('/api/release/manifest')
+      .then(async response => {
+        if (!response.ok) {
+          const body = await response.json().catch(() => ({})) as { error?: string }
+          throw new Error(body.error || 'Could not load the latest model release.')
+        }
+        return await response.json() as CadMetadata
+      })
+      .then(cad => { if (!cancelled) setLoaded({ ...model, cad }) })
+      .catch(err => { if (!cancelled) setError(err instanceof Error ? err.message : 'Could not load the latest model release.') })
+    return () => { cancelled = true }
+  }, [model])
+  if (!loaded) {
+    return <main className="stage"><div role="status" className="status">{error || 'Loading latest model release…'}</div></main>
+  }
+  return <ModelViewer model={loaded} />
 }
 
 export function ModelViewer({ model }: { model: ShowcaseModel }) {

@@ -1,7 +1,7 @@
 import { Link } from '@tanstack/react-router'
 import { useState } from 'react'
 import { Box, Check, Copy, Download, Presentation } from 'lucide-react'
-import { models, type ShowcaseModel } from '../data/models'
+import { models, type CatalogModel, type ShowcaseModel } from '../data/models'
 import { shareView } from '../viewer/share'
 import type { ModelMesh } from '../viewer/types'
 import { dimensions, Parameters } from './Inspection'
@@ -55,7 +55,7 @@ export function ModelInformation({ model, mesh }: { model: ShowcaseModel; mesh: 
   </>
 }
 
-export function Catalog({ model, close }: { model: ShowcaseModel; close: () => void }) {
+export function Catalog({ model, close }: { model: CatalogModel; close: () => void }) {
   return models.map(item =>
     <Link key={item.slug} to="/models/$slug" params={{ slug: item.slug }} onClick={close} className="row">
       <Box/><span>{item.name}<small>{item.collection}</small></span>

@@ -1,6 +1,17 @@
-import edition from './rack.json'
 import type { BodyGroup } from '../viewer/types'
 import rack from './hackrack.json'
+
+export type CadMetadata = {
+  units: string
+  parameters: Record<string, string>
+  bodies: string[]
+  groups?: BodyGroup[]
+  revision?: string
+  version?: string
+  buildDate?: string
+  validation?: { total: number; passed: number; failed: number }
+  files: Record<string, { url: string; bytes: number }>
+}
 
 export type ShowcaseModel = {
   slug: string
@@ -10,27 +21,22 @@ export type ShowcaseModel = {
   history: { revision: string; note: string }[]
   license?: string
   printNotes?: string
-  cad: {
-    units: string
-    parameters: Record<string, string>
-    bodies: string[]
-    groups?: BodyGroup[]
-    revision?: string
-    version?: string
-    buildDate?: string
-    validation?: { total: number; passed: number; failed: number }
-    files: Record<string, { url: string; bytes: number }>
-  }
+  cad: CadMetadata
 }
 
-export const models: ShowcaseModel[] = [{
+export type CatalogModel = Omit<ShowcaseModel, 'cad'> & {
+  cad?: CadMetadata
+  release?: boolean
+}
+
+export const models: CatalogModel[] = [{
   slug: 'hackathon-medal-rack',
   name: 'HackRack',
   collection: 'Hackathon Collection',
   description: 'Three rails with 21 integral hooks, a recessed panel, raised lettering and circuit traces.',
-  history: [{ revision: edition.revision, note: 'Four-body SolidCraft assembly' }],
+  history: [{ revision: 'latest', note: 'Loaded from the latest GitHub Release' }],
   printNotes: 'The 320 × 290 mm frame exceeds the 256 × 256 mm bed defined in the CAD file. Check the build area in your slicer.',
-  cad: edition,
+  release: true,
 }, {
   slug: 'hackathon-rack',
   name: 'Medal Rack Classic',

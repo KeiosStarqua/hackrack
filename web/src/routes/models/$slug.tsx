@@ -1,5 +1,5 @@
 import { createFileRoute, notFound } from '@tanstack/react-router'
-import { ModelViewer } from '../../components/ModelViewer'
+import { LoadReleaseModel } from '../../components/ModelViewer'
 import { getModelBySlug } from '../../data/models'
 
 export const Route = createFileRoute('/models/$slug')({
@@ -19,5 +19,5 @@ export const Route = createFileRoute('/models/$slug')({
 
 function ModelPage() {
   const model = Route.useLoaderData()
-  return <ModelViewer key={model.slug} model={model} />
+  return <LoadReleaseModel key={model.slug} model={model} />
 }

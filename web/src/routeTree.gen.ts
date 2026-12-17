@@ -11,6 +11,8 @@
 import { Route as rootRouteImport } from './routes/__root'
 import { Route as IndexRouteImport } from './routes/index'
 import { Route as ModelsSlugRouteImport } from './routes/models/$slug'
+import { Route as ApiReleaseFileRouteImport } from './routes/api/release/$file'
+import { Route as ApiReleaseManifestRouteImport } from './routes/api/release/manifest'
 
 const IndexRoute = IndexRouteImport.update({
   id: '/',
@@ -22,31 +24,55 @@ const ModelsSlugRoute = ModelsSlugRouteImport.update({
   path: '/models/$slug',
   getParentRoute: () => rootRouteImport,
 } as any)
+const ApiReleaseFileRoute = ApiReleaseFileRouteImport.update({
+  id: '/api/release/$file',
+  path: '/api/release/$file',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const ApiReleaseManifestRoute = ApiReleaseManifestRouteImport.update({
+  id: '/api/release/manifest',
+  path: '/api/release/manifest',
+  getParentRoute: () => rootRouteImport,
+} as any)
 
 export interface FileRoutesByFullPath {
   '/': typeof IndexRoute
   '/models/$slug': typeof ModelsSlugRoute
+  '/api/release/$file': typeof ApiReleaseFileRoute
+  '/api/release/manifest': typeof ApiReleaseManifestRoute
 }
 export interface FileRoutesByTo {
   '/': typeof IndexRoute
   '/models/$slug': typeof ModelsSlugRoute
+  '/api/release/$file': typeof ApiReleaseFileRoute
+  '/api/release/manifest': typeof ApiReleaseManifestRoute
 }
 export interface FileRoutesById {
   __root__: typeof rootRouteImport
   '/': typeof IndexRoute
   '/models/$slug': typeof ModelsSlugRoute
+  '/api/release/$file': typeof ApiReleaseFileRoute
+  '/api/release/manifest': typeof ApiReleaseManifestRoute
 }
 export interface FileRouteTypes {
   fileRoutesByFullPath: FileRoutesByFullPath
-  fullPaths: '/' | '/models/$slug'
+  fullPaths:
+    '/' | '/models/$slug' | '/api/release/$file' | '/api/release/manifest'
   fileRoutesByTo: FileRoutesByTo
-  to: '/' | '/models/$slug'
-  id: '__root__' | '/' | '/models/$slug'
+  to: '/' | '/models/$slug' | '/api/release/$file' | '/api/release/manifest'
+  id:
+    | '__root__'
+    | '/'
+    | '/models/$slug'
+    | '/api/release/$file'
+    | '/api/release/manifest'
   fileRoutesById: FileRoutesById
 }
 export interface RootRouteChildren {
   IndexRoute: typeof IndexRoute
   ModelsSlugRoute: typeof ModelsSlugRoute
+  ApiReleaseFileRoute: typeof ApiReleaseFileRoute
+  ApiReleaseManifestRoute: typeof ApiReleaseManifestRoute
 }
 
 declare module '@tanstack/react-router' {
@@ -65,12 +91,28 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof ModelsSlugRouteImport
       parentRoute: typeof rootRouteImport
     }
+    '/api/release/$file': {
+      id: '/api/release/$file'
+      path: '/api/release/$file'
+      fullPath: '/api/release/$file'
+      preLoaderRoute: typeof ApiReleaseFileRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/api/release/manifest': {
+      id: '/api/release/manifest'
+      path: '/api/release/manifest'
+      fullPath: '/api/release/manifest'
+      preLoaderRoute: typeof ApiReleaseManifestRouteImport
+      parentRoute: typeof rootRouteImport
+    }
   }
 }
 
 const rootRouteChildren: RootRouteChildren = {
   IndexRoute: IndexRoute,
   ModelsSlugRoute: ModelsSlugRoute,
+  ApiReleaseFileRoute: ApiReleaseFileRoute,
+  ApiReleaseManifestRoute: ApiReleaseManifestRoute,
 }
 export const routeTree = rootRouteImport
   ._addFileChildren(rootRouteChildren)

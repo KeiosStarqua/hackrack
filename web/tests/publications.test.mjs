@@ -2,11 +2,18 @@ import { test, expect } from 'bun:test'
 import { Vector3 } from 'three'
 import { STLLoader } from 'three/examples/jsm/loaders/STLLoader.js'
 import { models } from '../src/data/models'
+import edition from '../src/data/rack.json'
+import { rewriteManifest } from '../src/data/release'
 import { splitMesh } from '../src/viewer/mesh'
 import { defaults } from '../src/viewer/types'
 import { readView, shareView } from '../src/viewer/share'
 
-for (const { slug, cad } of models) {
+const publications = [
+  { slug: 'hackathon-medal-rack', cad: edition },
+  ...models.filter(model => model.cad).map(model => ({ slug: model.slug, cad: model.cad })),
+]
+
+for (const { slug, cad } of publications) {
   test(slug + ' matches its exports and retains every triangle', async () => {
     for (const file of Object.values(cad.files))
       expect(Bun.file('public' + file.url).size).toEqual(file.bytes)
@@ -41,4 +48,13 @@ test('view links round-trip and tolerate invalid input', () => {
   location.hash = '#view=%7B'
   expect(readView()).toEqual({})
   delete globalThis.location
+})
+
+test('release manifest rewrites file URLs to the proxy', () => {
+  const manifest = rewriteManifest({ files: {
+    stl: { url: '/hackathon-medal-rack.stl', bytes: 10 },
+    step: { url: '/hackathon-medal-rack.step', bytes: 20 },
+  } })
+  expect(manifest.files.stl.url).toEqual('/api/release/hackrack.stl')
+  expect(manifest.files.step.url).toEqual('/api/release/hackrack.step')
 })
