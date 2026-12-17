@@ -7,6 +7,7 @@ export default defineConfig({
     "observability": {
       "enabled": true
     },
-    "entrypoint": "@tanstack/react-start/server-entry"
+    "entrypoint": "@tanstack/react-start/server-entry",
+    "domains": ["hackrack.taquangkhoi.com"]
   }
 });
